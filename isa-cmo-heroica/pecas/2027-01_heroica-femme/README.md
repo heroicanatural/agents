@@ -193,3 +193,42 @@ Cuidados:
   a terceiros.
 - Fonte do texto novo é a padrão do Canva; ajustar no editor como nos outros
   slides de patrocinador.
+
+### Rodada 7 (01/12): Red Bull
+
+- Pedido do Roberto: "precisamos criar um slide com redbull, lembrando que
+  redbull nao entra com verba financeira". Contexto: no grupo de WhatsApp
+  "Redbull SC - Heroica" (Rafaela Janna, Red Bull; Linda; Roberto), em
+  19/11 a Rafaela sugeriu a atleta Fernanda Maciel
+  (redbull.com/br-pt/athlete/fernanda-maciel) para o evento, sem garantia;
+  a Linda confirmou o formato do sábado 23/01: trekking com as participantes
+  + brunch + bate-papo com a atleta, início entre 07h30 e 08h, day use para
+  quem faz bate e volta. Em 23/11 a Rafaela pediu uma apresentação do
+  Heroica Femme "visando a presença da Red Bull" para mandar ao time de
+  Sports junto com o pedido da Fernanda. Roberto respondeu que adaptaria.
+- Página 41 (id `PBKmzt3vS262WvFj`), logo depois da HOKA e antes das páginas
+  de categorias. Mesmo layout das casas. Rótulo "PARCERIA DE EXPERIÊNCIA ·
+  ENERGÉTICO OFICIAL", título RED BULL, mockup `MAHcfcaZfF8` (colagem Casa
+  FILA `MAHGYzythQg` reenvelopada em azul-marinho com lettering Red Bull e
+  geladeira de latas), subtítulo "Casa Red Bull na pousada e a Fernanda na
+  trilha", texto e disclaimer (com a frase de que a presença da atleta
+  depende de confirmação da Red Bull).
+- Texto da página deixa explícito "parceria de experiência, sem verba". O
+  que pede: Fernanda no sábado 23/01 (trekking + bate-papo do brunch) e
+  produto gelado na chegada e no day use. O que oferece: categoria
+  energético oficial com exclusividade, Casa Red Bull no galpão da Vila
+  Vert, presença nas fotos e no filme oficial. Essa lista de contrapartidas
+  é proposta da Isa; Roberto decide o que fica.
+- Logo: entrou o wordmark em texto "Red Bull" (bege, bold, alinhado à
+  direita), como na Ável. Pedir o logo oficial à Rafaela e trocar.
+- "70 mulheres" = 20 da imersão + 50 do sábado aberto, números já usados no
+  deck. Nenhum número novo.
+- A página 42 (categorias) já lista "Energético oficial - Redbull".
+- Deck com 46 páginas. Páginas seguintes deslocadas em um: categorias 42 e
+  43, fechamento 44, mapa de marcas 45, obrigada 46.
+- Ao enviar para a Red Bull: tirar as páginas das outras marcas (32 a 40) e
+  as de cota em dinheiro, que não se aplicam a ela.
+- Fonte do texto novo é a padrão do Canva; ajustar no editor.
+- Export: `exports/heroica-femme-2027_pagina-red-bull.png`.
+- Incidente: a primeira transação de edição se perdeu num reinício da sessão
+  antes do commit; a página foi refeita e salva em seguida.
