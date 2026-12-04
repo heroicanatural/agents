@@ -107,3 +107,26 @@ direcionais e estão atribuídos no slide como "Virlo, 2026".
   há prêmio além disso.
 - Slide 9: a data limite de entrega antes do Natal está "a confirmar" no
   Calendário 360.
+
+## Adendo 04/12: pílulas da @lucureau
+
+Roberto esclareceu que "Lucureu" é a @lucureau, perfil que a Heroica usa
+para aprender o que funciona no Instagram, e mandou dois vídeos dela para
+usar como pílula na reunião. Entraram duas páginas novas, logo depois da
+aula 3:
+
+- Página 12 · "Pílula da @lucureau · escada de ganchos" (vídeo de 43 s,
+  legendas queimadas, lidas quadro a quadro): seis versões do mesmo gancho,
+  de 189 views a 15,2 milhões, e a tradução para granola. Capa do vídeo
+  como imagem (`MAHcxgkSpdg`).
+- Página 13 · "Pílula da @lucureau" (vídeo de 1min27, "Adeus marca
+  pessoal"): só a abertura tem legenda; o áudio não foi transcrito (não há
+  ferramenta de transcrição nesta sessão e a instalação foi bloqueada). O
+  slide descreve as cenas e vira pergunta para discussão. Capa como imagem
+  (`MAHcxlmiTdk`).
+- O Canva não aceita vídeo pelo upload da API ("Unsupported file format
+  MP4/MOV"). Roberto arrasta os dois vídeos para cima das capas no editor.
+- A página 18 ficou em branco (sobrou de uma inserção anterior; a API não
+  apaga páginas). Apagar à mão. Deck agora com 19 páginas; "Obrigada" é a 19.
+- Registro permanente: `SYSTEM_PROMPT.md` seção 5.2 e
+  `base-de-conhecimento/aprendizados/lucureau.md`.
