@@ -72,3 +72,26 @@ Lista montada a partir da pesquisa Klike (mercado de gravel no Brasil, marcas co
 - [ ] Versão em inglês do plano para o bloco europeu (traduzir depois que o Roberto fechar o texto).
 - [ ] Atualizar o media kit no Canva (PT e EN) com o calendário 2027 e a cota "equipamento + € 2.000".
 - [ ] Fotos: o plano em PDF não tem fotos; se o Roberto quiser uma versão visual, montar no Canva a partir do media kit.
+
+## Versão visual no Canva (07/12/2026, à noite)
+
+Pedido do Roberto: "monta a versão visual no canva, junto com o mídia kit. quero a versão em inglês tb."
+Em vez de mexer nos decks originais, fiz cópias do media kit e adicionei o plano dentro delas.
+Os originais (`DAHZZTu-bG4` PT e `DAHZZsuO84s` EN) continuam intactos.
+
+| Deck | Design | Editar | Visualizar |
+|---|---|---|---|
+| PT · Rafa Catão · Media Kit + Patrocínio 2027 | `DAHdFSaQjEQ` | https://www.canva.com/d/tN9Ho6vWaHKRFiK | https://www.canva.com/d/378JILbQLYLNyVi |
+| EN · Rafa Catão · Media Kit + Sponsorship 2027 | `DAHdFf1L1lw` | https://www.canva.com/d/62T7oQXwZAX_HFI | https://www.canva.com/d/C4JyHgXUxUhxsNZ |
+
+Exports: `exports/media-kit-patrocinio-rafa-2027_PT.pdf` e `_EN.pdf` (13 páginas, 1920x1080).
+
+Estrutura (igual nos dois idiomas):
+1. Capa · 2. Quem é a Rafa · 3. Trajetória (já tinha 2027) · **4. A temporada 2027** (reescrita: março UCI Gravel Brasil/Camboriú, 26–27/08 Mundial Châtel com "sujeito à confirmação da UCI", 24/10 Ironman 70.3 de gravel, Gravellands SC + Brasileiro "se acontecer") · 5. História · **6. rafa + sua marca** (copy ajustada para a temporada inteira) · **7. Nova: por que o Ironman de gravel** (página clonada da 5 para manter a tipografia; os dois blocos de texto trazem o argumento de outubro) · 8. Instagram · 9. Palestras · 10. Moodboard · **11. Cota** (PT: marca nacional, produto ou produto + verba R$ [a definir]; EN: marca internacional, equipamento + € 2.000) · **12. Nova cota** (PT: marca internacional; EN: product partner) · 13. Fechamento.
+
+Decisões técnicas: a API não troca família de fonte, então as páginas novas foram criadas copiando páginas existentes (copy-design por página + merge-designs) e trocando só o texto; os pontinhos de bullet das páginas de cota foram removidos porque não acompanham a quebra de linha do texto novo; textos das cotas em 38–42 px, centralizados.
+
+Pendências desta rodada:
+- [ ] Roberto: valor em reais na página 11 do PT ("R$ [a definir]") e, se quiser, trocar "contribution to the season" na página 12 do EN por um valor.
+- [ ] Fotos continuam as do kit 2025 (placeholder), igual ao media kit.
+- [ ] Página 3 (trajetória) lista as 3 provas de 2027 no formato antigo; se quiser, incluir Gravellands e Brasileiro ali também.
