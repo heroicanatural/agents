@@ -8,15 +8,17 @@ Dentro de cada nicho, a ordem é a da chance de patrocínio (nota de 1 a 5, de `
 
 ## 1. Quadros
 
+**As do print de 07/12** (lista de preços dos EUA: Specialized Crux e Diverge, ENVE MOG, Allied Able, Mosaic GT, Parlee Taos). Na primeira leitura, Allied e Parlee eram as duas com porta real aberta: a Allied transformou uma amadora em privateer de gravel, e a Parlee tem página de embaixadores e um CEO novo querendo expandir marketing. A Allied tinha ficado em 4º na ordem da primeira rodada. Na análise de embaixadores ela caiu para nota 2, porque todos os patrocinados dela moram nos EUA; a Parlee se manteve em 3. Specialized entra pela via Brasil (dealer e a Jéssica). ENVE (está em Componentes, pela roda) e Mosaic são tiro longo.
+
 | # | Marca | Nota | Instagram | Decisor | Por que | E-mail |
 |---|---|---|---|---|---|---|
 | 1 | Soul Cycles | 4 | @soul_cycles (busca) | Pablo Lucatelli, Projetos Especiais de Marketing; André Souto Maior, CEO (LinkedIn) | Casa em SC, time com várias mulheres no gravel, contratou criador de conteúdo para a Seeker em 2026 | 1 |
 | 2 | Yoeleo | 4 | @yoeleobrasil, @yoeleo (busca) | Rio Banyubiru, General Manager (sem Instagram) | Fez de uma age-grouper campeã no Mundial 2025 o centro do marketing; sem rosto na América Latina | 11 |
 | 3 | 3T (Labici) | 4 | @3tbike (busca); Labici sem Instagram | sócios da Labici (nomes não confirmados) | Único programa de embaixadores aberto entre as marcas de bike; pede conteúdo, não seguidores | 5 |
-| 4 | Specialized Brasil | 3 | ponte: @jessicarpk (busca); marca: @specializedbr (não confirmado), @iamspecialized (verificado) | marketing Specialized Brasil; Fiona Swartz, Global Sports Marketing (LinkedIn) | Tem cargo de embaixadora de gravel; a Jéssica é parceira da Rafa na BikingMan | 2 |
-| 5 | Parlee | 3 | @parleecycles (busca) | John Harrison, CEO (LinkedIn) | Página de embaixadores valoriza história, não só pódio | 12 |
+| 4 | Specialized Brasil (print: Crux, Diverge) | 3 | ponte: @jessicarpk (busca); marca: @specializedbr (não confirmado), @iamspecialized (verificado) | marketing Specialized Brasil; Fiona Swartz, Global Sports Marketing (LinkedIn) | Tem cargo de embaixadora de gravel; a Jéssica é parceira da Rafa na BikingMan | 2 |
+| 5 | Parlee (print: Taos) | 3 | @parleecycles (busca) | John Harrison, CEO (LinkedIn) | Página de embaixadores valoriza história, não só pódio | 12 |
 | 6 | Sense | 3 | @sensebike (busca); ponte @mulheresdegravel | marketing Sense | Usa embaixadores-criadores; Helena Coelho no gravel | 6 |
-| 7 | Allied | 2 | @alliedcycleworks (busca) | Drew Medlock, CEO (LinkedIn) | Patrocina mulheres e transformou uma amadora em privateer, mas só nos EUA | 16 |
+| 7 | Allied (print: Able) | 2 | @alliedcycleworks (busca) | Drew Medlock, CEO (LinkedIn) | Patrocina mulheres e transformou uma amadora em privateer, mas só nos EUA | 16 |
 | 8 | Avona | 2 | @avona_bicycles (busca) | Jonas Müller e Max Koch, cofundadores (LinkedIn) | Narrativa do 32"; quadro 32" só a partir do M, a Rafa usa S | 17 |
 | 9 | Trek Brasil | 2 | @trekbicyclebrasil (busca); loja @pedrabikesoficial | Marketing Supervisor (nome não encontrado) | Histórico com mulheres e triathlon; programa esfriou | 7 |
 | 10 | Orbea | 2 | @orbea (verificado) | Lander Aperribay, LATAM (LinkedIn) | Time de gravel só de elite masculina | 26 |
@@ -26,7 +28,7 @@ Dentro de cada nicho, a ordem é a da chance de patrocínio (nota de 1 a 5, de `
 | 14 | Audax | 2 | @audaxbike (verificado) | marketing Audax | MTB e Minas; gravel sem rosto | 9 |
 | 15 | Elves | 2 | @elvesbikesus, @elves_bikes_uk (busca) | sem nome público | Sem processo de candidatura | 22 |
 | 16 | SEKA | 1 | @sekabikes (busca) | Liu Zhiquan, fundador | Sem programa de atletas | 25 |
-| 17 | Mosaic | 1 | @thereal_aaronbarcheck (verificado), @mosaiccycles | Aaron Barcheck, fundador | Artesanal, sem patrocínio | 27 |
+| 17 | Mosaic (print: GT) | 1 | @thereal_aaronbarcheck (verificado), @mosaiccycles | Aaron Barcheck, fundador | Artesanal, sem patrocínio | 27 |
 | 18 | Giant / Liv | 1 | @livcycling (busca) | distribuidor Curaçao do Brasil | Sem estrutura local | 10 |
 
 ## 2. Componentes (transmissão, rodas, pneus, eletrônicos)
