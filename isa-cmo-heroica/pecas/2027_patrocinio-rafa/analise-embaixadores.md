@@ -12,9 +12,9 @@ O perfil que cruzei com cada marca: mulher, catarinense, age-group de gravel com
 
 **1. A Rafa já está dentro da Specialized por tabela.** A parceira dela na BikingMan 555 de 2024 foi a **Jéssica Röpcke**, que é a **Embaixadora Gravel oficial da Specialized Brasil** desde 2022, empreendedora (marca de vestuário) e cofundadora do canal Mulheres de Gravel ([bikingman.com](https://bikingman.com/race_edition/555-brazil-1-2024/), [specialized.com/br](https://www.specialized.com/br/pt/women's_nature)). Isso tem dois lados. A porta está aberta: a Jéssica pode apresentar a Rafa ao marketing. E a "vaga" de mulher de gravel lifestyle está ocupada: a proposta tem que ser complementar, a embaixadora de performance, de prova UCI e de triathlon.
 
-**2. A Rafa pedalou Cannondale no Mundial de 2025, como parceira da loja Semexe.** O blog da Semexe a cita como "parceira" da loja e única brasileira da categoria dela no Mundial, com uma Cannondale Topstone 4 Carbon ([semexe.com](https://semexe.com/blog/campeonato-mundial-de-gravel-2025-na-holanda/)). O Henrique Avancini, que venceu a etapa UCI de Camboriú em 2026, é sócio da Semexe. **Antes de mandar qualquer e-mail para marca de bicicleta, o Roberto precisa me dizer qual é o acordo atual com a Semexe e a Cannondale.** Se houver compromisso de bike para 2027, os e-mails de bicicleta saem da lista e ficam só componentes, rodas, pneus, eletrônicos e consumo. Se não houver, a Cannondale entra como alvo e eu pesquiso a Cannondale Brasil.
+**2. Cannondale e Semexe: resolvido.** O blog da Semexe citava a Rafa como parceira da loja, pedalando uma Cannondale no Mundial de 2025. O Roberto corrigiu em 08/12: a Rafa não correu de Cannondale e não tem mais acordo com a Semexe. A informação do blog está errada ou desatualizada, e as marcas de bicicleta estão liberadas.
 
-**3. A Soul faz um festival de gravel na fábrica dela, em Itajaí, nos dias 11 e 12 de dezembro.** É a etapa final do Gravellands 2026, chamada Gravellands + SOUL Festival, com bikes emprestadas para quem não tem gravel ([riderize.com](https://www.riderize.com/challenges/juliano_rider/soul-gravelland-JIjgmFxWba)). A Rafa deveria estar lá, pedalando, e entregar a proposta em mãos. O e-mail para a Soul vai antes, nesta semana, avisando que ela vai.
+**3. A Soul faz um festival de gravel na fábrica dela, em Itajaí, nos dias 11 e 12 de dezembro.** (Atualização 08/12: a Rafa não vai ao festival; o e-mail da Soul foi ajustado.) É a etapa final do Gravellands 2026, chamada Gravellands + SOUL Festival, com bikes emprestadas para quem não tem gravel ([riderize.com](https://www.riderize.com/challenges/juliano_rider/soul-gravelland-JIjgmFxWba)). A Rafa deveria estar lá, pedalando, e entregar a proposta em mãos. O e-mail para a Soul vai antes, nesta semana, avisando que ela vai.
 
 **Datas confirmadas que entram nos e-mails:** a UCI Gravel World Series Brazil 2027 é em **7 de março, em Camboriú**, e classifica para o Super Mundial na França ([bikemagazine.com.br](https://bikemagazine.com.br/2026/07/uci-gravel-world-series-brazil-abre-inscricoes-para-2027-e-classifica-para-o-super-mundial-uci/)).
 
@@ -135,7 +135,7 @@ Programa aberto de reviewer: quadro ou rodas para testar e ficar, com formulári
 
 ## Estratégia de envio que eu recomendo
 
-1. **Nesta semana:** e-mail para a Soul e presença no festival de 11 e 12 de dezembro em Itajaí.
+1. **Nesta semana:** mensagem para a Soul (a Rafa não vai ao festival).
 2. **Logo depois:** conversa da Rafa com a Jéssica Röpcke, pedindo a ponte com o marketing da Specialized Brasil, e só então o e-mail.
 3. **Primeira onda (antes do Natal):** Yoeleo, Labici/3T, Shimano/Blue Cycle, Vittoria (formulário), Magene, Rotor, Parlee.
 4. **Segunda onda (janeiro, depois das respostas):** as demais.

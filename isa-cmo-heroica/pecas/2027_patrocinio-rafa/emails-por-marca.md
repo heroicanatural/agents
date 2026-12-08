@@ -2,16 +2,20 @@
 
 Pedido do Roberto: "quero que escreva e-mails distintos para cada marca, com a peculiaridade e oportunidade que enxergamos em cada uma."
 
-**Como estão escritos.** Na voz da Rafa, em primeira pessoa, porque patrocínio de atleta se decide pela pessoa. O Roberto entra em cópia. Português para marcas com operação no Brasil; inglês para as de fora. Cada e-mail abre com o que a marca já faz e mostra onde a Rafa encaixa nisso; a ordem segue o ranking de `analise-embaixadores.md`. Anexo padrão: o deck no idioma do e-mail (PT `DAHdFSaQjEQ`, EN `DAHdFf1L1lw`), exportado em PDF.
+**Como estão escritos.** Na voz da Rafa, em primeira pessoa, porque patrocínio de atleta se decide pela pessoa. Em cópia: rfcatao@gmail.com. Português para marcas com operação no Brasil; inglês para as de fora. Cada e-mail abre com o que a marca já faz e mostra onde a Rafa encaixa nisso; a ordem segue o ranking de `analise-embaixadores.md`. Anexo padrão: o deck no idioma do e-mail (PT `DAHdFSaQjEQ`, EN `DAHdFf1L1lw`), exportado em PDF.
 
 **O pedido em cada e-mail.** Para marcas brasileiras: produto, ou produto e verba, com o valor em reais em branco. Para marcas de fora: equipamento mais € 2.000 para a viagem ao Mundial, como o Roberto definiu. Exceções marcadas: ICAN (o programa só dá produto) e marcas que pela pesquisa não dão dinheiro a indivíduos (Garbaruk, L-TWOO), onde o pedido é só produto para aumentar a chance de resposta. O Roberto pode trocar.
 
+**Decisões do Roberto (08/12):**
+- A Rafa não correu de Cannondale e não tem mais acordo com a Semexe. Marcas de bicicleta liberadas.
+- Marcas nacionais de suplementação: produtos para o ano mais R$ 1.000 (Parte 3). Para as demais marcas nacionais, o valor da cota "produto e verba" segue em aberto ("R$ [ ]").
+- A Rafa tem 1,65 m e usa quadro 52, tamanho S. Já está nos e-mails de bicicleta.
+- Cópia em todos os e-mails: rfcatao@gmail.com.
+- A Rafa não vai ao festival da Soul; o e-mail da Soul foi ajustado.
+
 **Antes de enviar, checar:**
-- [ ] Acordo atual com a Semexe e a Cannondale (ver `analise-embaixadores.md`). Se houver bike comprometida, não enviar os e-mails de marcas de bicicleta.
-- [ ] Valor em reais onde está "R$ [ ]".
-- [ ] E-mail do Roberto na cópia.
+- [ ] Valor em reais onde ainda está "R$ [ ]" (marcas nacionais que não são de suplementação).
 - [ ] Nome e cargo do destinatário no LinkedIn quando a confiança for média ou baixa (`tomadores-de-decisao.md`).
-- [ ] Tamanho de quadro da Rafa nos e-mails de bike.
 
 **Assinatura em português**
 > Rafa
@@ -29,9 +33,9 @@ Pedido do Roberto: "quero que escreva e-mails distintos para cada marca, com a p
 
 ## 1. Soul Cycles
 
-**Para:** Pablo Lucatelli (Projetos Especiais de Marketing) · **Cópia:** André Souto Maior (CEO), Roberto
+**Para:** Pablo Lucatelli (Projetos Especiais de Marketing) · **Cópia:** André Souto Maior (CEO), rfcatao@gmail.com
 **Canal:** LinkedIn do Pablo, ou contato do site com pedido de encaminhamento
-**Assunto:** A Seeker no 70.3 de Floripa (e eu no festival de sábado)
+**Assunto:** A Seeker do Mundial de gravel ao 70.3 de Floripa
 
 Oi, Pablo, tudo bem?
 
@@ -43,14 +47,14 @@ Vi que vocês trouxeram o Érick para testar e contar a Seeker, e que o time tem
 
 Em troca entrego bastidor de treino e prova o ano todo, três captações profissionais dedicadas à Soul com uso de imagem por 12 meses, e ativações na Soul House: pedal feminino, degustação de Heroica, o que fizer sentido para vocês.
 
-Vou estar no Gravellands + SOUL Festival neste fim de semana, em Itajaí. Se tiver dez minutos lá, adoraria te mostrar a proposta pessoalmente. Mando o deck em anexo para você já ir olhando.
+Tenho 1,65 m e uso quadro 52, tamanho S. Mando o deck em anexo. Se fizer sentido, passo na Soul House ou na fábrica em Itajaí quando for melhor para vocês, para conversarmos em dez minutos.
 
 Um abraço,
 [assinatura PT]
 
 ## 2. Specialized Brasil
 
-**Para:** marketing da Specialized Brasil, idealmente apresentada pela Jéssica Röpcke · **Cópia:** gerente da loja Specialized de Balneário Camboriú, Roberto
+**Para:** marketing da Specialized Brasil, idealmente apresentada pela Jéssica Röpcke · **Cópia:** gerente da loja Specialized de Balneário Camboriú, rfcatao@gmail.com
 **Canal:** a Rafa conversa antes com a Jéssica; depois e-mail de imprensa em specialized.com/br/en/press ou pela loja de Balneário (o FAQ da marca diz que patrocínio passa pelo revendedor)
 **Assunto:** Embaixadora de performance no gravel: Camboriú, Châtel e um 70.3 de Crux
 
@@ -64,6 +68,8 @@ A Jéssica é a voz de lifestyle e de review do gravel da marca, e faz isso muit
 
 Como as embaixadoras de comunidade de vocês, eu também puxo pedal. Faço os Social Rides da Heroica e, em janeiro, o Heroica Femme, um evento só para mulheres em Rancho Queimado. Posso levar isso para a loja de Balneário na semana da prova de Camboriú.
 
+Tenho 1,65 m e uso quadro 52, tamanho S.
+
 O que peço: Crux ou Diverge para a temporada, kit e bike fit, no formato das embaixadoras, e uma conversa sobre um aporte para a viagem ao Mundial. Mando o deck em anexo.
 
 Obrigada,
@@ -71,7 +77,7 @@ Obrigada,
 
 ## 3. Shimano Latin America / Blue Cycle
 
-**Para:** Juliano Mol Xavier (diretor geral América Latina), com pedido de encaminhamento ao marketing · **Cópia:** Roberto
+**Para:** Juliano Mol Xavier (diretor geral América Latina), com pedido de encaminhamento ao marketing · **Cópia:** rfcatao@gmail.com
 **Canal:** e-mail institucional de marketing da Shimano Latin America ou da Blue Cycle; LinkedIn do Juliano
 **Assunto:** GRX no Mundial de gravel e num Ironman: a primeira embaixadora GRX do Brasil
 
@@ -92,7 +98,7 @@ Um abraço,
 
 ## 4. SRAM / Proparts
 
-**Para:** Caiê Botelho (diretor comercial, de produtos e de marketing da Proparts) · **Cópia:** Roberto
+**Para:** Caiê Botelho (diretor comercial, de produtos e de marketing da Proparts) · **Cópia:** rfcatao@gmail.com
 **Canal:** LinkedIn ou e-mail institucional da Proparts
 **Assunto:** XPLR e Zipp no gravel feminino: uma história que ainda não existe no Brasil
 
@@ -111,7 +117,7 @@ Obrigada,
 
 ## 5. Labici (3T no Brasil)
 
-**Para:** sócios ou marketing da Labici · **Cópia:** Roberto
+**Para:** sócios ou marketing da Labici · **Cópia:** rfcatao@gmail.com
 **Canal:** contato da Labici; em paralelo a Rafa se inscreve no 3T Ambassador Program (us.3t.bike/pages/ambassador-program), já que a candidatura passa pelo dealer
 **Assunto:** Exploro no Mundial de gravel e num Ironman, com ativação nas concessionárias BMW
 
@@ -123,6 +129,8 @@ Vi que a 3T BMW Exploro é vendida nas concessionárias BMW no Brasil. É um pro
 
 O programa da 3T pede conteúdo constante e eventos com o dealer, e é isso que eu já faço. Publico treino, fábrica e prova toda semana, organizo os Social Rides da Heroica e o Heroica Femme, um evento só para mulheres. Também tenho no currículo a BikingMan 555, como o Samuele, que corre ultra pela 3T.
 
+Tenho 1,65 m e uso quadro 52, tamanho S.
+
 O que peço: Exploro em comodato na temporada, como prevê o programa, e uma conversa sobre um aporte para a viagem ao Mundial, que poderia envolver a BMW em ativações nas concessionárias de Santa Catarina. Deck em anexo.
 
 Obrigada,
@@ -130,7 +138,7 @@ Obrigada,
 
 ## 6. Sense
 
-**Para:** marketing da Sense · **Cópia:** Roberto
+**Para:** marketing da Sense · **Cópia:** rfcatao@gmail.com
 **Canal:** contato do site ou Instagram da marca
 **Assunto:** A Versa no Mundial de gravel e num Ironman
 
@@ -142,6 +150,8 @@ Acompanho o que vocês fazem com embaixadores que contam história, da Helena e 
 
 Uma Versa num pelotão de Ironman é uma imagem que ninguém produziu ainda, e a cena gravel de Santa Catarina está crescendo muito com o Gravellands e a etapa UCI.
 
+Tenho 1,65 m e uso quadro 52, tamanho S.
+
 Peço a Versa para a temporada e uma conversa sobre apoio à viagem ao Mundial. Entrego bastidor o ano todo e três captações profissionais dedicadas. Deck em anexo.
 
 Um abraço,
@@ -149,7 +159,7 @@ Um abraço,
 
 ## 7. Trek Brasil
 
-**Para:** Marketing Supervisor da Trek Brasil (nome a confirmar) · **Cópia:** loja Trek de SC (Riders Bike Shop, em Balneário, ou Pedra Bikes, em Palhoça), Roberto
+**Para:** Marketing Supervisor da Trek Brasil (nome a confirmar) · **Cópia:** loja Trek de SC (Riders Bike Shop, em Balneário, ou Pedra Bikes, em Palhoça), rfcatao@gmail.com
 **Canal:** contato da Trek Brasil e loja de SC
 **Assunto:** Checkpoint no gravel UCI e num 70.3: a mulher que faltava no time
 
@@ -163,6 +173,8 @@ Minha temporada 2027 junta as duas coisas: UCI Gravel World Series em Camboriú 
 
 Proponho a Checkpoint nessa temporada, com conteúdo amarrado ao clube Trek no Strava. Posso puxar pedais do clube em Floripa e levar o Desafio Trek para os Social Rides da Heroica.
 
+Tenho 1,65 m e uso quadro 52, tamanho S.
+
 Peço a Checkpoint para a temporada e uma conversa sobre um aporte de R$ [ ]. Deck em anexo.
 
 Obrigada,
@@ -170,7 +182,7 @@ Obrigada,
 
 ## 8. Caloi
 
-**Para:** marketing da Caloi · **Cópia:** Roberto
+**Para:** marketing da Caloi · **Cópia:** rfcatao@gmail.com
 **Canal:** contato do site ou Instagram
 **Assunto:** A gravel brasileira no Mundial e num Ironman
 
@@ -180,14 +192,14 @@ Sou a Rafa Catão, atleta de gravel e triathlon de Florianópolis.
 
 A Caloi é a terceira marca de gravel mais usada no Brasil no Strava de 2026, e a gravel ainda não tem um rosto de prova. Em 2027 corro a UCI Gravel World Series em Camboriú (2ª da minha categoria em 2025), o Mundial em Châtel em agosto se a vaga vier, e o Ironman 70.3 de Floripa com uma gravel.
 
-Proponho mostrar que a gravel que o Brasil compra vai a um Mundial e aguenta um Ironman. Peço bike para a temporada e uma conversa sobre um aporte de R$ [ ]. Deck em anexo.
+Proponho mostrar que a gravel que o Brasil compra vai a um Mundial e aguenta um Ironman. Tenho 1,65 m e uso quadro 52, tamanho S. Peço bike para a temporada e uma conversa sobre um aporte de R$ [ ]. Deck em anexo.
 
 Um abraço,
 [assinatura PT]
 
 ## 9. Audax
 
-**Para:** marketing da Audax · **Cópia:** Roberto
+**Para:** marketing da Audax · **Cópia:** rfcatao@gmail.com
 **Canal:** contato do site ou Instagram
 **Assunto:** Gravel Audax em prova UCI e num 70.3
 
@@ -197,6 +209,8 @@ Sou a Rafa Catão, de Florianópolis. Corro gravel, triathlon e ultra.
 
 O modelo de atleta parceira de vocês, como a Layla, é o que eu procuro. Em 2027 corro a UCI Gravel World Series em Camboriú (fui 2ª da minha categoria em 2025), o Mundial em Châtel se a vaga vier, e o Ironman 70.3 de Floripa com uma gravel. A linha de gravel da Audax ainda não tem um rosto de prova, e eu posso ser essa atleta.
 
+Tenho 1,65 m e uso quadro 52, tamanho S.
+
 Peço a bike de gravel para a temporada, em troca de conteúdo o ano todo. Deck em anexo.
 
 Obrigada,
@@ -204,7 +218,7 @@ Obrigada,
 
 ## 10. Giant / Liv Brasil (Curaçao do Brasil)
 
-**Para:** distribuidor Giant/Liv no Brasil · **Cópia:** Roberto
+**Para:** distribuidor Giant/Liv no Brasil · **Cópia:** rfcatao@gmail.com
 **Canal:** contato do distribuidor listado pela Giant
 **Assunto:** Liv no gravel UCI e num Ironman
 
@@ -213,6 +227,8 @@ Olá,
 Sou a Rafa Catão, atleta de gravel e triathlon de Florianópolis. A Liv é a única marca de bicicleta feita para mulheres e, no Brasil, ainda não tem uma mulher correndo gravel com ela.
 
 Em 2027 corro a UCI Gravel World Series em Camboriú, o Mundial em Châtel se a vaga vier e o Ironman 70.3 de Floripa com uma gravel. Também organizo o Heroica Femme, um evento só para mulheres, em janeiro. Proponho ser o primeiro rosto Liv do gravel no Brasil, com uma Revolt na temporada.
+
+Tenho 1,65 m e uso quadro 52, tamanho S.
 
 Deck em anexo, caso faça sentido conversar.
 
@@ -225,7 +241,7 @@ Obrigada,
 
 ## 11. Yoeleo
 
-**To:** Rio Banyubiru (General Manager) · **Cc:** Roberto
+**To:** Rio Banyubiru (General Manager) · **Cc:** rfcatao@gmail.com
 **Channel:** contact form at yoeleobike.com, asking for the sponsored riders team; Instagram DM
 **Subject:** Daria's story, Southern Hemisphere edition: G21 from the UCI qualifier to an Ironman
 
@@ -239,6 +255,8 @@ My 2027 season has three chapters: the UCI qualifier in Camboriú on 7 March, th
 
 Yoeleo has no rider in Latin America yet. I'd like to be that face, with year-round training and race content in Portuguese and English and three dedicated professional shoots with 12-month image rights.
 
+I'm 1.65 m and ride a size 52 / S.
+
 What I'm asking for: a G21 frameset and wheels for the season, plus a €2,000 contribution towards the trip to France. My deck is attached.
 
 Thank you,
@@ -246,7 +264,7 @@ Thank you,
 
 ## 12. Parlee Cycles
 
-**To:** John Harrison (President & CEO), via press@parleecycles.com or info@parleecycles.com · **Cc:** Roberto
+**To:** John Harrison (President & CEO), via press@parleecycles.com or info@parleecycles.com · **Cc:** rfcatao@gmail.com
 **Channel:** e-mail plus LinkedIn
 **Subject:** A Taos from a UCI gravel qualifier to an Ironman, and the first Parlee ambassador in Latin America
 
@@ -260,6 +278,8 @@ I race age group. I was 2nd in my category at the UCI Gravel World Series in Bra
 
 The Taos is built for exactly that range, and one bike doing a World Championship and an Ironman in the same year is the clearest way to show it. I'd also love to tell the Beverly side of the story, the way your team did when they rode Unbound.
 
+I'm 1.65 m and ride a size 52 / S.
+
 My ask: a Taos for the season and a €2,000 contribution towards the trip to France. I offer year-round content, three dedicated shoots with 12-month image rights and a results recap after each race block. Deck attached.
 
 Best regards,
@@ -267,7 +287,7 @@ Best regards,
 
 ## 13. Rotor (and Wheeltop EDS)
 
-**To:** Rotor sponsorship / marketing team · **Cc:** Roberto
+**To:** Rotor sponsorship / marketing team · **Cc:** rfcatao@gmail.com
 **Channel:** rotorbike.com contact; mention Wheeltop for the EDS part
 **Subject:** Gravel Worlds and an Ironman on the same power meter: an age-group story for Rotor in South America
 
@@ -288,7 +308,7 @@ Thank you,
 
 ## 14. Magene
 
-**To:** Sam Li (Vice President) · **Cc:** Roberto
+**To:** Sam Li (Vice President) · **Cc:** rfcatao@gmail.com
 **Channel:** marketing e-mail listed at magene.com; LinkedIn
 **Subject:** The first Magene ambassador in Brazil: gravel Worlds, an Ironman and an ultra
 
@@ -309,7 +329,7 @@ Best regards,
 
 ## 15. Vittoria
 
-**To:** Teams and athletes program · **Cc:** Roberto
+**To:** Teams and athletes program · **Cc:** rfcatao@gmail.com
 **Channel:** "Become a Sponsored Team or Athlete" form at int.vittoria.com/pages/teams-program (this is the text for the form)
 **Subject:** You sponsored the Worlds I raced: now the racer from Brazil
 
@@ -328,7 +348,7 @@ Thank you,
 
 ## 16. Allied Cycle Works
 
-**To:** Drew Medlock (CEO), via pr@alliedcycleworks.com · **Cc:** Roberto
+**To:** Drew Medlock (CEO), via pr@alliedcycleworks.com · **Cc:** rfcatao@gmail.com
 **Channel:** e-mail with subject "athlete sponsorship"; LinkedIn
 **Subject:** Athlete sponsorship: the Able from a UCI qualifier in Brazil to an Ironman
 
@@ -342,6 +362,8 @@ I race age group. I was 2nd in my category at the UCI Gravel World Series in Bra
 
 The new Able was designed with your racers to be fast. A 70.3 on an Able is the most public speed test it could get in Brazil, where Allied has no rider yet. I also run a food factory, and I'd love to tell the "handmade in Arkansas" story next to mine.
 
+I'm 1.65 m and ride a size 52 / S.
+
 My ask: an Able for the season and a €2,000 contribution towards the trip to France. Deck attached.
 
 Best regards,
@@ -349,9 +371,9 @@ Best regards,
 
 ## 17. Avona
 
-**To:** Jonas Müller (co-founder and managing director) · **Cc:** Max Koch, Roberto
+**To:** Jonas Müller (co-founder and managing director) · **Cc:** Max Koch, rfcatao@gmail.com
 **Channel:** contact form at avona.cc; LinkedIn
-**Subject:** The Callis 32 at a UCI round in South America, and at an Ironman
+**Subject:** An Avona Callis at a UCI round in South America, and at an Ironman
 
 Dear Jonas,
 
@@ -361,7 +383,7 @@ Leon Kaiser won in Girona on a Callis 32 before it was even released. You proved
 
 A 32" gravel bike in a triathlon field is the most direct way to test your aero claim in public. It would also be the first Avona ridden by a woman in a UCI race.
 
-My height is [ ] cm. If the Callis 32 sizes don't fit me, the 700c Callis would carry the same story.
+One honest detail: I'm 1.65 m and ride a size 52 / S, and the Callis 32 starts at M. The 700c Callis in my size would carry the same story, and if a smaller 32" frame is ever on your roadmap, I'd love to be the one to race it.
 
 My ask: a Callis for the season and a €2,000 contribution towards the trip to France. Deck attached.
 
@@ -370,7 +392,7 @@ Best regards,
 
 ## 18. Canyon
 
-**To:** Stefan Wyman (Head of Sports Marketing) · **Cc:** Roberto
+**To:** Stefan Wyman (Head of Sports Marketing) · **Cc:** rfcatao@gmail.com
 **Channel:** LinkedIn; copy to media-centre.canyon.com/contact
 **Subject:** A Brazilian voice for the Grail, from the Worlds to an Ironman
 
@@ -380,6 +402,8 @@ I'm Rafa Catão, a gravel and endurance athlete from Florianópolis, Brazil.
 
 Canyon has a Portuguese site for Brazil but no Brazilian rider telling the story, and the Wildcards showed you're willing to look beyond Europe. I'm an age-group racer, not an elite. But my 2027 season is one Canyon riders in Brazil would follow: the UCI qualifier in Camboriú on 7 March (2nd in my category in 2025), the Worlds in Châtel if I qualify, and Ironman 70.3 Florianópolis in October on a gravel bike.
 
+I'm 1.65 m and ride a size 52 / S.
+
 My ask: a Grail for the season and a €2,000 contribution towards the trip to France, in exchange for Portuguese content for your Brazilian audience. Deck attached.
 
 Best regards,
@@ -387,7 +411,7 @@ Best regards,
 
 ## 19. ENVE
 
-**To:** Neil Shirley (Director of Marketing) · **Cc:** Roberto
+**To:** Neil Shirley (Director of Marketing) · **Cc:** rfcatao@gmail.com
 **Channel:** LinkedIn
 **Subject:** A Brazil chapter for the MOG
 
@@ -397,6 +421,8 @@ I'm Rafa Catão, a gravel and endurance athlete from Florianópolis, Brazil.
 
 The MOG Squad already took ENVE gravel to Ireland and the Netherlands. I'd like to open a Brazil chapter. I race age group: 2nd in my category at the UCI Gravel World Series in Brazil in 2025, the Worlds the same year, top Brazilian woman in the 2026 qualifier. In 2027: Camboriú on 7 March, Châtel in late August if I qualify, and Ironman 70.3 Florianópolis in October on a gravel bike.
 
+I'm 1.65 m and ride a size 52 / S.
+
 My ask: a MOG frameset and wheels for the season and a €2,000 contribution towards the trip to France. Deck attached.
 
 Best regards,
@@ -404,7 +430,7 @@ Best regards,
 
 ## 20. Schwalbe
 
-**To:** press@schwalbe.com, attention Philipp Jahn (CMO) · **Cc:** Roberto
+**To:** press@schwalbe.com, attention Philipp Jahn (CMO) · **Cc:** rfcatao@gmail.com
 **Channel:** e-mail; LinkedIn
 **Subject:** Women win ultras on Schwalbe: a Brazilian ultra and gravel racer for 2027
 
@@ -421,7 +447,7 @@ Thank you,
 
 ## 21. Winspace / Lún
 
-**To:** Stephen Cai (founder) · **Cc:** Roberto
+**To:** Stephen Cai (founder) · **Cc:** rfcatao@gmail.com
 **Channel:** contact form at winspace.cc; Instagram DM
 **Subject:** Lún wheels on a woman in gravel and triathlon, in Latin America
 
@@ -438,7 +464,7 @@ Best regards,
 
 ## 22. Elves Bikes
 
-**To:** Elves headquarters, marketing · **Cc:** Roberto
+**To:** Elves headquarters, marketing · **Cc:** rfcatao@gmail.com
 **Channel:** contact at elvesbike.com; Instagram DM
 **Subject:** A woman on the Mori in gravel and triathlon, in a market with no Elves rider
 
@@ -447,6 +473,8 @@ Hello Elves team,
 I'm Rafa Catão, a gravel and endurance athlete from Florianópolis, Brazil.
 
 Elves supported an entire women's team with Hess. With that team gone, there's room for a woman on the Mori, and Brazil has no Elves rider at all. In 2027 I'll race the UCI qualifier in Camboriú on 7 March (2nd in my category in 2025), the Worlds in Châtel if I qualify, and Ironman 70.3 Florianópolis on a gravel bike.
+
+I'm 1.65 m and ride a size 52 / S.
 
 My ask: a Mori Aero X for the season and a €2,000 contribution towards the trip to France. Deck attached.
 
@@ -469,7 +497,7 @@ Thank you,
 
 ## 24. L-TWOO
 
-**To:** Liu Chunsheng (CEO) · **Cc:** Roberto
+**To:** Liu Chunsheng (CEO) · **Cc:** rfcatao@gmail.com
 **Channel:** official site, commercial e-mail; LinkedIn
 **Subject:** Long-term test of the eGR: a gravel Worlds, an Ironman and an ultra
 
@@ -486,7 +514,7 @@ Best regards,
 
 ## 25. SEKA
 
-**To:** Liu Zhiquan (founder), or SEKA Bikes Europe · **Cc:** Roberto
+**To:** Liu Zhiquan (founder), or SEKA Bikes Europe · **Cc:** rfcatao@gmail.com
 **Channel:** contact at sekabike.com; SEKA Bikes Europe; Instagram DM
 **Subject:** The first SEKA in a UCI race in South America
 
@@ -496,6 +524,8 @@ I'm Rafa Catão, a gravel and endurance athlete from Florianópolis, Brazil.
 
 SEKA is opening Europe and North America through distributors. I'd like to be the first SEKA rider in a UCI race in South America, on the ExAero GR: the UCI qualifier in Camboriú on 7 March (2nd in my category in 2025), the Worlds in Châtel if I qualify, and Ironman 70.3 Florianópolis in October on a gravel bike.
 
+I'm 1.65 m and ride a size 52 / S.
+
 My ask: an ExAero GR for the season and a €2,000 contribution towards the trip to France. Deck attached.
 
 Best regards,
@@ -503,7 +533,7 @@ Best regards,
 
 ## 26. Orbea
 
-**To:** Lander Aperribay (Area Sales Manager LATAM) · **Cc:** Aitor Otxoa (Sports Marketing), Roberto
+**To:** Lander Aperribay (Area Sales Manager LATAM) · **Cc:** Aitor Otxoa (Sports Marketing), rfcatao@gmail.com
 **Channel:** LinkedIn; ideally introduced by 2 Peaks Bikes, Orbea's dealer in São Paulo
 **Subject:** The Terra in Brazilian gravel and an Ironman: an Orbea community voice
 
@@ -515,6 +545,8 @@ Orbea talks about Comunidades even on its Brazilian page, and the Terra team has
 
 I race age group: 2nd in my category at the UCI Gravel World Series in Brazil in 2025, the Worlds that year, part of the first women's pair to finish the BikingMan 555. In 2027: Camboriú on 7 March, Châtel if I qualify, and Ironman 70.3 Florianópolis on a gravel bike. I also lead women's rides and run a women-only event in January.
 
+I'm 1.65 m and ride a size 52 / S.
+
 My ask: a Terra for the season and a €2,000 contribution towards the trip to France. Deck attached.
 
 Best regards,
@@ -522,7 +554,7 @@ Best regards,
 
 ## 27. Mosaic Cycles
 
-**To:** Aaron Barcheck (founder) · **Cc:** Roberto
+**To:** Aaron Barcheck (founder) · **Cc:** rfcatao@gmail.com
 **Channel:** contact at mosaiccycles.com; Instagram
 **Subject:** A GT from Boulder to a UCI race in Brazil and an Ironman
 
@@ -530,14 +562,14 @@ Dear Aaron,
 
 I'm Rafa Catão, a gravel and endurance athlete from Florianópolis, Brazil, and I make granola for a living.
 
-I know Mosaic doesn't run a sponsorship program, so I'll be brief. My 2027 season takes one gravel bike from a UCI qualifier in Brazil to the Worlds in Châtel and to Ironman 70.3 Florianópolis. If a titanium GT ever wanted that story, from a maker to a maker, I'd love to talk. A custom build at an ambassador price would already make it possible. Deck attached.
+I know Mosaic doesn't run a sponsorship program, so I'll be brief. My 2027 season takes one gravel bike from a UCI qualifier in Brazil to the Worlds in Châtel and to Ironman 70.3 Florianópolis. If a titanium GT ever wanted that story, from a maker to a maker, I'd love to talk. I'm 1.65 m and ride a size 52 / S, so a custom build would fit me well. A build at an ambassador price would already make it possible. Deck attached.
 
 Best regards,
 [signature EN]
 
 ## 28. Garbaruk
 
-**To:** Garbaruk founders · **Cc:** Roberto
+**To:** Garbaruk founders · **Cc:** rfcatao@gmail.com
 **Channel:** contact form at garbaruk.com; Instagram @garbaruk
 **Subject:** Garbaruk drivetrain parts through a gravel Worlds, an Ironman and an ultra
 
@@ -552,7 +584,7 @@ Thank you,
 
 ## 29. Aerotec Bikes (Vianelli Bikes)
 
-**To:** Stefano Vianelli · **Cc:** Roberto
+**To:** Stefano Vianelli · **Cc:** rfcatao@gmail.com
 **Channel:** contact at aerotecbikes.com; Instagram of the shop
 **Subject:** Aerotec gravel wheels at a UCI race in Brazil and an Ironman
 
@@ -569,7 +601,104 @@ Best regards,
 
 ---
 
-## Fora desta rodada, por decisão pendente
+---
 
-- **Cannondale e Semexe:** a Rafa já correu de Cannondale com a Semexe. Antes de escrever, o Roberto precisa dizer qual é o acordo atual. Se a relação continuar, o e-mail certo é para a Semexe e a Cannondale Brasil, propondo formalizar a temporada 2027; eu escrevo assim que souber.
-- **Nutrição e suplementação:** ficaram de fora de propósito, porque a Heroica é marca de alimentação e qualquer acordo precisa ser alinhado com o Roberto antes.
+# PARTE 3 · Suplementação nacional (português)
+
+Pedido definido pelo Roberto em 08/12: **produtos para o ano todo mais R$ 1.000**. Como a Heroica é marca de alimentação, a proposta deixa claro o espaço de cada uma: a Heroica é a comida do dia a dia da Rafa; o suplemento é o que ela usa no treino longo e na prova. Nenhum e-mail promete exclusividade de categoria alimentar, só de suplementação esportiva.
+
+## 30. Mude
+
+**Para:** marketing da Mude · **Cópia:** rfcatao@gmail.com
+**Canal:** contato do site ou Instagram da marca
+**Assunto:** Gel e hidratação do Mundial de gravel ao 70.3 de Floripa
+
+Olá, time Mude,
+
+Sou a Rafa Catão, atleta de gravel, triathlon e ultra de Florianópolis, e fundadora da Heroica, uma marca de granola daqui.
+
+Minha temporada 2027 tem três provas em que a estratégia de nutrição decide o resultado: a UCI Gravel World Series em Camboriú em 7 de março, que é a seletiva para o Mundial (fui 2ª da minha categoria em 2025); o Mundial em Châtel, na França, em agosto, se a vaga vier; e o Ironman 70.3 de Floripa em outubro, pedalando uma gravel. Também fiz a BikingMan 555, numa dupla feminina, 50 horas seguidas na bike. Comer bem em prova longa eu aprendi errando.
+
+A Heroica cuida do meu café da manhã e do lanche. O que falta é o parceiro de prova: gel, carboidrato e eletrólito para o treino longo e para o dia da corrida. Quero mostrar essa estratégia com transparência, quanto eu como, quando e com o quê, em português, para um público que treina e compra.
+
+O que peço: produtos para a temporada inteira e um aporte de R$ 1.000. Em troca, entrego conteúdo de estratégia de nutrição antes de cada prova, a marca presente nos treinos e no dia da prova, e um relato depois de cada bloco. Deck em anexo.
+
+Um abraço,
+[assinatura PT]
+
+## 31. Z2
+
+**Para:** marketing da Z2 · **Cópia:** rfcatao@gmail.com
+**Canal:** contato do site ou Instagram da marca
+**Assunto:** Z2 numa temporada de gravel, ultra e triathlon
+
+Olá, time Z2,
+
+Sou a Rafa Catão, de Florianópolis. Corro gravel, triathlon e ultra, e sou fundadora da Heroica.
+
+A Z2 está no bolso de quem pedala e faz triathlon no Brasil, e a minha temporada 2027 junta as duas coisas. Em 7 de março corro a UCI Gravel World Series em Camboriú, seletiva para o Mundial, onde fui 2ª da minha categoria em 2025. Em agosto, se a vaga vier, Mundial em Châtel. Em outubro, Ironman 70.3 de Floripa, com a bike inteira numa gravel. No meio, as etapas do Gravellands em Santa Catarina.
+
+Calor, prova longa e transição entre modalidades são exatamente o terreno de carboidrato e eletrólito. Proponho contar isso em conteúdo de treino e de prova, mostrando o planejamento de cada etapa.
+
+O que peço: produtos para o ano e um aporte de R$ 1.000. Entrego bastidor de treino e prova o ano todo e a marca presente em cada etapa. Deck em anexo.
+
+Obrigada,
+[assinatura PT]
+
+## 32. Carboplex
+
+**Para:** marketing da Carboplex · **Cópia:** rfcatao@gmail.com
+**Canal:** contato do site ou Instagram da marca
+**Assunto:** Carboidrato para um Mundial de gravel e um Ironman
+
+Olá, time Carboplex,
+
+Sou a Rafa Catão, atleta de gravel e triathlon de Florianópolis.
+
+Em 2027 eu corro três provas de quatro a seis horas em que o carboidrato pesa no resultado: a seletiva da UCI Gravel World Series em Camboriú, em 7 de março (fui 2ª da minha categoria em 2025); o Mundial em Châtel em agosto, se a vaga vier; e o Ironman 70.3 de Floripa em outubro, pedalando uma gravel.
+
+Proponho que a Carboplex seja o carboidrato da minha temporada, com conteúdo sobre quanto e quando consumir em cada tipo de prova, do gravel ao triathlon.
+
+O que peço: produtos para o ano e um aporte de R$ 1.000. Deck em anexo.
+
+Um abraço,
+[assinatura PT]
+
+## 33. Essential Nutrition
+
+**Para:** marketing da Essential Nutrition · **Cópia:** rfcatao@gmail.com
+**Canal:** contato do site ou Instagram da marca
+**Assunto:** Uma atleta que também faz comida de verdade
+
+Olá, time Essential,
+
+Sou a Rafa Catão, atleta de gravel, triathlon e ultra de Florianópolis, e fundadora da Heroica, uma marca de granola com ingrediente de verdade.
+
+O discurso da Essential, de ingrediente limpo e performance, conversa com o que eu faço nas duas frentes da minha vida: na fábrica e no treino. Minha temporada 2027 tem a seletiva da UCI Gravel World Series em Camboriú, em 7 de março (2ª da minha categoria em 2025), o Mundial em Châtel em agosto, se a vaga vier, e o Ironman 70.3 de Floripa em outubro, pedalando uma gravel.
+
+Proponho mostrar a suplementação da Essential na minha rotina real de treino e recuperação, ao lado da alimentação do dia a dia.
+
+O que peço: produtos para o ano e um aporte de R$ 1.000. Deck em anexo.
+
+Obrigada,
+[assinatura PT]
+
+## 34. Nutrata
+
+**Para:** marketing da Nutrata · **Cópia:** rfcatao@gmail.com
+**Canal:** contato do site ou Instagram da marca
+**Assunto:** Nutrata numa temporada de gravel e triathlon em 2027
+
+Olá, time Nutrata,
+
+Sou a Rafa Catão, atleta de gravel e triathlon de Florianópolis.
+
+Em 2027 eu corro a seletiva da UCI Gravel World Series em Camboriú, em 7 de março (fui 2ª da minha categoria em 2025), o Mundial em Châtel em agosto, se a vaga vier, e o Ironman 70.3 de Floripa em outubro, com a bike inteira numa gravel. É uma temporada de treino longo, calor e recuperação curta entre blocos.
+
+Proponho que a Nutrata acompanhe essa temporada, com conteúdo de treino, prova e recuperação.
+
+O que peço: produtos para o ano e um aporte de R$ 1.000. Deck em anexo.
+
+Um abraço,
+[assinatura PT]
+
