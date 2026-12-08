@@ -373,7 +373,7 @@ My 2027 season is one story told on one bike:
 
 That last race is where I think the Able fits best. You built it with your racers to be the fast gravel bike. Riding it through a 70.3 bike leg, among hundreds of tri bikes, is a speed test nobody here has seen, in front of exactly the people who buy their next bike: road cyclists and triathletes. I'll document the whole build-up: fit, setup, training, race day and numbers.
 
-What Allied gets: the Able in real use all season on my channels and Heroica's, three professional photo and video shoots with 12 months of image rights, the Able at every race, and Allied at Heroica's community events in Santa Catarina, and a short report after March, August and October with what was published and how it performed.
+What Allied gets: the Able in real use all season on my channels and Heroica's, three professional photo and video shoots with 12 months of image rights, the Able at every race, Allied at Heroica's community events in Santa Catarina, and a short report after March, August and October with what was published and how it performed.
 
 My ask: an Able on loan for the 2027 season, returned to you at the end of the year (I'm 1.65 m and ride a 52 / size S), and a €2,000 contribution towards the trip to France.
 
