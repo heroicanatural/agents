@@ -287,3 +287,9 @@ Cuidados:
 - Foto final no Canva: `MAHdJkELe5g`; arquivo em
   `exports/triton-sertoes-adesivo-heroica-sekai.jpg`. Rodapé: "Foto do
   veículo: Mitsubishi Motors Brasil, Triton Sertões, com simulação do adesivo."
+- 08/12, Roberto achou ruim a versão com adesivo montado à mão e pediu a
+  versão com adesivo gerada por IA sobre a foto oficial ("usa essa que criou
+  no começo que tá perfeita"). Slide final usa `MAHdJZFz3XQ`. Rodapé:
+  "Simulação de aplicação sobre foto da Mitsubishi Motors Brasil (Triton
+  Sertões)". A montagem manual (`MAHdJkELe5g`,
+  `exports/triton-sertoes-adesivo-heroica-sekai.jpg`) ficou só como arquivo.
