@@ -348,7 +348,7 @@ Thank you,
 
 ## 16. Allied Cycle Works
 
-*Reescrito em 08/12 para ir direto ao CEO (pedido do Roberto). Allied subiu para a primeira rodada de quadros.*
+*Reescrito em 08/12 para ir direto ao CEO (pedido do Roberto). Allied subiu para a primeira rodada de quadros. Bike em comodato: emprestada para a temporada e devolvida no fim do ano.*
 
 **To:** Drew Medlock (CEO), via pr@alliedcycleworks.com · **Cc:** rfcatao@gmail.com
 **Channel:** e-mail; on the same day, a LinkedIn connection request to Drew with the short note below
@@ -373,7 +373,7 @@ That last race is where I think the Able fits best. You built it with your racer
 
 What Allied gets: the Able in real use all season on my channels and Heroica's, three professional photo and video shoots with 12 months of image rights, the brand at every race and at Heroica's community events in Santa Catarina, and a short report after March, August and October with what was published and how it performed.
 
-My ask: an Able for the season (I'm 1.65 m and ride a 52 / size S) and a €2,000 contribution towards the trip to France.
+My ask: an Able on loan for the 2027 season, returned to you at the end of the year (I'm 1.65 m and ride a 52 / size S), and a €2,000 contribution towards the trip to France.
 
 The deck with the full season is attached. If it makes sense, I'd be glad to do a 20-minute call at whatever time suits you. Brazil is two to three hours ahead of Arkansas.
 
