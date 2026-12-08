@@ -17,6 +17,7 @@ Pedido do Roberto: "quero que escreva e-mails distintos para cada marca, com a p
 
 **Enviados:**
 - 08/12: Allied (Drew Medlock) e Parlee (John Harrison), com o valor de € 2.000 e sem anexo. Follow-up em 18/12 se não houver resposta.
+- 08/12: Yoeleo (Rio Banyubiru), formulário do site e DM, com € 2.000 e sem anexo. Follow-up em 18/12.
 
 **Antes de enviar, checar:**
 - [ ] Valor em reais onde ainda está "R$ [ ]" (marcas nacionais que não são de suplementação).
@@ -122,24 +123,40 @@ Obrigada,
 
 ## 5. Labici (3T no Brasil)
 
-**Para:** sócios ou marketing da Labici · **Cópia:** rfcatao@gmail.com
-**Canal:** contato da Labici; em paralelo a Rafa se inscreve no 3T Ambassador Program (us.3t.bike/pages/ambassador-program), já que a candidatura passa pelo dealer
-**Assunto:** Exploro no Mundial de gravel e num Ironman, com ativação nas concessionárias BMW
+*Reescrito em 08/12 para ir direto ao sócio, no formato de Allied, Parlee e Yoeleo: bike em comodato, sem anexo (deck só se pedirem), sem logo no uniforme. O valor do aporte para marcas nacionais de bike segue em aberto, então o e-mail pede a conversa, sem número.*
 
-Olá, time Labici,
+**Para:** Guga Santos, sócio e cofundador da Labici (com Maria Augusta), distribuidora exclusiva da 3T no Brasil desde 2010, São Paulo · **Cópia:** rfcatao@gmail.com
+**Canal:** contato do site labici.com.br pedindo encaminhamento ao Guga, ou LinkedIn dele. Em paralelo, a Rafa se inscreve no 3T Ambassador Program (us.3t.bike/pages/ambassador-program), que passa pelo dealer local.
+**Anexo:** nenhum. O deck em português só vai se pedirem.
+**Assunto:** Para o Guga: uma Exploro do Mundial de gravel ao Ironman 70.3 de Floripa
 
-Sou a Rafa Catão, atleta de gravel e triathlon de Florianópolis. Estou me inscrevendo no 3T Ambassador Program 2027 e, como a candidatura passa pelo dealer local, escrevo para vocês.
+Oi, Guga, tudo bem?
 
-Vi que a 3T BMW Exploro é vendida nas concessionárias BMW no Brasil. É um produto de luxo sem um rosto feminino que corra com ele. Proponho ser esse rosto em 2027: a UCI Gravel World Series em Camboriú em 7 de março (fui 2ª da minha categoria em 2025), o Mundial em Châtel em agosto, se a vaga vier, e o Ironman 70.3 de Floripa em outubro, pedalando a Exploro inteira.
+Sou a Rafa Catão, atleta de gravel, triathlon e ultra de Florianópolis, e fundadora da Heroica, uma marca de granola daqui.
 
-O programa da 3T pede conteúdo constante e eventos com o dealer, e é isso que eu já faço. Publico treino, fábrica e prova toda semana, organizo os Social Rides da Heroica e o Heroica Femme, um evento só para mulheres. Também tenho no currículo a BikingMan 555, como o Samuele, que corre ultra pela 3T.
+Li que a Labici nasceu das viagens de vocês dois para correr provas de ciclismo e Ironman lá fora, trazendo o que não existia aqui. A minha temporada 2027 é parecida com essa história, só que ao contrário: levar uma gravel do Brasil ao Mundial e trazer de volta para um Ironman.
 
-Tenho 1,65 m e uso quadro 52, tamanho S.
+Um pouco de mim. Em 2024, eu e minha parceira fomos a primeira dupla feminina do mundo a completar a BikingMan 555. Em 2025 fui 2ª da minha categoria na UCI Gravel World Series no Brasil e corri o Mundial na Holanda. Em 2026 fui a melhor brasileira na classificação para o Mundial e hoje sou embaixadora da prova.
 
-O que peço: Exploro em comodato na temporada, devolvida no fim do ano, como prevê o programa, e uma conversa sobre um aporte para a viagem ao Mundial, que poderia envolver a BMW em ativações nas concessionárias de Santa Catarina. Deck em anexo.
+Em 2027 é uma história só, numa bike só:
 
-Obrigada,
+- 7 de março: UCI Gravel World Series em Balneário Camboriú, a seletiva para o Mundial.
+- Fim de agosto: Mundial UCI de Gravel em Châtel, na França, se a vaga vier.
+- 24 de outubro: Ironman 70.3 de Florianópolis, pedalando os 90 km inteiros numa gravel.
+
+Quero fazer isso com uma Exploro. A 3T BMW Exploro chegou às concessionárias BMW e ainda não tem uma mulher correndo com ela no Brasil. E a pergunta "por que ela está de gravel?" no meio de um 70.3 vai aparecer justamente para o público que compra a próxima bike: ciclista de estrada e triatleta.
+
+O que a Labici e a 3T recebem: a Exploro em uso real o ano todo no meu perfil e no da Heroica, três captações profissionais de foto e vídeo com uso de imagem por 12 meses, a Exploro em todas as provas, a marca nos eventos da Heroica em Santa Catarina (Social Rides e Heroica Femme), e um relato depois de março, agosto e outubro com o que foi publicado e como performou. Se fizer sentido, ativações com as concessionárias BMW de Santa Catarina.
+
+O que peço: uma Exploro em comodato para a temporada 2027, devolvida no fim do ano (tenho 1,65 m e uso quadro 52, tamanho S), e uma conversa sobre um aporte para a viagem ao Mundial, que pode envolver a BMW. Vou me inscrever também no 3T Ambassador Program, que passa por vocês como dealer.
+
+Tenho um deck curto com a temporada inteira e mando quando for útil. Se quiser, a gente conversa por vídeo ou passo em São Paulo.
+
+Um abraço,
 [assinatura PT]
+
+**Follow-up (se não houver resposta em 10 dias, no mesmo fio):**
+> Oi, Guga, trazendo de volta para o topo da caixa. A seletiva é em 7 de março, então fecho a decisão da bike em janeiro. Se a Exploro não der para 2027, um não rápido também me ajuda. Obrigada, Rafa
 
 ## 6. Sense
 
