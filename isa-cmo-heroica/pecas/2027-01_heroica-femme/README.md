@@ -261,3 +261,18 @@ Cuidados:
   outras marcas.
 - Deck com 47 páginas.
 - Export: `exports/heroica-femme-2027_pagina-sekai-mitsubishi.png`.
+- 08/12, ajuste pedido pelo Roberto ("essa não é a all new triton 2027.
+  busque uma foto mais realista que condiza com o carro", com o link
+  mitsubishimotors.com.br/picapes/triton-sertoes): a foto gerada por IA saiu.
+  Entrou a foto oficial da Triton Sertões 2027 do site da Mitsubishi
+  (`MAHdJVh1kPo`, arquivo original `i5a0023`, estrada de terra entre
+  árvores). Alternativa oficial já no Canva: traseira 3/4 (`MAHdJevnHSY`).
+  O site foi liberado na rede do ambiente para baixar as fotos.
+- A foto oficial não tem o adesivo Heroica + Sekai. Uma versão com adesivo
+  feita por IA sobre a foto oficial (`MAHdJZFz3XQ`) ficou na biblioteca e
+  não foi usada, porque o gerador redesenha o carro. O texto do slide
+  descreve a aplicação; se a Sekai quiser ver o adesivo, montar à mão sobre
+  a foto oficial.
+- Rodapé trocado: crédito "Foto do veículo: Mitsubishi Motors Brasil,
+  Triton Sertões" no lugar de "imagem ilustrativa gerada"; texto do corpo
+  diz "Triton Sertões 2027".
