@@ -266,26 +266,45 @@ Thank you,
 
 ## 12. Parlee Cycles
 
-**To:** John Harrison (President & CEO), via press@parleecycles.com or info@parleecycles.com · **Cc:** rfcatao@gmail.com
-**Channel:** e-mail plus LinkedIn
-**Subject:** A Taos from a UCI gravel qualifier to an Ironman, and the first Parlee ambassador in Latin America
+*Reescrito em 08/12 para ir direto ao CEO (pedido do Roberto). Parlee subiu para a primeira rodada de quadros. Bike em comodato. Sem anexo: o deck só vai se ele pedir. Sem oferta de logo no uniforme.*
 
-Dear John,
+**To:** John Harrison (President & CEO), via press@parleecycles.com · **Cc:** rfcatao@gmail.com
+**Channel:** e-mail; on the same day, a LinkedIn connection request to John with the short note below
+**Anexo:** nenhum. O deck (`exports/media-kit-patrocinio-rafa-2027_EN.pdf`) só vai se ele pedir.
+**Subject:** For John Harrison: a Taos from the UCI Gravel Worlds to an Ironman, and Parlee's first ambassador in South America
 
-I'm Rafa Catão, a gravel and endurance athlete from Florianópolis, Brazil, and the founder of Heroica, a natural-food brand.
+Hi John,
 
-What caught my eye on your Athletes and Ambassadors page is that Jessy Carveth's results sit next to Jen Murphy's science and Gene Caffrey's story. Parlee treats a good story as part of performance. I'd like to bring one from the Southern Hemisphere.
+I'm Rafa Catão, a gravel and endurance racer from Florianópolis, Brazil. I also founded and run Heroica, a natural-food company, so I'm writing to you as one person building a brand to another.
 
-I race age group. I was 2nd in my category at the UCI Gravel World Series in Brazil in 2025, raced the Worlds in the Netherlands that year, and was the top Brazilian woman in the 2026 qualifier. I also finished the BikingMan 555 as part of the first women's pair to do it. In 2027: the UCI qualifier in Camboriú on 7 March, the Worlds in Châtel in late August if I qualify, and Ironman 70.3 Florianópolis in October on a gravel bike, the whole 90 km.
+I read that Parlee is growing its marketing and building out its ambassador program. Your Athletes and Ambassadors page already says a lot about how you see it: Jessy Carveth's results next to Jen Murphy's science and Gene Caffrey's story. I'd like to add one from the Southern Hemisphere and be the first Parlee ambassador in South America.
 
-The Taos is built for exactly that range, and one bike doing a World Championship and an Ironman in the same year is the clearest way to show it. I'd also love to tell the Beverly side of the story, the way your team did when they rode Unbound.
+A few things about me. In 2024, my partner and I were the first women's pair in the world to finish BikingMan 555. In 2025 I was 2nd in my age group at the UCI Gravel World Series in Brazil and raced the UCI Gravel Worlds in the Netherlands. In 2026 I was the top Brazilian woman in the qualifier, and I'm now an ambassador of the event.
 
-I'm 1.65 m and ride a size 52 / S.
+My 2027 season is one story told on one bike:
 
-My ask: a Taos on loan for the 2027 season, returned to you at the end of the year, and a €2,000 contribution towards the trip to France. I offer year-round content, three dedicated shoots with 12-month image rights and a results recap after each race block. Deck attached.
+- 7 March: UCI Gravel World Series, Balneário Camboriú, the qualifier for the Worlds.
+- Late August: UCI Gravel World Championships in Châtel, France, if I qualify.
+- 24 October: Ironman 70.3 Florianópolis, the most sought-after triathlon in Brazil, riding the full 90 km bike leg on a gravel bike.
 
-Best regards,
+The Taos is built for that range, and your own team showed it when they rode Unbound. One bike doing a World Championship and a 70.3 in the same year is the clearest proof of versatility I can think of, and it puts the Taos in front of the people here who buy their next bike: road cyclists and triathletes.
+
+What Parlee gets: the Taos in real use all season on my channels and Heroica's, three professional photo and video shoots with 12 months of image rights, the Taos at every race, Parlee at Heroica's community events in Santa Catarina, and a short report after March, August and October with what was published and how it performed.
+
+My ask: a Taos on loan for the 2027 season, returned to you at the end of the year (I'm 1.65 m and ride a 52 / size S), and a €2,000 contribution towards the trip to France.
+
+I have a short deck with the full season and can send it whenever it's useful. If it makes sense, I'd be glad to do a 20-minute call. Brazil is one to two hours ahead of Massachusetts.
+
+Thank you for your time.
+
+Best,
 [signature EN]
+
+**LinkedIn note (até 300 caracteres):**
+> Hi John, I'm Rafa Catão, a gravel racer and food-company founder from Brazil. I sent press@ a note for you: I'd like to be Parlee's first ambassador in South America, racing a Taos at the UCI Worlds and a 70.3 on gravel in 2027. Happy to share the deck here.
+
+**Follow-up (se não houver resposta em 10 dias, responder no mesmo fio):**
+> Hi John, bringing this back to the top of your inbox. The qualifier is on 7 March, so I'm closing my bike decision in January. If the Taos isn't possible for 2027, a quick no helps me just as much. Thanks, Rafa
 
 ## 13. Rotor (and Wheeltop EDS)
 
