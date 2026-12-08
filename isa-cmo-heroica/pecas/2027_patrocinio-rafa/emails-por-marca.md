@@ -12,6 +12,7 @@ Pedido do Roberto: "quero que escreva e-mails distintos para cada marca, com a p
 - A Rafa tem 1,65 m e usa quadro 52, tamanho S. Já está nos e-mails de bicicleta.
 - Cópia em todos os e-mails: rfcatao@gmail.com.
 - A Rafa não vai ao festival da Soul; o e-mail da Soul foi ajustado.
+- Bikes em comodato (08/12): em todos os e-mails de quadro, a bike é emprestada para a temporada e devolvida no fim do ano ("on loan for the 2027 season, returned to you at the end of the year"). Componentes, rodas avulsas e pneus seguem como pedido de produto.
 
 **Antes de enviar, checar:**
 - [ ] Valor em reais onde ainda está "R$ [ ]" (marcas nacionais que não são de suplementação).
@@ -47,7 +48,7 @@ Vi que vocês trouxeram o Érick para testar e contar a Seeker, e que o time tem
 
 Em troca entrego bastidor de treino e prova o ano todo, três captações profissionais dedicadas à Soul com uso de imagem por 12 meses, e ativações na Soul House: pedal feminino, degustação de Heroica, o que fizer sentido para vocês.
 
-Tenho 1,65 m e uso quadro 52, tamanho S. Mando o deck em anexo. Se fizer sentido, passo na Soul House ou na fábrica em Itajaí quando for melhor para vocês, para conversarmos em dez minutos.
+O que peço: uma Seeker em comodato para a temporada, devolvida no fim do ano. Tenho 1,65 m e uso quadro 52, tamanho S. Mando o deck em anexo. Se fizer sentido, passo na Soul House ou na fábrica em Itajaí quando for melhor para vocês, para conversarmos em dez minutos.
 
 Um abraço,
 [assinatura PT]
@@ -70,7 +71,7 @@ Como as embaixadoras de comunidade de vocês, eu também puxo pedal. Faço os So
 
 Tenho 1,65 m e uso quadro 52, tamanho S.
 
-O que peço: Crux ou Diverge para a temporada, kit e bike fit, no formato das embaixadoras, e uma conversa sobre um aporte para a viagem ao Mundial. Mando o deck em anexo.
+O que peço: uma Crux ou Diverge em comodato para a temporada, devolvida no fim do ano, kit e bike fit, no formato das embaixadoras, e uma conversa sobre um aporte para a viagem ao Mundial. Mando o deck em anexo.
 
 Obrigada,
 [assinatura PT]
@@ -131,7 +132,7 @@ O programa da 3T pede conteúdo constante e eventos com o dealer, e é isso que 
 
 Tenho 1,65 m e uso quadro 52, tamanho S.
 
-O que peço: Exploro em comodato na temporada, como prevê o programa, e uma conversa sobre um aporte para a viagem ao Mundial, que poderia envolver a BMW em ativações nas concessionárias de Santa Catarina. Deck em anexo.
+O que peço: Exploro em comodato na temporada, devolvida no fim do ano, como prevê o programa, e uma conversa sobre um aporte para a viagem ao Mundial, que poderia envolver a BMW em ativações nas concessionárias de Santa Catarina. Deck em anexo.
 
 Obrigada,
 [assinatura PT]
@@ -152,7 +153,7 @@ Uma Versa num pelotão de Ironman é uma imagem que ninguém produziu ainda, e a
 
 Tenho 1,65 m e uso quadro 52, tamanho S.
 
-Peço a Versa para a temporada e uma conversa sobre apoio à viagem ao Mundial. Entrego bastidor o ano todo e três captações profissionais dedicadas. Deck em anexo.
+Peço a Versa em comodato para a temporada, devolvida no fim do ano, e uma conversa sobre apoio à viagem ao Mundial. Entrego bastidor o ano todo e três captações profissionais dedicadas. Deck em anexo.
 
 Um abraço,
 [assinatura PT]
@@ -175,7 +176,7 @@ Proponho a Checkpoint nessa temporada, com conteúdo amarrado ao clube Trek no S
 
 Tenho 1,65 m e uso quadro 52, tamanho S.
 
-Peço a Checkpoint para a temporada e uma conversa sobre um aporte de R$ [ ]. Deck em anexo.
+Peço a Checkpoint em comodato para a temporada, devolvida no fim do ano, e uma conversa sobre um aporte de R$ [ ]. Deck em anexo.
 
 Obrigada,
 [assinatura PT]
@@ -192,7 +193,7 @@ Sou a Rafa Catão, atleta de gravel e triathlon de Florianópolis.
 
 A Caloi é a terceira marca de gravel mais usada no Brasil no Strava de 2026, e a gravel ainda não tem um rosto de prova. Em 2027 corro a UCI Gravel World Series em Camboriú (2ª da minha categoria em 2025), o Mundial em Châtel em agosto se a vaga vier, e o Ironman 70.3 de Floripa com uma gravel.
 
-Proponho mostrar que a gravel que o Brasil compra vai a um Mundial e aguenta um Ironman. Tenho 1,65 m e uso quadro 52, tamanho S. Peço bike para a temporada e uma conversa sobre um aporte de R$ [ ]. Deck em anexo.
+Proponho mostrar que a gravel que o Brasil compra vai a um Mundial e aguenta um Ironman. Tenho 1,65 m e uso quadro 52, tamanho S. Peço a bike em comodato para a temporada, devolvida no fim do ano, e uma conversa sobre um aporte de R$ [ ]. Deck em anexo.
 
 Um abraço,
 [assinatura PT]
@@ -211,7 +212,7 @@ O modelo de atleta parceira de vocês, como a Layla, é o que eu procuro. Em 202
 
 Tenho 1,65 m e uso quadro 52, tamanho S.
 
-Peço a bike de gravel para a temporada, em troca de conteúdo o ano todo. Deck em anexo.
+Peço a bike de gravel em comodato para a temporada, devolvida no fim do ano, em troca de conteúdo o ano todo. Deck em anexo.
 
 Obrigada,
 [assinatura PT]
@@ -226,7 +227,7 @@ Olá,
 
 Sou a Rafa Catão, atleta de gravel e triathlon de Florianópolis. A Liv é a única marca de bicicleta feita para mulheres e, no Brasil, ainda não tem uma mulher correndo gravel com ela.
 
-Em 2027 corro a UCI Gravel World Series em Camboriú, o Mundial em Châtel se a vaga vier e o Ironman 70.3 de Floripa com uma gravel. Também organizo o Heroica Femme, um evento só para mulheres, em janeiro. Proponho ser o primeiro rosto Liv do gravel no Brasil, com uma Revolt na temporada.
+Em 2027 corro a UCI Gravel World Series em Camboriú, o Mundial em Châtel se a vaga vier e o Ironman 70.3 de Floripa com uma gravel. Também organizo o Heroica Femme, um evento só para mulheres, em janeiro. Proponho ser o primeiro rosto Liv do gravel no Brasil, com uma Revolt em comodato na temporada, devolvida no fim do ano.
 
 Tenho 1,65 m e uso quadro 52, tamanho S.
 
@@ -257,7 +258,7 @@ Yoeleo has no rider in Latin America yet. I'd like to be that face, with year-ro
 
 I'm 1.65 m and ride a size 52 / S.
 
-What I'm asking for: a G21 frameset and wheels for the season, plus a €2,000 contribution towards the trip to France. My deck is attached.
+What I'm asking for: a G21 frameset and wheels on loan for the 2027 season, returned to you at the end of the year, plus a €2,000 contribution towards the trip to France. My deck is attached.
 
 Thank you,
 [signature EN]
@@ -280,7 +281,7 @@ The Taos is built for exactly that range, and one bike doing a World Championshi
 
 I'm 1.65 m and ride a size 52 / S.
 
-My ask: a Taos for the season and a €2,000 contribution towards the trip to France. I offer year-round content, three dedicated shoots with 12-month image rights and a results recap after each race block. Deck attached.
+My ask: a Taos on loan for the 2027 season, returned to you at the end of the year, and a €2,000 contribution towards the trip to France. I offer year-round content, three dedicated shoots with 12-month image rights and a results recap after each race block. Deck attached.
 
 Best regards,
 [signature EN]
@@ -404,7 +405,7 @@ A 32" gravel bike in a triathlon field is the most direct way to test your aero 
 
 One honest detail: I'm 1.65 m and ride a size 52 / S, and the Callis 32 starts at M. The 700c Callis in my size would carry the same story, and if a smaller 32" frame is ever on your roadmap, I'd love to be the one to race it.
 
-My ask: a Callis for the season and a €2,000 contribution towards the trip to France. Deck attached.
+My ask: a Callis on loan for the 2027 season, returned to you at the end of the year, and a €2,000 contribution towards the trip to France. Deck attached.
 
 Best regards,
 [signature EN]
@@ -423,7 +424,7 @@ Canyon has a Portuguese site for Brazil but no Brazilian rider telling the story
 
 I'm 1.65 m and ride a size 52 / S.
 
-My ask: a Grail for the season and a €2,000 contribution towards the trip to France, in exchange for Portuguese content for your Brazilian audience. Deck attached.
+My ask: a Grail on loan for the 2027 season, returned to you at the end of the year, and a €2,000 contribution towards the trip to France, in exchange for Portuguese content for your Brazilian audience. Deck attached.
 
 Best regards,
 [signature EN]
@@ -442,7 +443,7 @@ The MOG Squad already took ENVE gravel to Ireland and the Netherlands. I'd like 
 
 I'm 1.65 m and ride a size 52 / S.
 
-My ask: a MOG frameset and wheels for the season and a €2,000 contribution towards the trip to France. Deck attached.
+My ask: a MOG frameset and wheels on loan for the 2027 season, returned to you at the end of the year, and a €2,000 contribution towards the trip to France. Deck attached.
 
 Best regards,
 [signature EN]
@@ -495,7 +496,7 @@ Elves supported an entire women's team with Hess. With that team gone, there's r
 
 I'm 1.65 m and ride a size 52 / S.
 
-My ask: a Mori Aero X for the season and a €2,000 contribution towards the trip to France. Deck attached.
+My ask: a Mori Aero X on loan for the 2027 season, returned to you at the end of the year, and a €2,000 contribution towards the trip to France. Deck attached.
 
 Best regards,
 [signature EN]
@@ -509,7 +510,7 @@ Hello ICAN team,
 
 I'm Rafa Catão, an age-group gravel racer and triathlete from Florianópolis, Brazil. I'd like to apply to the Reviewer Program with a 2027 season that puts a gravel frame through three very different tests: the UCI Gravel World Series qualifier in Camboriú on 7 March (I was 2nd in my category in 2025), the Worlds in Châtel if I qualify, and Ironman 70.3 Florianópolis in October, riding the bike leg on a gravel bike.
 
-I'll publish the review in Portuguese and English on my account and on my food brand's account. Deck attached.
+The frame can come on loan for the season and go back to you at the end of the year. I'll publish the review in Portuguese and English on my account and on my food brand's account. Deck attached.
 
 Thank you,
 [signature EN]
@@ -545,7 +546,7 @@ SEKA is opening Europe and North America through distributors. I'd like to be th
 
 I'm 1.65 m and ride a size 52 / S.
 
-My ask: an ExAero GR for the season and a €2,000 contribution towards the trip to France. Deck attached.
+My ask: an ExAero GR on loan for the 2027 season, returned to you at the end of the year, and a €2,000 contribution towards the trip to France. Deck attached.
 
 Best regards,
 [signature EN]
@@ -566,7 +567,7 @@ I race age group: 2nd in my category at the UCI Gravel World Series in Brazil in
 
 I'm 1.65 m and ride a size 52 / S.
 
-My ask: a Terra for the season and a €2,000 contribution towards the trip to France. Deck attached.
+My ask: a Terra on loan for the 2027 season, returned to you at the end of the year, and a €2,000 contribution towards the trip to France. Deck attached.
 
 Best regards,
 [signature EN]
@@ -581,7 +582,7 @@ Dear Aaron,
 
 I'm Rafa Catão, a gravel and endurance athlete from Florianópolis, Brazil, and I make granola for a living.
 
-I know Mosaic doesn't run a sponsorship program, so I'll be brief. My 2027 season takes one gravel bike from a UCI qualifier in Brazil to the Worlds in Châtel and to Ironman 70.3 Florianópolis. If a titanium GT ever wanted that story, from a maker to a maker, I'd love to talk. I'm 1.65 m and ride a size 52 / S, so a custom build would fit me well. A build at an ambassador price would already make it possible. Deck attached.
+I know Mosaic doesn't run a sponsorship program, so I'll be brief. My 2027 season takes one gravel bike from a UCI qualifier in Brazil to the Worlds in Châtel and to Ironman 70.3 Florianópolis. If a titanium GT ever wanted that story, from a maker to a maker, I'd love to talk. I'm 1.65 m and ride a size 52 / S, so a custom build would fit me well. A build on loan for the 2027 season, returned to you at the end of the year, would already make it possible. Deck attached.
 
 Best regards,
 [signature EN]
