@@ -232,3 +232,32 @@ Cuidados:
 - Export: `exports/heroica-femme-2027_pagina-red-bull.png`.
 - Incidente: a primeira transação de edição se perdeu num reinício da sessão
   antes do commit; a página foi refeita e salva em seguida.
+
+### Rodada 8 (08/12): Sekai Mitsubishi
+
+- Pedido do Roberto: "crie um slide na apresentação do Heroica Femme para
+  Sekai Mitsubishi. pode usar o da dimas ford como base. Coloque uma L200
+  triton 2027 como exemplo."
+- A ordem do deck mudou desde a rodada 7: hoje a Dimas Ford é a página 36
+  (id `PBGSqcShXQRNDqtT`), depois de Jeep 32, Dimas 33, GND 34 e Ável 35.
+- Página 37 nova (id `PBVZgsXhZk21Tkhg`), duplicada da Dimas Ford logo em
+  seguida. Mesmo layout: rótulo "APLICAÇÃO · CARRO OFICIAL", título SEKAI
+  MITSUBISHI, foto 1100x619, texto à direita e disclaimer.
+- Foto `MAHdJQViVLs`, gerada a partir da Maverick (`MAHZ3QeNwXQ`): Triton
+  2027 prata, cabine dupla, mesma estrada de araucárias, bike no rack e kits
+  na caçamba, logo Heroica e "SEKAI MITSUBISHI" pequenos na porta traseira.
+  Uma primeira tentativa (`MAHdJa4Ve0Y`) veio como anúncio pronto, com texto
+  e logos inventados, e foi descartada.
+- Nome do carro: na geração atual a Mitsubishi vende a picape no Brasil só
+  como "Triton" (o nome L200 saiu com a nova geração). O slide diz "Triton
+  2027". Topo de linha 2027: Katana; versões GL, GLS, HPE, HPE-S e Katana
+  (Webmotors, Revista Carro). Se o Roberto preferir "L200 Triton", trocar.
+- Sekai Mitsubishi: concessionária na SC-401, Saco Grande, Florianópolis,
+  com outra unidade em São José (guia comercial; confirmar endereço).
+- Logo: só o nome em texto no título, como na Dimas Ford. Pedir o logo
+  oficial da Sekai e aplicar no canto superior direito.
+- Concorrência de categoria: Jeep DVA, Dimas Ford e agora Sekai Mitsubishi
+  disputam "carro oficial". Ao enviar para a Sekai, tirar as páginas das
+  outras marcas.
+- Deck com 47 páginas.
+- Export: `exports/heroica-femme-2027_pagina-sekai-mitsubishi.png`.
