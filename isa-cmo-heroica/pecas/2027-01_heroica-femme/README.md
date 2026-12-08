@@ -276,3 +276,14 @@ Cuidados:
 - Rodapé trocado: crédito "Foto do veículo: Mitsubishi Motors Brasil,
   Triton Sertões" no lugar de "imagem ilustrativa gerada"; texto do corpo
   diz "Triton Sertões 2027".
+- 08/12, pedido do Roberto: "quero a foto adesivada com heroica e sekai".
+  O adesivo foi aplicado sobre a foto oficial sem IA, para o carro continuar
+  idêntico: arte montada no Canva (logo oficial Heroica Trail Experience
+  `MAGyBs3DZ7c` + barra + "SEKAI MITSUBISHI" em negrito, design de rascunho
+  `DAHdJRyNNRk`, página 2), exportada com fundo transparente, convertida para
+  branco e aplicada com ffmpeg na porta traseira, com leve perspectiva e
+  desfoque para casar com a foto. A versão em vinho foi testada e descartada
+  porque some no cinza do carro.
+- Foto final no Canva: `MAHdJkELe5g`; arquivo em
+  `exports/triton-sertoes-adesivo-heroica-sekai.jpg`. Rodapé: "Foto do
+  veículo: Mitsubishi Motors Brasil, Triton Sertões, com simulação do adesivo."
