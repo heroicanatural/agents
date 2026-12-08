@@ -354,7 +354,7 @@ Thank you,
 
 **To:** Drew Medlock (CEO), via pr@alliedcycleworks.com · **Cc:** rfcatao@gmail.com
 **Channel:** e-mail; on the same day, a LinkedIn connection request to Drew with the short note below
-**Attachment:** EN deck in PDF (`exports/media-kit-patrocinio-rafa-2027_EN.pdf`)
+**Anexo:** nenhum. O deck (`exports/media-kit-patrocinio-rafa-2027_EN.pdf`) só vai se o Drew pedir (decisão do Roberto, 08/12).
 **Subject:** For Drew Medlock: the first Able racing in South America (UCI Worlds + a 70.3 on gravel)
 
 Hi Drew,
@@ -377,7 +377,7 @@ What Allied gets: the Able in real use all season on my channels and Heroica's, 
 
 My ask: an Able on loan for the 2027 season, returned to you at the end of the year (I'm 1.65 m and ride a 52 / size S), and a €2,000 contribution towards the trip to France.
 
-The deck with the full season is attached. If it makes sense, I'd be glad to do a 20-minute call at whatever time suits you. Brazil is two to three hours ahead of Arkansas.
+I have a short deck with the full season and can send it whenever it's useful. If it makes sense, I'd be glad to do a 20-minute call at whatever time suits you. Brazil is two to three hours ahead of Arkansas.
 
 Thank you for reading this far.
 
