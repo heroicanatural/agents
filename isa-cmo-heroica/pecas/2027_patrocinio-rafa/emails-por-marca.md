@@ -18,6 +18,7 @@ Pedido do Roberto: "quero que escreva e-mails distintos para cada marca, com a p
 **Enviados:**
 - 08/12: Allied (Drew Medlock) e Parlee (John Harrison), com o valor de € 2.000 e sem anexo. Follow-up em 18/12 se não houver resposta.
 - 08/12: Yoeleo (Rio Banyubiru), formulário do site e DM, com € 2.000 e sem anexo. Follow-up em 18/12.
+- 08/12: Labici/3T (Guga Santos) pronto; envio a confirmar com o Roberto.
 
 **Antes de enviar, checar:**
 - [ ] Valor em reais onde ainda está "R$ [ ]" (marcas nacionais que não são de suplementação).
@@ -39,24 +40,42 @@ Pedido do Roberto: "quero que escreva e-mails distintos para cada marca, com a p
 
 ## 1. Soul Cycles
 
-**Para:** Pablo Lucatelli (Projetos Especiais de Marketing) · **Cópia:** André Souto Maior (CEO), rfcatao@gmail.com
-**Canal:** LinkedIn do Pablo, ou contato do site com pedido de encaminhamento
-**Assunto:** A Seeker do Mundial de gravel ao 70.3 de Floripa
+*Reescrito em 08/12 para ir direto ao CEO, no formato dos outros quadros: bike em comodato, sem anexo, sem logo no uniforme. Vai ao André e não ao Pablo porque não está confirmado se o Pablo Lucatelli continua na Soul (ver nota em `marcas-por-nicho.md`); se ele estiver lá, entra em cópia. A Soul já recebeu o deck em novembro, então o e-mail é uma retomada. O valor do aporte para marcas nacionais de bike segue em aberto: o e-mail pede a conversa, sem número.*
 
-Oi, Pablo, tudo bem?
+**Para:** André Souto Maior (CEO) · **Cópia:** rfcatao@gmail.com; Pablo Lucatelli, se confirmado na Soul
+**Canal:** LinkedIn do André ou contato do site pedindo encaminhamento; DM curta no @soul_cycles no mesmo dia
+**Anexo:** nenhum (o deck foi em novembro; reenviar se pedirem)
+**Assunto:** Para o André: a Seeker da seletiva de Camboriú ao Ironman 70.3 de Floripa
 
-Sou a Rafa Catão, de Florianópolis. Corro gravel, triathlon e ultra, e sou fundadora da Heroica, uma marca de granola daqui.
+Oi, André, tudo bem?
 
-Escrevo porque a minha temporada 2027 acontece quase toda no quintal da Soul. Em 7 de março corro a UCI Gravel World Series em Camboriú, a 15 minutos da Soul House, que é a seletiva para o Mundial. Fui 2ª da minha categoria nessa prova em 2025, corri o Mundial na Holanda no mesmo ano e em 2026 fui a melhor brasileira na classificação. Se a vaga vier de novo, em agosto vou a Châtel, na França. Em outubro faço o Ironman 70.3 de Floripa pedalando uma gravel, os 90 km inteiros. No meio do ano tem as etapas do Gravellands.
+Sou a Rafa Catão, atleta de gravel, triathlon e ultra de Florianópolis, e fundadora da Heroica, uma marca de granola daqui. Mandei o meu material para a Soul em novembro e volto agora com a temporada 2027 fechada, porque ela acontece quase toda no quintal de vocês.
 
-Vi que vocês trouxeram o Érick para testar e contar a Seeker, e que o time tem a Ana Paula Finco e a Karen. O que eu proponho é outra ponta dessa história: uma mulher adulta, amadora, que treina antes de abrir a fábrica e corre com a Seeker do Mundial ao Ironman, mostrando que a mesma bike faz as duas coisas. Ninguém pedala gravel num 70.3 no Brasil. A pergunta "por que ela está de gravel?" vai aparecer no pelotão inteiro.
+Um pouco de mim. Em 2024, eu e minha parceira fomos a primeira dupla feminina do mundo a completar a BikingMan 555. Em 2025 fui 2ª da minha categoria na UCI Gravel World Series em Camboriú e corri o Mundial na Holanda. Em 2026 fui a melhor brasileira na classificação para o Mundial e hoje sou embaixadora da prova.
 
-Em troca entrego bastidor de treino e prova o ano todo, três captações profissionais dedicadas à Soul com uso de imagem por 12 meses, e ativações na Soul House: pedal feminino, degustação de Heroica, o que fizer sentido para vocês.
+Em 2027 é uma história só, numa bike só:
 
-O que peço: uma Seeker em comodato para a temporada, devolvida no fim do ano. Tenho 1,65 m e uso quadro 52, tamanho S. Mando o deck em anexo. Se fizer sentido, passo na Soul House ou na fábrica em Itajaí quando for melhor para vocês, para conversarmos em dez minutos.
+- 7 de março: UCI Gravel World Series em Balneário Camboriú, a poucos minutos da Soul House, a seletiva para o Mundial.
+- Ao longo do ano: etapas do Gravellands, que a Soul apoia.
+- Fim de agosto: Mundial UCI de Gravel em Châtel, na França, se a vaga vier.
+- 24 de outubro: Ironman 70.3 de Florianópolis, pedalando os 90 km inteiros numa gravel.
+
+Vi que vocês trouxeram o Érick para testar e contar a Seeker, e que o Soul Extreme Racing tem mulheres fortes na elite. O que eu proponho é a outra ponta dessa história: uma mulher adulta, amadora, que treina antes de abrir a fábrica e leva a Seeker do Mundial ao Ironman, mostrando que a mesma bike faz as duas coisas. Ninguém pedala gravel num 70.3 no Brasil, e a pergunta "por que ela está de gravel?" vai aparecer para o público que compra a próxima bike: ciclista de estrada e triatleta.
+
+O que a Soul recebe: a Seeker em uso real o ano todo no meu perfil e no da Heroica, três captações profissionais de foto e vídeo com uso de imagem por 12 meses, a Seeker em todas as provas, ativações na Soul House (pedal feminino, degustação de Heroica, o que fizer sentido) e a Soul nos eventos da Heroica em Santa Catarina, como o Heroica Femme, além de um relato depois de março, agosto e outubro com o que foi publicado e como performou.
+
+O que peço: uma Seeker em comodato para a temporada 2027, devolvida no fim do ano (tenho 1,65 m e uso quadro 52, tamanho S), e uma conversa sobre um aporte para a viagem ao Mundial.
+
+Se fizer sentido, passo na Soul House ou na fábrica em Itajaí na hora que for melhor para vocês. Dez minutos bastam.
 
 Um abraço,
 [assinatura PT]
+
+**DM no Instagram (@soul_cycles):**
+> Oi, time Soul! Sou a Rafa Catão, de Floripa. Mandei para o André a minha proposta para correr 2027 de Seeker: seletiva UCI em Camboriú, Mundial em Châtel e o Ironman 70.3 de Floripa de gravel. Se puderem garantir que chegue até ele, agradeço muito!
+
+**Follow-up (se não houver resposta em 10 dias, no mesmo fio):**
+> Oi, André, trazendo de volta para o topo da caixa. A seletiva é em 7 de março, então fecho a decisão da bike em janeiro. Se a Seeker não der para 2027, um não rápido também me ajuda. Obrigada, Rafa
 
 ## 2. Specialized Brasil
 
