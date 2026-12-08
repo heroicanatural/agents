@@ -348,26 +348,45 @@ Thank you,
 
 ## 16. Allied Cycle Works
 
+*Reescrito em 08/12 para ir direto ao CEO (pedido do Roberto). Allied subiu para a primeira rodada de quadros.*
+
 **To:** Drew Medlock (CEO), via pr@alliedcycleworks.com · **Cc:** rfcatao@gmail.com
-**Channel:** e-mail with subject "athlete sponsorship"; LinkedIn
-**Subject:** Athlete sponsorship: the Able from a UCI qualifier in Brazil to an Ironman
+**Channel:** e-mail; on the same day, a LinkedIn connection request to Drew with the short note below
+**Attachment:** EN deck in PDF (`exports/media-kit-patrocinio-rafa-2027_EN.pdf`)
+**Subject:** For Drew Medlock: the first Able racing in South America (UCI Worlds + a 70.3 on gravel)
 
-Dear Drew,
+Hi Drew,
 
-I'm Rafa Catão, a gravel and endurance athlete from Florianópolis, Brazil, and the founder of Heroica, a natural-food brand.
+I'm Rafa Catão, a gravel and endurance racer from Florianópolis, Brazil. I'm writing to you directly because, besides racing, I founded and run Heroica, a natural-food company with its own small factory. I know what it takes to make something by hand and get people to notice it, and that's what I'd like to do with the Able in 2027.
 
-I read Anna Yamauchi's story, from competitive amateur to full-time privateer on an Able, and Lea Davison's words about equal sponsorship for men and women when she signed. Both are part of why I'm writing to Allied.
+Every Allied rider is in the US today. I'd like to be the first one racing an Able in South America.
 
-I race age group. I was 2nd in my category at the UCI Gravel World Series in Brazil in 2025, raced the Worlds in the Netherlands that year, and was the top Brazilian woman in the 2026 qualifier. In 2027: the UCI qualifier in Camboriú on 7 March, the Worlds in Châtel in late August if I qualify, and Ironman 70.3 Florianópolis in October, riding the full bike leg on a gravel bike.
+A few things about me. In 2024, my partner and I were the first women's pair in the world to finish BikingMan 555. In 2025 I was 2nd in my age group at the UCI Gravel World Series in Brazil and raced the UCI Gravel Worlds in the Netherlands. In 2026 I was the top Brazilian woman in the qualifier, and I'm now an ambassador of the event.
 
-The new Able was designed with your racers to be fast. A 70.3 on an Able is the most public speed test it could get in Brazil, where Allied has no rider yet. I also run a food factory, and I'd love to tell the "handmade in Arkansas" story next to mine.
+My 2027 season is one story told on one bike:
 
-I'm 1.65 m and ride a size 52 / S.
+- 7 March: UCI Gravel World Series, Balneário Camboriú, the qualifier for the Worlds.
+- Late August: UCI Gravel World Championships in Châtel, France, if I qualify.
+- 24 October: Ironman 70.3 Florianópolis, the most sought-after triathlon in Brazil, riding the full 90 km bike leg on a gravel bike.
 
-My ask: an Able for the season and a €2,000 contribution towards the trip to France. Deck attached.
+That last race is where I think the Able fits best. You built it with your racers to be the fast gravel bike. Riding it through a 70.3 bike leg, among hundreds of tri bikes, is a speed test nobody here has seen, in front of exactly the people who buy their next bike: road cyclists and triathletes. I'll document the whole build-up: fit, setup, training, race day and numbers.
 
-Best regards,
+What Allied gets: the Able in real use all season on my channels and Heroica's, three professional photo and video shoots with 12 months of image rights, the brand at every race and at Heroica's community events in Santa Catarina, and a short report after March, August and October with what was published and how it performed.
+
+My ask: an Able for the season (I'm 1.65 m and ride a 52 / size S) and a €2,000 contribution towards the trip to France.
+
+The deck with the full season is attached. If it makes sense, I'd be glad to do a 20-minute call at whatever time suits you. Brazil is two to three hours ahead of Arkansas.
+
+Thank you for reading this far.
+
+Best,
 [signature EN]
+
+**LinkedIn note (até 300 caracteres):**
+> Hi Drew, I'm Rafa Catão, a gravel racer and food-company founder from Brazil. I just sent pr@ a note for you: I'd like to be the first Allied rider in South America, racing an Able at the UCI Worlds and a 70.3 on gravel in 2027. Happy to share the deck here.
+
+**Follow-up (se não houver resposta em 10 dias, responder no mesmo fio):**
+> Hi Drew, just bringing this back to the top of your inbox. The qualifier is on 7 March, so I'm closing my bike decision in January. If the Able isn't possible for 2027, a quick no helps me just as much. Thanks, Rafa
 
 ## 17. Avona
 
