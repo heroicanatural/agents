@@ -13,6 +13,7 @@ Pedido do Roberto: "quero que escreva e-mails distintos para cada marca, com a p
 - Cópia em todos os e-mails: rfcatao@gmail.com.
 - A Rafa não vai ao festival da Soul; o e-mail da Soul foi ajustado.
 - Bikes em comodato (08/12): em todos os e-mails de quadro, a bike é emprestada para a temporada e devolvida no fim do ano ("on loan for the 2027 season, returned to you at the end of the year"). Componentes, rodas avulsas e pneus seguem como pedido de produto.
+- Uniforme (08/12): nenhum e-mail oferece logo no uniforme, que é da AR Sports e só recebe outras marcas combinando caso a caso. A contrapartida é a bike ou o produto em uso real. Na Specialized, "kit" (roupa) virou capacete e sapatilha.
 
 **Antes de enviar, checar:**
 - [ ] Valor em reais onde ainda está "R$ [ ]" (marcas nacionais que não são de suplementação).
@@ -71,7 +72,7 @@ Como as embaixadoras de comunidade de vocês, eu também puxo pedal. Faço os So
 
 Tenho 1,65 m e uso quadro 52, tamanho S.
 
-O que peço: uma Crux ou Diverge em comodato para a temporada, devolvida no fim do ano, kit e bike fit, no formato das embaixadoras, e uma conversa sobre um aporte para a viagem ao Mundial. Mando o deck em anexo.
+O que peço: uma Crux ou Diverge em comodato para a temporada, devolvida no fim do ano, capacete, sapatilha e bike fit, no formato das embaixadoras, e uma conversa sobre um aporte para a viagem ao Mundial. Mando o deck em anexo.
 
 Obrigada,
 [assinatura PT]
@@ -372,7 +373,7 @@ My 2027 season is one story told on one bike:
 
 That last race is where I think the Able fits best. You built it with your racers to be the fast gravel bike. Riding it through a 70.3 bike leg, among hundreds of tri bikes, is a speed test nobody here has seen, in front of exactly the people who buy their next bike: road cyclists and triathletes. I'll document the whole build-up: fit, setup, training, race day and numbers.
 
-What Allied gets: the Able in real use all season on my channels and Heroica's, three professional photo and video shoots with 12 months of image rights, the brand at every race and at Heroica's community events in Santa Catarina, and a short report after March, August and October with what was published and how it performed.
+What Allied gets: the Able in real use all season on my channels and Heroica's, three professional photo and video shoots with 12 months of image rights, the Able at every race, and Allied at Heroica's community events in Santa Catarina, and a short report after March, August and October with what was published and how it performed.
 
 My ask: an Able on loan for the 2027 season, returned to you at the end of the year (I'm 1.65 m and ride a 52 / size S), and a €2,000 contribution towards the trip to France.
 
@@ -641,7 +642,7 @@ Minha temporada 2027 tem três provas em que a estratégia de nutrição decide 
 
 A Heroica cuida do meu café da manhã e do lanche. O que falta é o parceiro de prova: gel, carboidrato e eletrólito para o treino longo e para o dia da corrida. Quero mostrar essa estratégia com transparência, quanto eu como, quando e com o quê, em português, para um público que treina e compra.
 
-O que peço: produtos para a temporada inteira e um aporte de R$ 1.000. Em troca, entrego conteúdo de estratégia de nutrição antes de cada prova, a marca presente nos treinos e no dia da prova, e um relato depois de cada bloco. Deck em anexo.
+O que peço: produtos para a temporada inteira e um aporte de R$ 1.000. Em troca, entrego conteúdo de estratégia de nutrição antes de cada prova, o produto em uso nos treinos e no dia da prova, e um relato depois de cada bloco. Deck em anexo.
 
 Um abraço,
 [assinatura PT]
@@ -660,7 +661,7 @@ A Z2 está no bolso de quem pedala e faz triathlon no Brasil, e a minha temporad
 
 Calor, prova longa e transição entre modalidades são exatamente o terreno de carboidrato e eletrólito. Proponho contar isso em conteúdo de treino e de prova, mostrando o planejamento de cada etapa.
 
-O que peço: produtos para o ano e um aporte de R$ 1.000. Entrego bastidor de treino e prova o ano todo e a marca presente em cada etapa. Deck em anexo.
+O que peço: produtos para o ano e um aporte de R$ 1.000. Entrego bastidor de treino e prova o ano todo e o produto em uso em cada etapa. Deck em anexo.
 
 Obrigada,
 [assinatura PT]
