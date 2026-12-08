@@ -15,6 +15,9 @@ Pedido do Roberto: "quero que escreva e-mails distintos para cada marca, com a p
 - Bikes em comodato (08/12): em todos os e-mails de quadro, a bike é emprestada para a temporada e devolvida no fim do ano ("on loan for the 2027 season, returned to you at the end of the year"). Componentes, rodas avulsas e pneus seguem como pedido de produto.
 - Uniforme (08/12): nenhum e-mail oferece logo no uniforme, que é da AR Sports e só recebe outras marcas combinando caso a caso. A contrapartida é a bike ou o produto em uso real. Na Specialized, "kit" (roupa) virou capacete e sapatilha.
 
+**Enviados:**
+- 08/12: Allied (Drew Medlock) e Parlee (John Harrison), com o valor de € 2.000 e sem anexo. Follow-up em 18/12 se não houver resposta.
+
 **Antes de enviar, checar:**
 - [ ] Valor em reais onde ainda está "R$ [ ]" (marcas nacionais que não são de suplementação).
 - [ ] Nome e cargo do destinatário no LinkedIn quando a confiança for média ou baixa (`tomadores-de-decisao.md`).
@@ -243,26 +246,43 @@ Obrigada,
 
 ## 11. Yoeleo
 
+*Reescrito em 08/12 para ir ao general manager, no mesmo formato de Allied e Parlee: bike em comodato, € 2.000, sem anexo (deck só se pedirem), sem logo no uniforme.*
+
 **To:** Rio Banyubiru (General Manager) · **Cc:** rfcatao@gmail.com
-**Channel:** contact form at yoeleobike.com, asking for the sponsored riders team; Instagram DM
-**Subject:** Daria's story, Southern Hemisphere edition: G21 from the UCI qualifier to an Ironman
+**Channel:** formulário de contato em yoeleobike.com, pedindo encaminhamento ao Rio e ao time de sponsored riders; no mesmo dia, DM curta no @yoeleo. Antes, abrir o @yoeleobrasil: se for distribuidor oficial, mandar a DM para ele também.
+**Anexo:** nenhum. O deck em inglês só vai se pedirem.
+**Subject:** For Rio Banyubiru: Daria's story, Southern Hemisphere edition (a G21 from the UCI Worlds to an Ironman)
 
 Hi Rio,
 
-I'm Rafa Catão, a gravel and endurance athlete from Florianópolis, Brazil, and the founder of a small natural-food brand.
+I'm Rafa Catão, a gravel and endurance racer from Florianópolis, Brazil, and the founder of Heroica, a natural-food company.
 
-I read both of your posts about Daria Pravilova's win at the 2025 Worlds: the flat on the recon, the calm in the chaos. That story is the reason I'm writing, because mine is very close to it. I'm a woman in my 30s who races age group. I was 2nd in my category at the UCI Gravel World Series in Brazil in 2025, raced the Worlds in Limburg the same year, and was the top Brazilian woman in the 2026 qualifier.
+I read both of your posts about Daria Pravilova's win at the 2025 Worlds, the flat on the recon and the calm in the chaos. That story is why I'm writing to Yoeleo, because mine is close to it: an age-group woman who trains around a full-time job and races the UCI Worlds.
 
-My 2027 season has three chapters: the UCI qualifier in Camboriú on 7 March, the Worlds in Châtel in late August if I qualify, and Ironman 70.3 Florianópolis in October, riding the full 90 km on a gravel bike. A G21 in the middle of a triathlon field is something nobody has filmed yet, and it answers the question every road rider asks about gravel bikes: is it fast enough?
+A few things about me. In 2024, my partner and I were the first women's pair in the world to finish BikingMan 555. In 2025 I was 2nd in my age group at the UCI Gravel World Series in Brazil and raced the Worlds in Limburg. In 2026 I was the top Brazilian woman in the qualifier, and I'm now an ambassador of the event.
 
-Yoeleo has no rider in Latin America yet. I'd like to be that face, with year-round training and race content in Portuguese and English and three dedicated professional shoots with 12-month image rights.
+My 2027 season is one story told on one bike:
 
-I'm 1.65 m and ride a size 52 / S.
+- 7 March: UCI Gravel World Series, Balneário Camboriú, the qualifier for the Worlds.
+- Late August: UCI Gravel World Championships in Châtel, France, if I qualify.
+- 24 October: Ironman 70.3 Florianópolis, the most sought-after triathlon in Brazil, riding the full 90 km bike leg on a gravel bike.
 
-What I'm asking for: a G21 frameset and wheels on loan for the 2027 season, returned to you at the end of the year, plus a €2,000 contribution towards the trip to France. My deck is attached.
+A G21 in the middle of a triathlon field is something nobody has filmed yet, and it answers the question every road rider asks about gravel bikes: is it fast enough? I couldn't find a Yoeleo rider in South America, and I'd like to be that face.
+
+What Yoeleo gets: the G21 in real use all season on my channels and Heroica's, in Portuguese and English, three professional photo and video shoots with 12 months of image rights, the G21 at every race, Yoeleo at Heroica's community events in Santa Catarina, and a short report after March, August and October with what was published and how it performed.
+
+My ask: a G21 frameset and wheels on loan for the 2027 season, returned to you at the end of the year (I'm 1.65 m and ride a 52 / size S), and a €2,000 contribution towards the trip to France.
+
+I have a short deck with the full season and can send it whenever it's useful, and I'd be glad to do a call at a time that works in your time zone.
 
 Thank you,
 [signature EN]
+
+**DM no Instagram (@yoeleo e, se for distribuidor, @yoeleobrasil):**
+> Hi Yoeleo team! I'm Rafa Catão, a gravel racer from Brazil. Daria's 2025 Worlds story is the reason I'm writing: I'd like to race a G21 from the UCI qualifier to the Worlds in Châtel and an Ironman 70.3 on gravel in 2027. I've just sent a note to Rio through your contact form. Could you make sure it reaches him? Thank you!
+
+**Follow-up (se não houver resposta em 10 dias, pelo mesmo canal):**
+> Hi Rio, bringing this back to the top. The qualifier is on 7 March, so I'm closing my bike decision in January. If the G21 isn't possible for 2027, a quick no helps me just as much. Thanks, Rafa
 
 ## 12. Parlee Cycles
 
