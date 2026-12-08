@@ -53,11 +53,51 @@ Dentro de cada nicho, a ordem é a da chance de patrocínio (nota de 1 a 5, de `
 
 ## 3. Suplementação
 
-Pedido definido pelo Roberto: produtos para o ano mais R$ 1.000. E-mails 30 a 34 (Mude, Z2, Carboplex, Essential Nutrition, Nutrata). Instagram, decisores, embaixadores e ordem de prioridade: pesquisa em andamento, entra aqui quando voltar.
+Pedido definido pelo Roberto: produtos para o ano mais R$ 1.000. Instagram com status "busca" (o Instagram não abre sem login daqui). Cargos vêm de imprensa e precisam de conferência no LinkedIn antes do envio; onde a fonte é antiga, está dito.
+
+**Primeira rodada sugerida:** Z2, Essential, Probiótica, GU Brasil, Vitafor.
+
+| # | Marca | Nota | Instagram | Decisor | Por que | E-mail |
+|---|---|---|---|---|---|---|
+| 1 | Z2 Performance | 4 | @z2performance (busca) | Victor Castello Branco, fundador e CEO; Vinicius Savaya Lima, marketing (fonte de 2024) | Marca nativa de endurance (gel, eletrólito). Patrocina triathlon, XCO e ultra, mas não tem ninguém no gravel | 31 |
+| 2 | Essential Nutrition | 4 | @essential_nutrition (busca) | Bruno Urban, CMO (fonte antiga); Paulo Urban, CEO do Essentia Group | Empresa da Grande Florianópolis, tem linha de endurance e nenhum atleta de endurance público: argumento de "atleta da casa" | 33 |
+| 3 | Probiótica (Grupo Supley) | 3 | @probioticaoficial (busca) | Ana Leão, gerente de marketing (2025); Mariane Morelli, CEO do grupo | Já investe em ciclismo amador (Giro Ride Like a Pro Brasil, L'Étape) e tem triatletas (Rafael Falsarella, Amanda Galarda) | sem e-mail |
+| 4 | GU Energy Brasil | 3 | @guenergybr (busca) | importador não identificado | Conta pequena, sem atleta atual: tende a aceitar atleta amadora com bom conteúdo | sem e-mail |
+| 5 | Vitafor | 3 | @vitafornutrientes (busca) | Debora Dutra, diretora de marketing (2026) | Whey oficial do Circuito IRONMAN Brasil 2026, campanha "preparação invisível": amadora que concilia empresa e treino rumo ao 70.3 Floripa | sem e-mail |
+| 6 | Atlhetica Nutrition (dona do Carboplex) | 3 | @atlheticanutrition (busca) | fundador e CEO (nome diverge entre fontes) | O Carboplex é produto da Atlhetica, não marca separada. Tem programa de influenciadores aberto e linha GO! de endurance | 32, redirecionar para a Atlhetica |
+| 7 | 226ERS Brasil | 3 | @226ersbr (busca) | distribuidor não confirmado; a loja do Márcio May em Floripa revende | Marca espanhola do circuito IRONMAN, sem embaixador brasileiro | sem e-mail |
+| 8 | Bananinha Palmital | 3, com ressalva | @bananinhapalmital (busca) | não identificado | Já patrocina ciclistas (Tamires Radatz, Luiz Cocuzzi). Ressalva: é snack natural, encosta na Heroica; só com exclusividade limitada a "fruta em prova" | sem e-mail |
+| 9 | Maurten (importadora Event Supply) | 2 | não localizado | nenhum nome | Premium, voltada a elite | sem e-mail |
+| 10 | Growth Supplements | 2 | @growthsupplements (busca) | Rafael Montalvão, CMO (desde out/2025); Diego Freitas, CEO (2026) | Sede em Tijucas/SC; CMO fala em comunidade de creators. Foco em musculação | sem e-mail |
+| 11 | Nutrata | 1 | @nutrata (busca) | Leonardo Sbravate de Abreu, diretor de marketing | Concorre com a Heroica em snack e proteína. Sugiro não enviar | 34, segurar |
+| 12 | Integralmedica | 1 | @integralmedica (busca) | Márcio Avólio, diretor de marketing (2025) | Só patrocina estrelas (Medina, Italo) | sem e-mail |
+| 13 | Max Titanium (Grupo Supley) | 1 | @maxtitaniumsuplementos (busca) | Eduardo Jardinovsky, gerente de marketing (2025) | Fisiculturismo; o grupo se aborda pela Probiótica | sem e-mail |
+| 14 | Mude | sem nota | não localizado | não localizado | Nenhuma marca de suplemento "Mude" apareceu na busca. Preciso do site ou do @ com a Rafa | 30 |
 
 ## 4. Cosméticos e proteção solar
 
-Candidatas do primeiro levantamento: Hey Sun (já apoiou o HTX 2026), ISDIN, Episol/Mantecorp, Sallve, Simple Organic, Adcos, La Roche-Posay, Avène. Instagram, decisores, embaixadores e ordem: pesquisa em andamento. Pedido e e-mails: a definir com o Roberto (sugestão: produtos para o ano mais um aporte pequeno, no mesmo formato da suplementação).
+Pedido ainda a definir com o Roberto (sugestão: produtos para o ano mais um valor pequeno, no formato da suplementação). Nenhum e-mail escrito ainda.
+
+**Primeira rodada sugerida:** Hey Sun, Episol/Mantecorp, Bepantol Derma, La Roche-Posay, Adcos (com Cativa Natureza como alternativa local).
+
+| # | Marca | Nota | Instagram | Decisor | Por que |
+|---|---|---|---|---|---|
+| 1 | Hey Sun | 5 | não localizado | contato do apoio ao HTX 2026 | Relação já existe: renovar como patrocínio da atleta, além do evento. Preciso do @ com a Rafa ou com quem fechou o HTX |
+| 2 | Episol / Mantecorp Skincare (Hypera) | 3 | @mantecorpskincare (busca); @episol está inativo | Adalmario Couto, diretor executivo da BU Skincare | Protetor oficial do WSL Layback Pro Floripa 2026: já ativa em SC. Teste do Episol Stick em 8 a 30 horas de sol |
+| 3 | Bepantol Derma (Bayer) | 3 | @bepantolderma (busca) | Andrea Guerriero, gerente de Bepantol Derma | Patrocina atletas de skate, BMX e break. Uso real em ultra: atrito de selim e pele depois de 555 km |
+| 4 | La Roche-Posay Brasil | 3 | @larocheposaybr (busca) | não confirmado (a diretora anterior foi para Lancôme) | Protetor oficial do IRONMAN Rio 2025, tem triatleta (Guilherme Vaz). Rafa como voz feminina no 70.3 Floripa 2027 |
+| 5 | Adcos | 3 | @oficialadcos (busca) | Camila Carvalho, head de marketing (sem data) | Patrocina Bia Haddad e Italo Ferreira; vende stick FPS 80 "para corrida" e não tem atleta de endurance |
+| 6 | Cativa Natureza | 3 | @cativanatureza (busca) | Rose Bezecry, fundadora | Marca natural com loja em Itajaí: collab "duas marcas naturais do Sul" |
+| 7 | ISDIN Brasil | 3 | @isdin.brasil (busca) | Wellington Santos, operação Brasil (título varia) | Estratégia global "esporte e prevenção" (Alcaraz); no Brasil só tem atriz |
+| 8 | Australian Gold (Grupo Boticário) | 3 | @australiangoldbrasil (busca) | não identificado | Medina como embaixador; ativações de verão em Balneário Camboriú e Floripa, no mesmo litoral do UCI Gravel de março |
+| 9 | Sallve | 2 | @sallve (busca) | Daniel Wjuniski, CEO; Kamila Fonseca, marketing (fonte de ~2023) | Stick "para corrida e surfe", sem atleta |
+| 10 | Simple Organic | 2 | @simpleorganic (busca) | Patricia Lima, fundadora | Clean beauty, sem atleta |
+| 11 | Avène Brasil (Pierre Fabre) | 2 | @avenebrasil (busca) | Alejandra Luna, diretora de marketing (out/2026) | Diretora recém-chegada; patrocina a vela |
+| 12 | Nivea Sun | 2 | @niveabrasil (busca) | Marcela Faconti, diretora de marketing (jan/2026) | Marca de massa, entra por agência de influência |
+| 13 | Needs (RD Saúde) | 1 | @somosneeds (busca) | Renata Mascarenhas, Marcas Próprias RD | Marca própria de farmácia, sem histórico de patrocínio |
+| 14 | Banana Boat (Edgewell) | 1 | não localizado | não identificado | Sem operação de marketing visível no Brasil |
+
+**Fontes principais (suplementação e cosmético):** z2performance.com/pages/atletas; Máquina do Esporte (Z2 2024, Integralmedica, Growth); Revista Suplementação e NSC Total (Essential); Juventude BM e Itaquera em Notícias (Probiótica 2025); Marcas pelo Mundo e UAI (Vitafor IRONMAN 2026); Giro News (Atlhetica, Nutrata); Meio & Mensagem (Bananinha Palmital, Avène); Portal G e Aurora Cultural (Episol 2026); Mundo do Marketing e Propmark (Bepantol, Adcos); I Love Corrida (La Roche-Posay IRONMAN Rio 2025); 2Playbook (ISDIN); Promoview (Australian Gold); Forbes (Nivea 2026); CB Insights (Sallve).
 
 ## Nota · quem cuida do marketing da Specialized Brasil (busca de 08/12)
 

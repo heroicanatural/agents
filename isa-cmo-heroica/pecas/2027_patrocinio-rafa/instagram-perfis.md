@@ -79,3 +79,11 @@ Marcas de suplementação (Mude, Z2, Carboplex, Essential Nutrition, Nutrata).
 ## LinkedIn dos decisores (para a abordagem pessoal)
 
 Pablo Lucatelli e André Souto Maior (Soul), Juliano Mol Xavier (Shimano LatAm), Caiê Botelho e Marcelo Maciel (Proparts), Fiona Swartz (Specialized), John Harrison (Parlee), Drew Medlock (Allied), Jonas Müller e Max Koch (Avona), Stefan Wyman e Andreas Walzer (Canyon), Lander Aperribay (Orbea), Philipp Jahn (Schwalbe), Stephen Cai (Winspace), Mae Lee (Farsports).
+
+## Suplementação e cosméticos (busca de 08/12)
+
+Todos com status "busca": o Instagram não abre sem login daqui. Conferir nome e bio no app antes de seguir.
+
+**Suplementação:** @z2performance, @essential_nutrition, @probioticaoficial, @guenergybr, @vitafornutrientes, @atlheticanutrition (dona do Carboplex), @226ersbr, @bananinhapalmital, @growthsupplements, @nutrata, @integralmedica, @maxtitaniumsuplementos. Sem perfil encontrado: Mude, Maurten Brasil.
+
+**Cosméticos e proteção solar:** @mantecorpskincare (Episol; o @episol está inativo), @bepantolderma, @larocheposaybr, @oficialadcos, @cativanatureza, @isdin.brasil, @australiangoldbrasil, @sallve, @simpleorganic, @avenebrasil, @niveabrasil, @somosneeds. Sem perfil encontrado: Hey Sun, Banana Boat Brasil.
