@@ -8,6 +8,8 @@ Como li o print: a lista de preços com Specialized Crux e Diverge, ENVE MOG, Al
 
 **Ordem que eu sugiro para a primeira rodada**, cruzando chance de resposta com encaixe na história da Rafa: 1 Soul · 2 Yoeleo · 3 Avona · 4 Allied · 5 Shimano LatAm · 6 SRAM via Proparts · 7 Vittoria · 8 Specialized Brasil via dealer · 9 Parlee · 10 Magene. As demais entram na segunda rodada.
 
+**Atualização 08/12 (Roberto):** primeira rodada de quadros é Soul, Yoeleo, 3T, Allied e Parlee, mais a Specialized Brasil como tentativa. A Avona sai da primeira rodada (quadro 32" só a partir do M). Ordem completa por nicho em `marcas-por-nicho.md`.
+
 ---
 
 ## Bloco 1 · As do print (EUA, alto padrão)

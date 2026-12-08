@@ -8,6 +8,8 @@ Dentro de cada nicho, a ordem é a da chance de patrocínio (nota de 1 a 5, de `
 
 ## 1. Quadros
 
+**Primeira rodada de quadros (decisão do Roberto, 08/12):** Soul, Yoeleo, 3T, Allied e Parlee, mais a Specialized Brasil como tentativa. As demais ficam para a segunda rodada.
+
 **As do print de 07/12** (lista de preços dos EUA: Specialized Crux e Diverge, ENVE MOG, Allied Able, Mosaic GT, Parlee Taos). Na primeira leitura, Allied e Parlee eram as duas com porta real aberta: a Allied transformou uma amadora em privateer de gravel, e a Parlee tem página de embaixadores e um CEO novo querendo expandir marketing. A Allied tinha ficado em 4º na ordem da primeira rodada. Na análise de embaixadores ela caiu para nota 2, porque todos os patrocinados dela moram nos EUA; a Parlee se manteve em 3. Specialized entra pela via Brasil (dealer e a Jéssica). ENVE (está em Componentes, pela roda) e Mosaic são tiro longo.
 
 | # | Marca | Nota | Instagram | Decisor | Por que | E-mail |
@@ -15,10 +17,10 @@ Dentro de cada nicho, a ordem é a da chance de patrocínio (nota de 1 a 5, de `
 | 1 | Soul Cycles | 4 | @soul_cycles (busca) | Pablo Lucatelli, Projetos Especiais de Marketing; André Souto Maior, CEO (LinkedIn) | Casa em SC, time com várias mulheres no gravel, contratou criador de conteúdo para a Seeker em 2026 | 1 |
 | 2 | Yoeleo | 4 | @yoeleobrasil, @yoeleo (busca) | Rio Banyubiru, General Manager (sem Instagram) | Fez de uma age-grouper campeã no Mundial 2025 o centro do marketing; sem rosto na América Latina | 11 |
 | 3 | 3T (Labici) | 4 | @3tbike (busca); Labici sem Instagram | sócios da Labici (nomes não confirmados) | Único programa de embaixadores aberto entre as marcas de bike; pede conteúdo, não seguidores | 5 |
-| 4 | Specialized Brasil (print: Crux, Diverge) | 3 | ponte: @jessicarpk (busca); marca: @specializedbr (não confirmado), @iamspecialized (verificado) | marketing Specialized Brasil; Fiona Swartz, Global Sports Marketing (LinkedIn) | Tem cargo de embaixadora de gravel; a Jéssica é parceira da Rafa na BikingMan | 2 |
+| 4 | Allied (print: Able) | 2 | @alliedcycleworks (busca) | Drew Medlock, CEO (LinkedIn) | Patrocina mulheres e transformou uma amadora em privateer, mas só nos EUA | 16 |
 | 5 | Parlee (print: Taos) | 3 | @parleecycles (busca) | John Harrison, CEO (LinkedIn) | Página de embaixadores valoriza história, não só pódio | 12 |
-| 6 | Sense | 3 | @sensebike (busca); ponte @mulheresdegravel | marketing Sense | Usa embaixadores-criadores; Helena Coelho no gravel | 6 |
-| 7 | Allied (print: Able) | 2 | @alliedcycleworks (busca) | Drew Medlock, CEO (LinkedIn) | Patrocina mulheres e transformou uma amadora em privateer, mas só nos EUA | 16 |
+| 6 | Specialized Brasil (print: Crux, Diverge) | 3 | ponte: @jessicarpk (busca); marca: @specializedbr (não confirmado), @iamspecialized (verificado) | marketing Specialized Brasil (nome atual não confirmado; ver nota no fim); Fiona Swartz, Global Sports Marketing (LinkedIn) | Tem cargo de embaixadora de gravel; a Jéssica é parceira da Rafa na BikingMan | 2 |
+| 7 | Sense | 3 | @sensebike (busca); ponte @mulheresdegravel | marketing Sense | Usa embaixadores-criadores; Helena Coelho no gravel | 6 |
 | 8 | Avona | 2 | @avona_bicycles (busca) | Jonas Müller e Max Koch, cofundadores (LinkedIn) | Narrativa do 32"; quadro 32" só a partir do M, a Rafa usa S | 17 |
 | 9 | Trek Brasil | 2 | @trekbicyclebrasil (busca); loja @pedrabikesoficial | Marketing Supervisor (nome não encontrado) | Histórico com mulheres e triathlon; programa esfriou | 7 |
 | 10 | Orbea | 2 | @orbea (verificado) | Lander Aperribay, LATAM (LinkedIn) | Time de gravel só de elite masculina | 26 |
@@ -56,3 +58,15 @@ Pedido definido pelo Roberto: produtos para o ano mais R$ 1.000. E-mails 30 a 34
 ## 4. Cosméticos e proteção solar
 
 Candidatas do primeiro levantamento: Hey Sun (já apoiou o HTX 2026), ISDIN, Episol/Mantecorp, Sallve, Simple Organic, Adcos, La Roche-Posay, Avène. Instagram, decisores, embaixadores e ordem: pesquisa em andamento. Pedido e e-mails: a definir com o Roberto (sugestão: produtos para o ano mais um aporte pequeno, no mesmo formato da suplementação).
+
+## Nota · quem cuida do marketing da Specialized Brasil (busca de 08/12)
+
+Não achei, em fonte pública de 2025 ou 2026, o nome de quem responde hoje pelo marketing nacional. O que existe:
+
+- **Gonçalo Costa**, Gerente de Marketing da Specialized Brasil (citado em 2020 e 2021, Lapa Bike e Bike aos Pedaços).
+- **Giulia Bruno**, Coordenadora de Marketing (setembro de 2020, Retailer Event 2021).
+- **Marina Richwin**, Coordenadora de Marketing (2017 e 2018: patrocínio do time de Ribeirão Preto, O Próximo Pró, Gran Fondo NY Brasil).
+- A empresa local é a Specialized Brasil Comércio de Bicicletas Ltda., sede em Serra (ES), escritório em São Paulo.
+- **Alerta:** o perfil de LinkedIn do Pablo Lucatelli (nosso contato na Soul, e-mail 1) aparece nas buscas sobre o marketing da Specialized, com o título "From Newspaper Delivery to Specialized Marketing". Pode ser só um jogo de palavras, ou pode ser que ele tenha mudado de empresa. Abrir o LinkedIn dele antes de mandar o e-mail da Soul.
+
+Caminho sugerido: a Rafa pergunta à Jéssica Röpcke quem é o contato de marketing hoje (ela é embaixadora da marca e sabe); em paralelo, a Rafa ou o Roberto procuram "Specialized Brasil" no LinkedIn, aba Pessoas, filtrando por marketing. Confirmar Gonçalo, Giulia ou Marina ainda na empresa leva cinco minutos logado; a rede desta sessão não abre o LinkedIn nem o site da Specialized.
