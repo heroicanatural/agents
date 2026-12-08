@@ -95,3 +95,12 @@ Pendências desta rodada:
 - [ ] Roberto: valor em reais na página 11 do PT ("R$ [a definir]") e, se quiser, trocar "contribution to the season" na página 12 do EN por um valor.
 - [ ] Fotos continuam as do kit 2025 (placeholder), igual ao media kit.
 - [ ] Página 3 (trajetória) lista as 3 provas de 2027 no formato antigo; se quiser, incluir Gravellands e Brasileiro ali também.
+
+## Marcas, decisores, embaixadores e e-mails (08/12/2026)
+
+- `tomadores-de-decisao.md` · 27 marcas com quem decide, canal e confiança da fonte.
+- `analise-embaixadores.md` · quem cada marca já patrocina, cruzamento com o perfil da Rafa, ranking de propensão (Soul, Yoeleo e 3T/Labici no topo) e estratégia de envio em ondas.
+- `emails-por-marca.md` · 29 e-mails individuais, português para marcas com operação no Brasil e inglês para as de fora, na voz da Rafa com o Roberto em cópia.
+
+Achados que mudam a abordagem: a parceira da Rafa na BikingMan 555 é a Jéssica Röpcke, Embaixadora Gravel da Specialized Brasil; a Rafa correu o Mundial 2025 de Cannondale como parceira da loja Semexe (acordo atual a confirmar antes de abordar marcas de bike); a Soul faz o Gravellands + SOUL Festival na fábrica de Itajaí em 11 e 12/12/2026; a UCI Gravel World Series Brazil 2027 é em 7/3/2027.
+
