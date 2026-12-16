@@ -798,3 +798,28 @@ O que peço: produtos para o ano e um aporte de R$ 1.000. Deck em anexo.
 Um abraço,
 [assinatura PT]
 
+
+---
+
+# PARTE 4 · Respostas recebidas
+
+## NoLimited (no-limited.cc) · 16/12
+
+**O que chegou:** programa de embaixadores já fechado; ofereceram 50% de desconto no par de rodas de estrada por 3 dias (código ambassador50), pedindo em troca 5 marcações em conteúdo se a Rafa comprar.
+
+**Leitura:** é uma oferta de venda com desconto, não patrocínio. A resposta agradece, não compra, e reabre a conversa como parceria para 2027, mostrando que a Rafa entrega muito mais que 5 conteúdos. Sem logo no uniforme e sem valor em dinheiro: o pedido é o par de rodas para a temporada.
+
+**Resposta (Roberto pediu: Rafa como principal referência de gravel de alta performance no cenário amador feminino; embaixadora entregando mais que 5 conteúdos, com gravação profissional):**
+
+> Hi NoLimited team, thank you so much for the reply and for thinking of me 🫶🏻
+>
+> I'll be honest with you: I'd rather earn a place in your team than a discount. I'm the reference in high-performance gravel among amateur women in Brazil. In 2024, my partner and I were the first women's pair in the world to finish BikingMan 555. In 2025 I was 2nd in my age group at the UCI Gravel World Series in Brazil and raced the UCI Gravel Worlds in the Netherlands. In 2026 I was the top Brazilian woman in the qualifier, and I'm now an ambassador of the event.
+>
+> In 2027 I'll race the UCI qualifier in Camboriú on 7 March, the Worlds in Châtel, France, in late August if I qualify, and Ironman 70.3 Florianópolis on 24 October, riding the full 90 km on a gravel bike. It would be amazing to do all of that on NoLimited wheels.
+>
+> Five posts is a small part of what I'd deliver. As an ambassador, you'd get your wheels in real use all season on my profile and on Heroica's, the natural-food brand I founded, three professional photo and video shoots with 12 months of image rights, and a short report after March, August and October with what was published and how it performed.
+>
+> If there's room for one more ambassador in 2027, or for a season partnership with a wheelset for gravel racing, I'd love to talk. I have a short deck with the full season and can send it right away.
+>
+> Thank you again! 🫶🏻
+> Rafa
