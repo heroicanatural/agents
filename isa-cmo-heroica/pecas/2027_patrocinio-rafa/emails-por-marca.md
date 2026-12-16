@@ -762,22 +762,38 @@ Um abraço,
 
 ## 33. Essential Nutrition
 
-**Para:** marketing da Essential Nutrition · **Cópia:** rfcatao@gmail.com
-**Canal:** contato do site ou Instagram da marca
-**Assunto:** Uma atleta que também faz comida de verdade
+*Reescrito em 16/12 (pedido do Roberto), no formato novo: gancho de atleta da casa, credencial nova, sem anexo (deck se pedirem), sem logo no uniforme. Pedido de suplementação definido pelo Roberto: produtos para o ano mais R$ 1.000.*
 
-Olá, time Essential,
+**Para:** Bruno Urban, marketing (cargo de fonte antiga: confirmar no LinkedIn; se não estiver mais, mandar ao time de marketing do Essentia Group) · **Cópia:** rfcatao@gmail.com
+**Canal:** LinkedIn do Bruno ou contato do site pedindo encaminhamento ao marketing; DM no @essential_nutrition no mesmo dia (`dms-instagram.md`, nº 14)
+**Anexo:** nenhum. O deck em português só vai se pedirem.
+**Assunto:** Uma atleta da casa no Mundial de gravel, com Essential
 
-Sou a Rafa Catão, atleta de gravel, triathlon e ultra de Florianópolis, e fundadora da Heroica, uma marca de granola com ingrediente de verdade.
+Oi, Bruno, tudo bem?
 
-O discurso da Essential, de ingrediente limpo e performance, conversa com o que eu faço nas duas frentes da minha vida: na fábrica e no treino. Minha temporada 2027 tem a seletiva da UCI Gravel World Series em Camboriú, em 7 de março (2ª da minha categoria em 2025), o Mundial em Châtel em agosto, se a vaga vier, e o Ironman 70.3 de Floripa em outubro, pedalando uma gravel.
+Sou a Rafa Catão, atleta de gravel, triathlon e ultra de Florianópolis, e fundadora da Heroica, uma marca de granola natural daqui. Somos vizinhas de Grande Florianópolis, e é por isso que escrevo para a Essential antes de qualquer outra marca de suplemento.
 
-Proponho mostrar a suplementação da Essential na minha rotina real de treino e recuperação, ao lado da alimentação do dia a dia.
+Um pouco de mim. Em 2024, eu e minha parceira fomos a primeira dupla feminina do mundo a completar a BikingMan 555. Em 2025 fui 2ª da minha categoria na UCI Gravel World Series no Brasil e corri o Mundial na Holanda. Em 2026 fui a melhor mulher amadora na seletiva do Mundial e hoje sou embaixadora da prova.
 
-O que peço: produtos para o ano e um aporte de R$ 1.000. Deck em anexo.
+Em 2027 é uma temporada só, com uma história do começo ao fim:
 
-Obrigada,
+- 7 de março: UCI Gravel World Series em Balneário Camboriú, a seletiva para o Mundial.
+- Fim de agosto: Mundial UCI de Gravel em Châtel, na França, se a vaga vier.
+- 24 de outubro: Ironman 70.3 de Florianópolis, pedalando os 90 km inteiros numa gravel.
+
+A Essential tem linha de endurance e, pelo que encontrei, ainda não tem uma atleta de endurance contando como usa. Eu quero ser essa atleta: da casa, com prova de nível mundial no calendário e uma rotina que muita mulher reconhece, a de treinar antes de abrir a fábrica.
+
+O que a Essential recebe: a suplementação em uso real o ano todo no meu perfil e no da Heroica, conteúdo de estratégia de nutrição antes de cada prova (o que eu uso, quando e por quê), presença nos eventos da Heroica em Santa Catarina, como os Social Rides e o Heroica Femme, e um relato depois de março, agosto e outubro com o que foi publicado e como performou.
+
+O que peço: os produtos para a temporada 2027 e um aporte de R$ 1.000.
+
+Tenho um deck curto com a temporada inteira e mando quando for útil. E como somos daqui, posso passar aí para conversarmos pessoalmente.
+
+Um abraço,
 [assinatura PT]
+
+**Follow-up (se não houver resposta em 10 dias, no mesmo fio):**
+> Oi, Bruno, trazendo de volta para o topo da caixa. Fecho os parceiros de 2027 em janeiro, antes da seletiva de março. Se não fizer sentido para a Essential agora, um não rápido também me ajuda. Obrigada, Rafa
 
 ## 34. Nutrata
 
