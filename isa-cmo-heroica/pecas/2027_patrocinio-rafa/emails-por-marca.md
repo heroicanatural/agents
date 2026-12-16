@@ -767,29 +767,25 @@ Um abraço,
 **Para:** Bruno Urban, marketing (cargo de fonte antiga: confirmar no LinkedIn; se não estiver mais, mandar ao time de marketing do Essentia Group) · **Cópia:** rfcatao@gmail.com
 **Canal:** LinkedIn do Bruno ou contato do site pedindo encaminhamento ao marketing; DM no @essential_nutrition no mesmo dia (`dms-instagram.md`, nº 14)
 **Anexo:** nenhum. O deck em português só vai se pedirem.
-**Assunto:** Uma atleta da casa no Mundial de gravel, com Essential
+**Assunto:** 90 km de gravel num Ironman. A nutrição é a parte que ninguém vê.
 
-Oi, Bruno, tudo bem?
+*Versão 2 (16/12): o Roberto achou a primeira fraca. Agora abre pela imagem do 70.3 de gravel, põe a nutrição no centro da história e fica mais curto.*
 
-Sou a Rafa Catão, atleta de gravel, triathlon e ultra de Florianópolis, e fundadora da Heroica, uma marca de granola natural daqui. Somos vizinhas de Grande Florianópolis, e é por isso que escrevo para a Essential antes de qualquer outra marca de suplemento.
+Oi, Bruno,
 
-Um pouco de mim. Em 2024, eu e minha parceira fomos a primeira dupla feminina do mundo a completar a BikingMan 555. Em 2025 fui 2ª da minha categoria na UCI Gravel World Series no Brasil e corri o Mundial na Holanda. Em 2026 fui a melhor mulher amadora na seletiva do Mundial e hoje sou embaixadora da prova.
+Em outubro vou fazer o Ironman 70.3 de Florianópolis pedalando uma gravel. São 90 km numa bike menos aerodinâmica, no meio de centenas de bikes de triathlon. Para isso dar certo, a bike importa menos do que o que eu coloco no corpo.
 
-Em 2027 é uma temporada só, com uma história do começo ao fim:
+Sou a Rafa Catão. Em 2024, minha parceira e eu fomos a primeira dupla feminina do mundo a completar a BikingMan 555. Em 2026 fui a melhor mulher amadora na seletiva do Mundial de gravel. Em 2027 volto à seletiva em Camboriú, em 7 de março, vou atrás do Mundial em Châtel, em agosto, e fecho a temporada com o 70.3 aqui em casa.
 
-- 7 de março: UCI Gravel World Series em Balneário Camboriú, a seletiva para o Mundial.
-- Fim de agosto: Mundial UCI de Gravel em Châtel, na França, se a vaga vier.
-- 24 de outubro: Ironman 70.3 de Florianópolis, pedalando os 90 km inteiros numa gravel.
+Quero fazer esse caminho com a Essential e mostrar exatamente o que eu tomo, quando e por quê. Sem foto posada: o pote na bancada antes do treino, a garrafa no quadro, o que funcionou na prova e o que eu mudaria.
 
-A Essential tem linha de endurance e, pelo que encontrei, ainda não tem uma atleta de endurance contando como usa. Eu quero ser essa atleta: da casa, com prova de nível mundial no calendário e uma rotina que muita mulher reconhece, a de treinar antes de abrir a fábrica.
+Também sou fundadora da Heroica, uma granola natural aqui de Floripa. A gente fala com o mesmo público: mulher que treina e lê rótulo.
 
-O que a Essential recebe: a suplementação em uso real o ano todo no meu perfil e no da Heroica, conteúdo de estratégia de nutrição antes de cada prova (o que eu uso, quando e por quê), presença nos eventos da Heroica em Santa Catarina, como os Social Rides e o Heroica Femme, e um relato depois de março, agosto e outubro com o que foi publicado e como performou.
+O que proponho: produtos para a temporada e R$ 1.000. Em troca, a Essential em uso real o ano inteiro no meu perfil e no da Heroica, um conteúdo de estratégia de nutrição antes de cada prova e um resumo do que foi publicado depois de março, agosto e outubro.
 
-O que peço: os produtos para a temporada 2027 e um aporte de R$ 1.000.
+Se fizer sentido, passo aí para um café. Somos vizinhos.
 
-Tenho um deck curto com a temporada inteira e mando quando for útil. E como somos daqui, posso passar aí para conversarmos pessoalmente.
-
-Um abraço,
+Rafa
 [assinatura PT]
 
 **Follow-up (se não houver resposta em 10 dias, no mesmo fio):**
