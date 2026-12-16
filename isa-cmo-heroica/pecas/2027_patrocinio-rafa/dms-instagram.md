@@ -22,44 +22,44 @@ Pedido do Roberto: "vamos começar a enviar mensagens no Instagram das marcas."
 
 **1. Soul · @soul_cycles** [ ] *(e-mail ao André pronto)*
 > Já viu uma Seeker no meio de um Ironman 70.3? Em outubro, pode ter uma.
-> Sou a Rafa Catão, de Floripa: melhor brasileira na seletiva do Mundial de gravel 2026 e da primeira dupla feminina do mundo a completar a BikingMan 555.
+> Sou a Rafa Catão, de Floripa: melhor mulher amadora na seletiva do Mundial de gravel 2026 e da primeira dupla feminina do mundo a completar a BikingMan 555.
 > Minha temporada 2027 acontece no quintal da Soul: seletiva UCI em Camboriú, Mundial em Châtel e o 70.3 de Floripa, tudo com a mesma bike.
 > Mandei a proposta para o André. Me ajudam a fazer chegar nele?
 
 **2. Yoeleo · @yoeleo** [ ] *(e-mail enviado em 08/12)* · se @yoeleobrasil for distribuidor oficial, mandar também
 > Daria proved a G21 can win the Worlds. In 2027 I want to bring one there from Brazil. 🇧🇷
-> I'm Rafa Catão from Brazil: top Brazilian woman in the 2026 Gravel Worlds qualifier, and part of the first women's pair ever to finish BikingMan 555.
+> I'm Rafa Catão from Brazil: the best amateur woman at the 2026 Gravel Worlds qualifier in Brazil, and part of the first women's pair ever to finish BikingMan 555.
 > My season: the UCI qualifier in March, the Worlds in Châtel, and an Ironman 70.3 ridden entirely on a gravel bike.
 > I sent Rio a note through your contact form. Could you make sure it reaches him?
 
 **3. Allied · @alliedcycleworks** [ ] *(e-mail enviado em 08/12)*
 > An Able in the middle of an Ironman 70.3, surrounded by tri bikes. That's my October.
-> I'm Rafa Catão from Brazil: top Brazilian woman in the 2026 Gravel Worlds qualifier, and part of the first women's pair ever to finish BikingMan 555.
+> I'm Rafa Catão from Brazil: the best amateur woman at the 2026 Gravel Worlds qualifier in Brazil, and part of the first women's pair ever to finish BikingMan 555.
 > I'd love to be the first Allied rider in South America, from the Gravel Worlds to that 70.3.
 > I sent Drew a note through pr@. Could you make sure it reaches him?
 
 **4. Parlee · @parleecycles** [ ] *(e-mail enviado em 08/12)*
 > A Taos at the Gravel Worlds in August and at an Ironman 70.3 in October. Same bike, same season.
-> I'm Rafa Catão from Brazil: top Brazilian woman in the 2026 Gravel Worlds qualifier, and part of the first women's pair ever to finish BikingMan 555.
+> I'm Rafa Catão from Brazil: the best amateur woman at the 2026 Gravel Worlds qualifier in Brazil, and part of the first women's pair ever to finish BikingMan 555.
 > I'd love to be Parlee's first ambassador in South America.
 > I sent John a note through press@. Could you make sure it reaches him?
 
 **5. 3T · @3tbike** [ ] *(e-mail ao Guga, da Labici, pronto)*
 > An Exploro from the Gravel Worlds to an Ironman 70.3. Nobody expects a gravel bike in a tri field.
-> I'm Rafa Catão from Brazil: top Brazilian woman in the 2026 Gravel Worlds qualifier, and part of the first women's pair ever to finish BikingMan 555.
+> I'm Rafa Catão from Brazil: the best amateur woman at the 2026 Gravel Worlds qualifier in Brazil, and part of the first women's pair ever to finish BikingMan 555.
 > I'm applying to the 3T Ambassador Program through Labici, your distributor in Brazil.
 > Who's the best person to talk to about ambassadors in Latin America?
 
 **6. Sense · @sensebike** [ ]
 > Uma Versa no meio do pelotão de bikes de triathlon do Ironman 70.3 de Floripa. Bora?
-> Sou a Rafa Catão, de Floripa: melhor brasileira na seletiva do Mundial de gravel 2026 e da primeira dupla feminina do mundo a completar a BikingMan 555.
+> Sou a Rafa Catão, de Floripa: melhor mulher amadora na seletiva do Mundial de gravel 2026 e da primeira dupla feminina do mundo a completar a BikingMan 555.
 > Em 2027: seletiva UCI em Camboriú, Mundial em Châtel e os 90 km do 70.3 inteiros de gravel.
 > Com quem eu falo sobre atletas na Sense?
 
 **7. Specialized Brasil** [ ] *(ainda sem contato de marketing confirmado)*
 Primeiro a Rafa fala com a Jéssica Röpcke (@jessicarpk), que é amiga, por mensagem pessoal, não por modelo. Só depois, se precisar, DM para @specializedbr (confirmar que é o perfil oficial):
 > Uma Crux no Mundial de gravel em agosto e no Ironman 70.3 de Floripa em outubro. Mesma bike.
-> Sou a Rafa Catão, de Floripa: melhor brasileira na seletiva do Mundial de gravel 2026 e da primeira dupla feminina do mundo a completar a BikingMan 555.
+> Sou a Rafa Catão, de Floripa: melhor mulher amadora na seletiva do Mundial de gravel 2026 e da primeira dupla feminina do mundo a completar a BikingMan 555.
 > Queria apresentar essa temporada para quem cuida de atletas na Specialized Brasil.
 > Podem me passar o contato?
 
@@ -67,31 +67,31 @@ Primeiro a Rafa fala com a Jéssica Röpcke (@jessicarpk), que é amiga, por men
 
 **8. Shimano Brasil · @shimanobrasil** [ ]
 > GRX num Ironman 70.3. Em outubro isso vai acontecer em Floripa.
-> Sou a Rafa Catão, de Floripa: melhor brasileira na seletiva do Mundial de gravel 2026 e da primeira dupla feminina do mundo a completar a BikingMan 555.
+> Sou a Rafa Catão, de Floripa: melhor mulher amadora na seletiva do Mundial de gravel 2026 e da primeira dupla feminina do mundo a completar a BikingMan 555.
 > Antes, seletiva UCI em Camboriú e Mundial em Châtel: o grupo vai ser testado de verdade, e eu conto tudo, o que funciona e o que ajusto.
 > Com quem eu falo sobre apoio a atletas?
 
 **9. Rotor Brasil · @rotorbike_brasil** [ ]
 > Os mesmos watts do Mundial de gravel no Ironman 70.3 de Floripa. Quero medir tudo com Rotor.
-> Sou a Rafa Catão, de Floripa: melhor brasileira na seletiva do Mundial de gravel 2026 e da primeira dupla feminina do mundo a completar a BikingMan 555.
+> Sou a Rafa Catão, de Floripa: melhor mulher amadora na seletiva do Mundial de gravel 2026 e da primeira dupla feminina do mundo a completar a BikingMan 555.
 > Gravel e triathlon na mesma temporada, com a mesma bike: o cenário que vocês patrocinam lá fora.
 > Com quem eu falo sobre atletas no Brasil?
 
 **10. Magene · @mageneofficial** [ ]
 > Gravel Worlds in August, Ironman 70.3 in October, every watt on Magene.
-> I'm Rafa Catão from Brazil: top Brazilian woman in the 2026 Gravel Worlds qualifier, and part of the first women's pair ever to finish BikingMan 555.
+> I'm Rafa Catão from Brazil: the best amateur woman at the 2026 Gravel Worlds qualifier in Brazil, and part of the first women's pair ever to finish BikingMan 555.
 > I'd ride your power pedals and C606 all season, with content in Portuguese and English.
 > Who should I talk to about athlete partnerships?
 
 **11. Vittoria Brasil · @vittoria.brasil** [ ]
 > Pneu de gravel num Ironman 70.3? Em outubro vou mostrar que dá.
-> Sou a Rafa Catão, de Floripa: melhor brasileira na seletiva do Mundial de gravel 2026 e da primeira dupla feminina do mundo a completar a BikingMan 555.
+> Sou a Rafa Catão, de Floripa: melhor mulher amadora na seletiva do Mundial de gravel 2026 e da primeira dupla feminina do mundo a completar a BikingMan 555.
 > Vocês estavam no Mundial de gravel que eu corri em 2025. Em 2027 quero voltar a ele, e depois ao 70.3 de Floripa, de Terreno.
 > Com quem eu falo sobre o programa de atletas no Brasil?
 
 **12. ICAN · @icancycling** [ ]
 > One gravel frame, three very different tests: a UCI qualifier, the Worlds and an Ironman 70.3.
-> I'm Rafa Catão from Brazil: top Brazilian woman in the 2026 Gravel Worlds qualifier, and part of the first women's pair ever to finish BikingMan 555.
+> I'm Rafa Catão from Brazil: the best amateur woman at the 2026 Gravel Worlds qualifier in Brazil, and part of the first women's pair ever to finish BikingMan 555.
 > I'd like to apply to your Reviewer Program and publish the full review in Portuguese and English.
 > What's the best way to apply?
 
@@ -99,31 +99,31 @@ Primeiro a Rafa fala com a Jéssica Röpcke (@jessicarpk), que é amiga, por men
 
 **13. Z2 · @z2performance** [ ]
 > A Z2 já está no triathlon e na ultra. Falta o gravel, e eu corro os três.
-> Sou a Rafa Catão, de Floripa: melhor brasileira na seletiva do Mundial de gravel 2026 e da primeira dupla feminina do mundo a completar a BikingMan 555.
+> Sou a Rafa Catão, de Floripa: melhor mulher amadora na seletiva do Mundial de gravel 2026 e da primeira dupla feminina do mundo a completar a BikingMan 555.
 > Em 2027: seletiva UCI, Mundial em Châtel e o Ironman 70.3 de Floripa pedalando uma gravel.
 > Com quem eu falo sobre atletas?
 
 **14. Essential Nutrition · @essential_nutrition** [ ]
 > Uma atleta da casa no Mundial de gravel, com nutrição feita aqui do lado.
-> Sou a Rafa Catão, de Floripa: melhor brasileira na seletiva do Mundial de gravel 2026 e da primeira dupla feminina do mundo a completar a BikingMan 555.
+> Sou a Rafa Catão, de Floripa: melhor mulher amadora na seletiva do Mundial de gravel 2026 e da primeira dupla feminina do mundo a completar a BikingMan 555.
 > Em 2027 vou da seletiva UCI em Camboriú ao Mundial em Châtel e ao Ironman 70.3 de Floripa, de gravel.
 > Com quem eu falo sobre parcerias com atletas?
 
 **15. Probiótica · @probioticaoficial** [ ]
 > Vocês já levam o ciclista amador para pedalar o Giro. Eu quero levar a Probiótica ao Mundial de gravel.
-> Sou a Rafa Catão, de Floripa: melhor brasileira na seletiva do Mundial de gravel 2026 e da primeira dupla feminina do mundo a completar a BikingMan 555.
+> Sou a Rafa Catão, de Floripa: melhor mulher amadora na seletiva do Mundial de gravel 2026 e da primeira dupla feminina do mundo a completar a BikingMan 555.
 > Em 2027: seletiva UCI, Mundial em Châtel e o Ironman 70.3 de Floripa, de gravel.
 > Com quem eu falo sobre atletas?
 
 **16. GU Brasil · @guenergybr** [ ]
 > 555 km sem parar ensinam a levar nutrição a sério.
-> Sou a Rafa Catão, de Floripa: melhor brasileira na seletiva do Mundial de gravel 2026 e da primeira dupla feminina do mundo a completar a BikingMan 555.
+> Sou a Rafa Catão, de Floripa: melhor mulher amadora na seletiva do Mundial de gravel 2026 e da primeira dupla feminina do mundo a completar a BikingMan 555.
 > Em 2027 vou do Mundial de gravel ao Ironman 70.3 de Floripa e quero montar a nutrição da temporada inteira com GU.
 > Com quem eu falo sobre atletas?
 
 **17. Vitafor · @vitafornutrientes** [ ]
 > Preparação invisível é o meu dia: treino antes de abrir a fábrica.
-> Sou a Rafa Catão, de Floripa: melhor brasileira na seletiva do Mundial de gravel 2026 e da primeira dupla feminina do mundo a completar a BikingMan 555. Também sou fundadora da Heroica.
+> Sou a Rafa Catão, de Floripa: melhor mulher amadora na seletiva do Mundial de gravel 2026 e da primeira dupla feminina do mundo a completar a BikingMan 555. Também sou fundadora da Heroica.
 > Em 2027 vou do Mundial de gravel ao Ironman 70.3 de Floripa, e queria contar essa rotina com a Vitafor.
 > Com quem eu falo sobre atletas?
 
@@ -135,30 +135,30 @@ Primeiro a Rafa fala com a Jéssica Röpcke (@jessicarpk), que é amiga, por men
 
 **19. Episol / Mantecorp · @mantecorpskincare** [ ]
 > Do nascer ao pôr do sol em cima da bike. Que protetor aguenta isso?
-> Sou a Rafa Catão, de Floripa: melhor brasileira na seletiva do Mundial de gravel 2026 e da primeira dupla feminina do mundo a completar a BikingMan 555.
+> Sou a Rafa Catão, de Floripa: melhor mulher amadora na seletiva do Mundial de gravel 2026 e da primeira dupla feminina do mundo a completar a BikingMan 555.
 > Em 2027: seletiva UCI, Mundial em Châtel e Ironman 70.3 de Floripa. Quero que a resposta seja Episol.
 > Com quem eu falo sobre parcerias com atletas?
 
 **20. Bepantol Derma · @bepantolderma** [ ]
 > 555 km de selim. A pele é a parte do equipamento que ninguém mostra.
-> Sou a Rafa Catão, de Floripa: melhor brasileira na seletiva do Mundial de gravel 2026 e da primeira dupla feminina do mundo a completar a BikingMan 555.
+> Sou a Rafa Catão, de Floripa: melhor mulher amadora na seletiva do Mundial de gravel 2026 e da primeira dupla feminina do mundo a completar a BikingMan 555.
 > Em 2027 vou do Mundial de gravel ao Ironman 70.3 de Floripa e queria mostrar esse cuidado com Bepantol Derma.
 > Com quem eu falo sobre parcerias?
 
 **21. La Roche-Posay · @larocheposaybr** [ ]
 > Vocês estavam no Ironman Rio. Em outubro, quero levar a fotoproteção ao Ironman 70.3 de Floripa, pedalando de gravel.
-> Sou a Rafa Catão, de Floripa: melhor brasileira na seletiva do Mundial de gravel 2026 e da primeira dupla feminina do mundo a completar a BikingMan 555.
+> Sou a Rafa Catão, de Floripa: melhor mulher amadora na seletiva do Mundial de gravel 2026 e da primeira dupla feminina do mundo a completar a BikingMan 555.
 > Queria ser uma voz feminina da fotoproteção no endurance.
 > Com quem eu falo?
 
 **22. Adcos · @oficialadcos** [ ]
 > Vi o stick de vocês "para corrida". Que tal testar no Mundial de gravel e num Ironman 70.3?
-> Sou a Rafa Catão, de Floripa: melhor brasileira na seletiva do Mundial de gravel 2026 e da primeira dupla feminina do mundo a completar a BikingMan 555.
+> Sou a Rafa Catão, de Floripa: melhor mulher amadora na seletiva do Mundial de gravel 2026 e da primeira dupla feminina do mundo a completar a BikingMan 555.
 > Horas de sol em cada prova de 2027, da seletiva UCI ao 70.3 de Floripa.
 > Com quem eu falo sobre parcerias com atletas?
 
 **23. Cativa Natureza · @cativanatureza** [ ]
 > Duas marcas naturais de SC e uma atleta indo ao Mundial de gravel.
-> Sou a Rafa Catão, de Floripa: melhor brasileira na seletiva do Mundial de gravel 2026 e da primeira dupla feminina do mundo a completar a BikingMan 555. Sou fundadora da Heroica, granola natural daqui.
+> Sou a Rafa Catão, de Floripa: melhor mulher amadora na seletiva do Mundial de gravel 2026 e da primeira dupla feminina do mundo a completar a BikingMan 555. Sou fundadora da Heroica, granola natural daqui.
 > Em 2027 vou do Mundial em Châtel ao Ironman 70.3 de Floripa e queria fazer isso com a Cativa.
 > Com quem eu falo?

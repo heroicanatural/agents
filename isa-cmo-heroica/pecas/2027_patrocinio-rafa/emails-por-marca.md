@@ -51,7 +51,7 @@ Oi, André, tudo bem?
 
 Sou a Rafa Catão, atleta de gravel, triathlon e ultra de Florianópolis, e fundadora da Heroica, uma marca de granola daqui. Mandei o meu material para a Soul em novembro e volto agora com a temporada 2027 fechada, porque ela acontece quase toda no quintal de vocês.
 
-Um pouco de mim. Em 2024, eu e minha parceira fomos a primeira dupla feminina do mundo a completar a BikingMan 555. Em 2025 fui 2ª da minha categoria na UCI Gravel World Series em Camboriú e corri o Mundial na Holanda. Em 2026 fui a melhor brasileira na classificação para o Mundial e hoje sou embaixadora da prova.
+Um pouco de mim. Em 2024, eu e minha parceira fomos a primeira dupla feminina do mundo a completar a BikingMan 555. Em 2025 fui 2ª da minha categoria na UCI Gravel World Series em Camboriú e corri o Mundial na Holanda. Em 2026 fui a melhor mulher amadora na seletiva do Mundial e hoje sou embaixadora da prova.
 
 Em 2027 é uma história só, numa bike só:
 
@@ -87,7 +87,7 @@ Olá, time de marketing da Specialized Brasil,
 
 Sou a Rafa Catão. A Jéssica Röpcke deve ter falado de mim: fomos a primeira dupla feminina a completar a BikingMan 555, em 2024, e foram 50 horas juntas na estrada.
 
-A Specialized abriu o gravel UCI no Brasil ao patrocinar a primeira World Series em Camboriú, em 2025. Eu corri aquela prova e fui 2ª da minha categoria. Levei a história ao Mundial na Holanda no mesmo ano e, em 2026, fui a melhor brasileira na classificação. Em 2027 o calendário é: Camboriú em 7 de março, Mundial em Châtel em agosto se a vaga vier, e o Ironman 70.3 de Floripa em outubro, pedalando uma gravel.
+A Specialized abriu o gravel UCI no Brasil ao patrocinar a primeira World Series em Camboriú, em 2025. Eu corri aquela prova e fui 2ª da minha categoria. Levei a história ao Mundial na Holanda no mesmo ano e, em 2026, fui a melhor mulher amadora na seletiva. Em 2027 o calendário é: Camboriú em 7 de março, Mundial em Châtel em agosto se a vaga vier, e o Ironman 70.3 de Floripa em outubro, pedalando uma gravel.
 
 A Jéssica é a voz de lifestyle e de review do gravel da marca, e faz isso muito bem. O que eu proponho é complementar: a embaixadora de performance, a que corre prova UCI e Mundial e leva a Crux a um lugar onde ninguém espera ver uma gravel, o pelotão de um Ironman. São públicos que conversam: quem acompanha triathlon no Brasil é exatamente quem ainda não tem uma gravel na garagem.
 
@@ -155,7 +155,7 @@ Sou a Rafa Catão, atleta de gravel, triathlon e ultra de Florianópolis, e fund
 
 Li que a Labici nasceu das viagens de vocês dois para correr provas de ciclismo e Ironman lá fora, trazendo o que não existia aqui. A minha temporada 2027 é parecida com essa história, só que ao contrário: levar uma gravel do Brasil ao Mundial e trazer de volta para um Ironman.
 
-Um pouco de mim. Em 2024, eu e minha parceira fomos a primeira dupla feminina do mundo a completar a BikingMan 555. Em 2025 fui 2ª da minha categoria na UCI Gravel World Series no Brasil e corri o Mundial na Holanda. Em 2026 fui a melhor brasileira na classificação para o Mundial e hoje sou embaixadora da prova.
+Um pouco de mim. Em 2024, eu e minha parceira fomos a primeira dupla feminina do mundo a completar a BikingMan 555. Em 2025 fui 2ª da minha categoria na UCI Gravel World Series no Brasil e corri o Mundial na Holanda. Em 2026 fui a melhor mulher amadora na seletiva do Mundial e hoje sou embaixadora da prova.
 
 Em 2027 é uma história só, numa bike só:
 
@@ -295,7 +295,7 @@ I'm Rafa Catão, a gravel and endurance racer from Florianópolis, Brazil, and t
 
 I read both of your posts about Daria Pravilova's win at the 2025 Worlds, the flat on the recon and the calm in the chaos. That story is why I'm writing to Yoeleo, because mine is close to it: an age-group woman who trains around a full-time job and races the UCI Worlds.
 
-A few things about me. In 2024, my partner and I were the first women's pair in the world to finish BikingMan 555. In 2025 I was 2nd in my age group at the UCI Gravel World Series in Brazil and raced the Worlds in Limburg. In 2026 I was the top Brazilian woman in the qualifier, and I'm now an ambassador of the event.
+A few things about me. In 2024, my partner and I were the first women's pair in the world to finish BikingMan 555. In 2025 I was 2nd in my age group at the UCI Gravel World Series in Brazil and raced the Worlds in Limburg. In 2026 I was the best amateur woman in the qualifier, and I'm now an ambassador of the event.
 
 My 2027 season is one story told on one bike:
 
@@ -335,7 +335,7 @@ I'm Rafa Catão, a gravel and endurance racer from Florianópolis, Brazil. I als
 
 I read that Parlee is growing its marketing and building out its ambassador program. Your Athletes and Ambassadors page already says a lot about how you see it: Jessy Carveth's results next to Jen Murphy's science and Gene Caffrey's story. I'd like to add one from the Southern Hemisphere and be the first Parlee ambassador in South America.
 
-A few things about me. In 2024, my partner and I were the first women's pair in the world to finish BikingMan 555. In 2025 I was 2nd in my age group at the UCI Gravel World Series in Brazil and raced the UCI Gravel Worlds in the Netherlands. In 2026 I was the top Brazilian woman in the qualifier, and I'm now an ambassador of the event.
+A few things about me. In 2024, my partner and I were the first women's pair in the world to finish BikingMan 555. In 2025 I was 2nd in my age group at the UCI Gravel World Series in Brazil and raced the UCI Gravel Worlds in the Netherlands. In 2026 I was the best amateur woman in the qualifier, and I'm now an ambassador of the event.
 
 My 2027 season is one story told on one bike:
 
@@ -374,7 +374,7 @@ I'm Rafa Catão, a gravel racer and triathlete from Florianópolis, Brazil.
 
 Your 2026 roster puts gravel, triathlon and women in the same place: the Bianchi triathlon team, SCOTT Cala Bandida, the Chinese women's team, and Lea Riccoboni's path from age-group world champion to professional. My season sits right in that overlap.
 
-I race age group. I was 2nd in my category at the UCI Gravel World Series in Brazil in 2025, raced the Worlds that year, and was the top Brazilian woman in the 2026 qualifier. In 2027: the UCI qualifier in Camboriú on 7 March, the Worlds in Châtel in late August if I qualify, and Ironman 70.3 Florianópolis in October, riding a gravel bike.
+I race age group. I was 2nd in my category at the UCI Gravel World Series in Brazil in 2025, raced the Worlds that year, and was the best amateur woman in the 2026 qualifier. In 2027: the UCI qualifier in Camboriú on 7 March, the Worlds in Châtel in late August if I qualify, and Ironman 70.3 Florianópolis in October, riding a gravel bike.
 
 One power meter across a gravel World Championship and a 70.3 is good data and a good story. With Wheeltop's EDS, it becomes a complete drivetrain test across both disciplines. Rotor has no athlete in South America yet.
 
@@ -438,7 +438,7 @@ I'm Rafa Catão, a gravel and endurance racer from Florianópolis, Brazil. I'm w
 
 Every Allied rider is in the US today. I'd like to be the first one racing an Able in South America.
 
-A few things about me. In 2024, my partner and I were the first women's pair in the world to finish BikingMan 555. In 2025 I was 2nd in my age group at the UCI Gravel World Series in Brazil and raced the UCI Gravel Worlds in the Netherlands. In 2026 I was the top Brazilian woman in the qualifier, and I'm now an ambassador of the event.
+A few things about me. In 2024, my partner and I were the first women's pair in the world to finish BikingMan 555. In 2025 I was 2nd in my age group at the UCI Gravel World Series in Brazil and raced the UCI Gravel Worlds in the Netherlands. In 2026 I was the best amateur woman in the qualifier, and I'm now an ambassador of the event.
 
 My 2027 season is one story told on one bike:
 
@@ -515,7 +515,7 @@ Dear Neil,
 
 I'm Rafa Catão, a gravel and endurance athlete from Florianópolis, Brazil.
 
-The MOG Squad already took ENVE gravel to Ireland and the Netherlands. I'd like to open a Brazil chapter. I race age group: 2nd in my category at the UCI Gravel World Series in Brazil in 2025, the Worlds the same year, top Brazilian woman in the 2026 qualifier. In 2027: Camboriú on 7 March, Châtel in late August if I qualify, and Ironman 70.3 Florianópolis in October on a gravel bike.
+The MOG Squad already took ENVE gravel to Ireland and the Netherlands. I'd like to open a Brazil chapter. I race age group: 2nd in my category at the UCI Gravel World Series in Brazil in 2025, the Worlds the same year, best amateur woman in the 2026 qualifier. In 2027: Camboriú on 7 March, Châtel in late August if I qualify, and Ironman 70.3 Florianópolis in October on a gravel bike.
 
 I'm 1.65 m and ride a size 52 / S.
 
@@ -551,7 +551,7 @@ Dear Stephen,
 
 I'm Rafa Catão, a gravel and endurance athlete from Florianópolis, Brazil.
 
-Winspace is the only Chinese brand with its own women's ProTeam. Lún still has no woman racing gravel or triathlon on its wheels, and no rider in Latin America. I race age group: 2nd in my category at the UCI Gravel World Series in Brazil in 2025, the Worlds that year, top Brazilian woman in the 2026 qualifier. In 2027: Camboriú on 7 March, Châtel if I qualify, and Ironman 70.3 Florianópolis on a gravel bike.
+Winspace is the only Chinese brand with its own women's ProTeam. Lún still has no woman racing gravel or triathlon on its wheels, and no rider in Latin America. I race age group: 2nd in my category at the UCI Gravel World Series in Brazil in 2025, the Worlds that year, best amateur woman in the 2026 qualifier. In 2027: Camboriú on 7 March, Châtel if I qualify, and Ironman 70.3 Florianópolis on a gravel bike.
 
 My ask: Lún Hyper gravel wheels for the season and a €2,000 contribution towards the trip to France. Deck attached.
 
@@ -813,7 +813,7 @@ Um abraço,
 
 > Hi NoLimited team, thank you so much for the reply and for thinking of me 🫶🏻
 >
-> I'll be honest with you: I'd rather earn a place in your team than a discount. I'm the reference in high-performance gravel among amateur women in Brazil. In 2024, my partner and I were the first women's pair in the world to finish BikingMan 555. In 2025 I was 2nd in my age group at the UCI Gravel World Series in Brazil and raced the UCI Gravel Worlds in the Netherlands. In 2026 I was the top Brazilian woman in the qualifier, and I'm now an ambassador of the event.
+> I'll be honest with you: I'd rather earn a place in your team than a discount. I'm the reference in high-performance gravel among amateur women in Brazil. In 2024, my partner and I were the first women's pair in the world to finish BikingMan 555. In 2025 I was 2nd in my age group at the UCI Gravel World Series in Brazil and raced the UCI Gravel Worlds in the Netherlands. In 2026 I was the best amateur woman in the qualifier, and I'm now an ambassador of the event.
 >
 > In 2027 I'll race the UCI qualifier in Camboriú on 7 March, the Worlds in Châtel, France, in late August if I qualify, and Ironman 70.3 Florianópolis on 24 October, riding the full 90 km on a gravel bike. It would be amazing to do all of that on NoLimited wheels.
 >

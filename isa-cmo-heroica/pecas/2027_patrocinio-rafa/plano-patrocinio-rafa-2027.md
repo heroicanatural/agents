@@ -16,7 +16,7 @@ Rafaela Catão é fundadora da Heroica, marca catarinense de granolas e snacks n
 - 2023: 5º lugar na categoria no Ironman 70.3 e 3º na categoria na Meia Maratona Internacional de Florianópolis.
 - 2024: primeira dupla feminina do mundo a completar o Bikingman 555.
 - 2025: 2º lugar na categoria no UCI Gravel World Series Brasil; correu o Mundial UCI de Gravel na Holanda; 3º lugar geral no Challenge Sprint.
-- 2026: melhor brasileira na classificação para o Mundial de Gravel e embaixadora do UCI Gravel World Series Brasil.
+- 2026: melhor mulher amadora na seletiva do Mundial de Gravel e embaixadora do UCI Gravel World Series Brasil.
 
 ### 2. A temporada 2027
 
