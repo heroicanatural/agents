@@ -10,7 +10,7 @@ Pedido do Roberto: "quero que escreva e-mails distintos para cada marca, com a p
 - A Rafa não correu de Cannondale e não tem mais acordo com a Semexe. Marcas de bicicleta liberadas.
 - Marcas nacionais de suplementação: produtos para o ano mais R$ 1.000 (Parte 3). Para as demais marcas nacionais, o valor da cota "produto e verba" segue em aberto ("R$ [ ]").
 - A Rafa tem 1,65 m e usa quadro 52, tamanho S. Já está nos e-mails de bicicleta.
-- Cópia em todos os e-mails: rfcatao@gmail.com.
+- Cópia em todos os e-mails: rfcatao@gmail.com. **Atualização 16/12:** o Roberto tirou a cópia; os rascunhos no Gmail saem sem o rfcatao.
 - A Rafa não vai ao festival da Soul; o e-mail da Soul foi ajustado.
 - Bikes em comodato (08/12): em todos os e-mails de quadro, a bike é emprestada para a temporada e devolvida no fim do ano ("on loan for the 2027 season, returned to you at the end of the year"). Componentes, rodas avulsas e pneus seguem como pedido de produto.
 - Uniforme (08/12): nenhum e-mail oferece logo no uniforme, que é da AR Sports e só recebe outras marcas combinando caso a caso. A contrapartida é a bike ou o produto em uso real. Na Specialized, "kit" (roupa) virou capacete e sapatilha.
@@ -764,7 +764,7 @@ Um abraço,
 
 *Reescrito em 16/12 (pedido do Roberto), no formato novo: gancho de atleta da casa, credencial nova, sem anexo (deck se pedirem), sem logo no uniforme. Pedido de suplementação definido pelo Roberto: produtos para o ano mais R$ 1.000.*
 
-**Para:** Thais Righetto, Essential Nutrition (contato passado pelo Roberto em 16/12; o nome não aparece em fonte pública, então conferir cargo e e-mail no LinkedIn). O Bruno Urban saiu da lista: nenhuma fonte atual o liga à Essential · **Cópia:** rfcatao@gmail.com
+**Para:** Thais Righetto, Essential Nutrition (contato passado pelo Roberto em 16/12; o nome não aparece em fonte pública, então conferir cargo e e-mail no LinkedIn). O Bruno Urban saiu da lista: nenhuma fonte atual o liga à Essential · **Cópia:** nenhuma (decisão do Roberto, 16/12)
 **Canal:** e-mail ou LinkedIn da Thais; se não houver e-mail, contato do site pedindo encaminhamento a ela; DM no @essential_nutrition no mesmo dia (`dms-instagram.md`, nº 14)
 **Anexo:** nenhum. O deck em português só vai se pedirem.
 **Assunto:** 90 km de gravel num Ironman. A nutrição é a parte que ninguém vê.
