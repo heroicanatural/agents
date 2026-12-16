@@ -60,7 +60,7 @@ Pedido definido pelo Roberto: produtos para o ano mais R$ 1.000. Instagram com s
 | # | Marca | Nota | Instagram | Decisor | Por que | E-mail |
 |---|---|---|---|---|---|---|
 | 1 | Z2 Performance | 4 | @z2performance (busca) | Victor Castello Branco, fundador e CEO; Vinicius Savaya Lima, marketing (fonte de 2024) | Marca nativa de endurance (gel, eletrólito). Patrocina triathlon, XCO e ultra, mas não tem ninguém no gravel | 31 |
-| 2 | Essential Nutrition | 4 | @essential_nutrition (busca) | Bruno Urban, CMO (fonte antiga); Paulo Urban, CEO do Essentia Group | Empresa da Grande Florianópolis, tem linha de endurance e nenhum atleta de endurance público: argumento de "atleta da casa" | 33 |
+| 2 | Essential Nutrition | 4 | @essential_nutrition (busca) | Thais Righetto (contato passado pelo Roberto, 16/12); Paulo Urban, CEO do Essentia Group | Empresa da Grande Florianópolis, tem linha de endurance e nenhum atleta de endurance público: argumento de "atleta da casa" | 33 |
 | 3 | Probiótica (Grupo Supley) | 3 | @probioticaoficial (busca) | Ana Leão, gerente de marketing (2025); Mariane Morelli, CEO do grupo | Já investe em ciclismo amador (Giro Ride Like a Pro Brasil, L'Étape) e tem triatletas (Rafael Falsarella, Amanda Galarda) | sem e-mail |
 | 4 | GU Energy Brasil | 3 | @guenergybr (busca) | importador não identificado | Conta pequena, sem atleta atual: tende a aceitar atleta amadora com bom conteúdo | sem e-mail |
 | 5 | Vitafor | 3 | @vitafornutrientes (busca) | Debora Dutra, diretora de marketing (2026) | Whey oficial do Circuito IRONMAN Brasil 2026, campanha "preparação invisível": amadora que concilia empresa e treino rumo ao 70.3 Floripa | sem e-mail |

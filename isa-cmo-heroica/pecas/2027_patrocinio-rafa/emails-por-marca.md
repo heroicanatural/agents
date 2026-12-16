@@ -764,14 +764,14 @@ Um abraço,
 
 *Reescrito em 16/12 (pedido do Roberto), no formato novo: gancho de atleta da casa, credencial nova, sem anexo (deck se pedirem), sem logo no uniforme. Pedido de suplementação definido pelo Roberto: produtos para o ano mais R$ 1.000.*
 
-**Para:** Bruno Urban, marketing (cargo de fonte antiga: confirmar no LinkedIn; se não estiver mais, mandar ao time de marketing do Essentia Group) · **Cópia:** rfcatao@gmail.com
-**Canal:** LinkedIn do Bruno ou contato do site pedindo encaminhamento ao marketing; DM no @essential_nutrition no mesmo dia (`dms-instagram.md`, nº 14)
+**Para:** Thais Righetto, Essential Nutrition (contato passado pelo Roberto em 16/12; o nome não aparece em fonte pública, então conferir cargo e e-mail no LinkedIn). O Bruno Urban saiu da lista: nenhuma fonte atual o liga à Essential · **Cópia:** rfcatao@gmail.com
+**Canal:** e-mail ou LinkedIn da Thais; se não houver e-mail, contato do site pedindo encaminhamento a ela; DM no @essential_nutrition no mesmo dia (`dms-instagram.md`, nº 14)
 **Anexo:** nenhum. O deck em português só vai se pedirem.
 **Assunto:** 90 km de gravel num Ironman. A nutrição é a parte que ninguém vê.
 
 *Versão 2 (16/12): o Roberto achou a primeira fraca. Agora abre pela imagem do 70.3 de gravel, põe a nutrição no centro da história e fica mais curto.*
 
-Oi, Bruno,
+Oi, Thais,
 
 Em outubro vou fazer o Ironman 70.3 de Florianópolis pedalando uma gravel. São 90 km numa bike menos aerodinâmica, no meio de centenas de bikes de triathlon. Para isso dar certo, a bike importa menos do que o que eu coloco no corpo.
 
@@ -789,7 +789,7 @@ Rafa
 [assinatura PT]
 
 **Follow-up (se não houver resposta em 10 dias, no mesmo fio):**
-> Oi, Bruno, trazendo de volta para o topo da caixa. Fecho os parceiros de 2027 em janeiro, antes da seletiva de março. Se não fizer sentido para a Essential agora, um não rápido também me ajuda. Obrigada, Rafa
+> Oi, Thais, trazendo de volta para o topo da caixa. Fecho os parceiros de 2027 em janeiro, antes da seletiva de março. Se não fizer sentido para a Essential agora, um não rápido também me ajuda. Obrigada, Rafa
 
 ## 34. Nutrata
 
