@@ -21,7 +21,7 @@ Dentro de cada nicho, a ordem é a da chance de patrocínio (nota de 1 a 5, de `
 | 5 | Parlee (print: Taos) | 3 | @parleecycles (busca) | John Harrison, CEO (LinkedIn) | Página de embaixadores valoriza história, não só pódio | 12 |
 | 6 | Specialized Brasil (print: Crux, Diverge) | 3 | ponte: @jessicarpk (busca); marca: @specializedbr (não confirmado), @iamspecialized (verificado) | marketing Specialized Brasil (nome atual não confirmado; ver nota no fim); Fiona Swartz, Global Sports Marketing (LinkedIn) | Tem cargo de embaixadora de gravel; a Jéssica é parceira da Rafa na BikingMan | 2 |
 | 7 | Sense | 3 | @sensebike (busca); ponte @mulheresdegravel | marketing Sense | Usa embaixadores-criadores; Helena Coelho no gravel | 6 |
-| 8 | Avona | 2 | @avona_bicycles (busca) | Jonas Müller e Max Koch, cofundadores (LinkedIn) | Narrativa do 32"; quadro 32" só a partir do M, a Rafa usa S | 17 |
+| 8 | Avona | 2 | @avona_bicycles (busca; DM enviada 18/12) | Jonas Müller e Max Koch, cofundadores (LinkedIn) | Narrativa do 32"; quadro 32" só a partir do M, a Rafa usa S | 17 |
 | 9 | Trek Brasil | 2 | @trekbicyclebrasil (busca); loja @pedrabikesoficial | Marketing Supervisor (nome não encontrado) | Histórico com mulheres e triathlon; programa esfriou | 7 |
 | 10 | Orbea | 2 | @orbea (verificado) | Lander Aperribay, LATAM (LinkedIn) | Time de gravel só de elite masculina | 26 |
 | 11 | Canyon | 2 | @canyon (busca); @summerscales, Head of Marketing & Brand (busca) | Stefan Wyman, Sports Marketing (LinkedIn) | Só elite; sem operação no Brasil | 18 |
@@ -32,6 +32,7 @@ Dentro de cada nicho, a ordem é a da chance de patrocínio (nota de 1 a 5, de `
 | 16 | SEKA | 1 | @sekabikes (busca) | Liu Zhiquan, fundador | Sem programa de atletas | 25 |
 | 17 | Mosaic (print: GT) | 1 | @thereal_aaronbarcheck (verificado), @mosaiccycles | Aaron Barcheck, fundador | Artesanal, sem patrocínio | 27 |
 | 18 | Giant / Liv | 1 | @livcycling (busca) | distribuidor Curaçao do Brasil | Sem estrutura local | 10 |
+| 19 | Megamo (nova, 18/12) | 3 | a confirmar | Alba Lara, team manager da Megamo Gravel Racing (2026) | Lançou em 2026 um time de gravel só de mulheres; Silk e West de XS a XL; sem distribuidor no Brasil | DM 7c |
 
 ## 2. Componentes (transmissão, rodas, pneus, eletrônicos)
 
