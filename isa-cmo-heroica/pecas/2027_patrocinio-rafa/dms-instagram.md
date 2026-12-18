@@ -82,7 +82,7 @@ Pesquisa: marca espanhola de Girona, fundada em 1987, do grupo TNT Cycles. Grave
 >
 > It's going to be a year with a lot of media. Racing a full Ironman 70.3 on a gravel bike will get people talking here, and I'll document the whole season with professional photo and video, from training to race day.
 >
-> I know the team is based in Girona, but I'd love to talk about representing Megamo here in Brazil. Who's the best person to talk to? Thank you!
+> I know the team is based in Girona, but I'd love to talk about racing for Megamo as an athlete here in Brazil. Who's the best person to talk to? Thank you!
 
 ## Lote 2 · Componentes
 
