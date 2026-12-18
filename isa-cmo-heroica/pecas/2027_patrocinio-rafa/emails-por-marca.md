@@ -20,6 +20,8 @@ Pedido do Roberto: "quero que escreva e-mails distintos para cada marca, com a p
 - 08/12: Yoeleo (Rio Banyubiru), formulário do site e DM, com € 2.000 e sem anexo. Follow-up em 18/12.
 - 08/12: Labici/3T (Guga Santos) pronto; envio a confirmar com o Roberto.
 
+**Parceiros já fechados para 2027 (Roberto, 18/12):** Mitsubishi, GND Incorp. e AR Sports (uniforme). Podem ser citados nas mensagens como prova de que a temporada já tem apoio: "Mitsubishi, GND Incorp. and AR Sports are already on board for 2027" / "Mitsubishi, GND Incorp. e AR Sports já estão comigo em 2027". Conferir se a Mitsubishi é a montadora ou a concessionária Sekai Mitsubishi, e escrever o nome como o contrato diz.
+
 **Antes de enviar, checar:**
 - [ ] Valor em reais onde ainda está "R$ [ ]" (marcas nacionais que não são de suplementação).
 - [ ] Nome e cargo do destinatário no LinkedIn quando a confiança for média ou baixa (`tomadores-de-decisao.md`).
@@ -908,6 +910,6 @@ Rafaela Catão · atleta de gravel e endurance · fundadora da Heroica
 
 > Hi again! Just checking if you saw my last message. I understand the ambassador spots are already filled, but if there's a chance to work together in 2027, even on something smaller to start, I'd love to talk.
 >
-> My season starts in March with the UCI Gravel World Series in Brazil, so I'm planning my equipment over the next few weeks. Happy to send my season plan if it helps.
+> My season starts in March with the UCI Gravel World Series in Brazil, and Mitsubishi, GND Incorp. and AR Sports are already on board for 2027. I'm closing my equipment partners over the next few weeks. Happy to send my season plan if it helps.
 >
 > Thanks again, Rafa
