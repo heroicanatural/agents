@@ -14,6 +14,8 @@ Pedido do Roberto: "vamos começar a enviar mensagens no Instagram das marcas."
 
 **Versão 2 (16/12), mais impacto.** O Roberto achou a primeira versão pouco persuasiva. Agora a primeira linha é um gancho, porque é só ela que aparece na prévia da caixa de entrada: uma imagem forte ou uma provocação ligada à marca, nunca "Oi, sou a Rafa". Depois, em uma linha, a credencial; em uma, por que aquela marca; e um pedido fácil de responder. Sem números que não temos.
 
+**Ênfase de mídia (Roberto, 18/12), para as próximas mensagens:** 2027 vai ser um ano de muita mídia; o Ironman 70.3 de gravel é o que mais chama atenção; tudo vai ser documentado, com foto e vídeo profissional, do treino ao dia de prova. Frase de referência em inglês: "It's going to be a year with a lot of media. Racing a full Ironman 70.3 on a gravel bike will get people talking here, and I'll document the whole season with professional photo and video, from training to race day." Em português: "Vai ser um ano de muita mídia. Fazer um Ironman 70.3 inteiro de gravel vai dar o que falar, e eu vou documentar a temporada toda com foto e vídeo profissional, do treino ao dia da prova."
+
 **Legenda de status:** [ ] não enviada · [E] enviada · [R] respondeu · [C] contato recebido
 
 ---
@@ -77,6 +79,8 @@ Pesquisa: marca espanhola de Girona, fundada em 1987, do grupo TNT Cycles. Grave
 > Hi Megamo team! I'm Rafa Catão, a gravel racer from Florianópolis, Brazil.
 >
 > I read about Megamo Gravel Racing and loved seeing a brand build a women's gravel team. I'd like to race a Megamo in 2027: the UCI Gravel World Series in Brazil in March (I was the best amateur woman there in 2026), the Gravel Worlds in Châtel in August if I qualify, and Ironman 70.3 Florianópolis in October on a gravel bike. Sekai Mitsubishi, GND Incorp. and AR Sports are already supporting me.
+>
+> It's going to be a year with a lot of media. Racing a full Ironman 70.3 on a gravel bike will get people talking here, and I'll document the whole season with professional photo and video, from training to race day.
 >
 > I know the team is based in Girona, but I'd love to talk about representing Megamo here in Brazil. Who's the best person to talk to? Thank you!
 
