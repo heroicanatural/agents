@@ -361,8 +361,15 @@ Best,
 **LinkedIn note (até 300 caracteres):**
 > Hi John, I'm Rafa Catão, a gravel racer and food-company founder from Brazil. I sent press@ a note for you: I'd like to be Parlee's first ambassador in South America, racing a Taos at the UCI Worlds and a 70.3 on gravel in 2027. Happy to share the deck here.
 
-**Follow-up (se não houver resposta em 10 dias, responder no mesmo fio):**
-> Hi John, bringing this back to the top of your inbox. The qualifier is on 7 March, so I'm closing my bike decision in January. If the Taos isn't possible for 2027, a quick no helps me just as much. Thanks, Rafa
+**Follow-up (18/12, versão final, no mesmo fio do e-mail de 08/12):**
+> Hi John,
+>
+> Following up on my note from last week. I'm planning my 2027 season now: Sekai Mitsubishi, GND Incorp. and AR Sports are already with me, and I'm choosing my bike in January, before the UCI qualifier on 7 March.
+>
+> I'd really like it to be a Taos. If it's not something Parlee can do this year, just let me know. That helps me too.
+>
+> Thanks,
+> Rafa
 
 ## 13. Rotor (and Wheeltop EDS)
 
@@ -464,8 +471,15 @@ Best,
 **LinkedIn note (até 300 caracteres):**
 > Hi Drew, I'm Rafa Catão, a gravel racer and food-company founder from Brazil. I just sent pr@ a note for you: I'd like to be the first Allied rider in South America, racing an Able at the UCI Worlds and a 70.3 on gravel in 2027. Happy to share the deck here.
 
-**Follow-up (se não houver resposta em 10 dias, responder no mesmo fio):**
-> Hi Drew, just bringing this back to the top of your inbox. The qualifier is on 7 March, so I'm closing my bike decision in January. If the Able isn't possible for 2027, a quick no helps me just as much. Thanks, Rafa
+**Follow-up (18/12, versão final, no mesmo fio do e-mail de 08/12):**
+> Hi Drew,
+>
+> Following up on my note from last week. I'm planning my 2027 season now: Sekai Mitsubishi, GND Incorp. and AR Sports are already with me, and I'm choosing my bike in January, before the UCI qualifier on 7 March.
+>
+> I'd really like to race an Able this year and be the first Allied rider in South America. If it's not something you can do, just let me know. That helps me too.
+>
+> Thanks,
+> Rafa
 
 ## 17. Avona
 
