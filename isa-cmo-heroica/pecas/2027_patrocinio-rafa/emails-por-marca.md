@@ -665,18 +665,35 @@ Best regards,
 
 ## 28. Garbaruk
 
-**To:** Garbaruk founders · **Cc:** rfcatao@gmail.com
-**Channel:** contact form at garbaruk.com; Instagram @garbaruk
-**Subject:** Garbaruk drivetrain parts through a gravel Worlds, an Ironman and an ultra
+*Reescrito em 18/12 (pedido do Roberto), no formato novo: gancho na abertura, credencial nova, sem cópia, sem anexo (deck se pedirem). Pedido só de produto, porque a Garbaruk não tem programa de atletas e é marca pequena.*
 
-Hello Garbaruk team,
+**To:** Valerii and Yurii Garbaruk, founders (fonte secundária) · **Cc:** none
+**Channel:** formulário de contato em garbaruk.com; DM no @garbaruk_components no mesmo dia (texto abaixo)
+**Attachment:** none. Deck only if they ask.
+**Subject:** One Garbaruk drivetrain, three races: a UCI gravel qualifier, the Worlds and an Ironman 70.3
 
-I'm Rafa Catão, a gravel and ultra racer from Florianópolis, Brazil. I finished the BikingMan 555 in a women's pair, and in 2027 I'll race a UCI gravel qualifier with lots of climbing, the Worlds in Châtel if I qualify, and Ironman 70.3 Florianópolis on a gravel bike.
+Hi Garbaruk team,
 
-I'd like to run a Garbaruk cassette and chainring through the whole season and publish technical notes on wear and shifting after each race. My ask is product only. Deck attached.
+One drivetrain, three very different races. In March, a UCI gravel qualifier with steep climbs in the hills behind Balneário Camboriú. In August, the Gravel Worlds in Châtel, in the Alps, if I qualify. In October, Ironman 70.3 Florianópolis, 90 km of flat, fast road ridden on a gravel bike. I'd like to race all three on Garbaruk.
+
+I'm Rafa Catão from Brazil. In 2024, my partner and I were the first women's pair ever to finish BikingMan 555. In 2026 I was the best amateur woman at the Gravel Worlds qualifier in Brazil.
+
+What I'd do with it: run a Garbaruk cassette and chainring all season and publish honest technical notes after each race, in Portuguese and English. Gear range on the climbs, shifting under load, wear after a full season. Riders who care about drivetrain details are exactly the people who read that kind of content.
+
+My ask is product only: a cassette and chainring set up for my gravel bike, and your advice on the right ratios for these three races.
+
+I have a short deck with the full season and can send it whenever it's useful.
 
 Thank you,
-[signature EN]
+Rafa
+Rafaela Catão · gravel and endurance athlete · founder of Heroica, Florianópolis, Brazil
+@rafamcatao · heroicanatural.com
+
+**DM no Instagram (@garbaruk_components):**
+> One drivetrain, three very different races: a UCI gravel qualifier, the Gravel Worlds in the Alps and an Ironman 70.3. I want to race all three on Garbaruk.
+> I'm Rafa Catão from Brazil: best amateur woman at the 2026 Gravel Worlds qualifier in Brazil, and part of the first women's pair ever to finish BikingMan 555.
+> I'd publish technical notes after each race, in Portuguese and English. I just sent you a message through your website.
+> Who's the best person to talk to?
 
 ## 29. Aerotec Bikes (Vianelli Bikes)
 
