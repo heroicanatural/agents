@@ -95,11 +95,14 @@ Primeiro a Rafa fala com a Jéssica Röpcke (@jessicarpk), que é amiga, por men
 > I'd like to apply to your Reviewer Program and publish the full review in Portuguese and English.
 > What's the best way to apply?
 
-**12b. Garbaruk · @garbaruk_components** [ ] *(perfil verificado; o Roberto vai mandar só pelo Instagram, então a DM leva o pedido completo)*
-> One drivetrain, three very different races: a UCI gravel qualifier, the Gravel Worlds in the Alps and an Ironman 70.3. I want to race all three on Garbaruk.
-> I'm Rafa Catão from Brazil: best amateur woman at the 2026 Gravel Worlds qualifier in Brazil, and part of the first women's pair ever to finish BikingMan 555.
-> I'd run a Garbaruk cassette and chainring all season and publish honest technical notes after each race, in Portuguese and English: range on the climbs, shifting under load, wear after a full season.
-> My ask is product only. Who's the best person to talk to? I can send my season deck right away.
+**12b. Garbaruk · @garbaruk_components** [ ] *(perfil verificado; só pelo Instagram. Versão 3, 18/12: o Roberto achou a anterior com cara de IA)*
+> Hi! I'm Rafa Catão, a gravel racer from Florianópolis, Brazil.
+>
+> I'd love to race on a Garbaruk cassette and chainring next season. In 2027 I'll race the UCI Gravel World Series in Brazil in March (I was the best amateur woman there in 2026), the Gravel Worlds in Châtel in August if I qualify, and Ironman 70.3 Florianópolis in October, on my gravel bike. In 2024 I also finished BikingMan 555 with a teammate, and we were the first women's pair to do it.
+>
+> I'd use your parts all year and write about how they hold up, in Portuguese and English. I'm only asking for product.
+>
+> Is there someone on your team I could talk to about this? Thank you!
 
 ## Lote 3 · Suplementação
 
