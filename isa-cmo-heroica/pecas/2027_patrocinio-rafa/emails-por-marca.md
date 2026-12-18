@@ -903,3 +903,11 @@ Rafaela Catão · atleta de gravel e endurance · fundadora da Heroica
 >
 > Thank you again! 🫶🏻
 > Rafa
+
+**Follow-up NoLimited (18/12, pedido do Roberto; tom sem fórmulas):**
+
+> Hi again! Just checking if you saw my last message. I understand the ambassador spots are already filled, but if there's a chance to work together in 2027, even on something smaller to start, I'd love to talk.
+>
+> My season starts in March with the UCI Gravel World Series in Brazil, so I'm planning my equipment over the next few weeks. Happy to send my season plan if it helps.
+>
+> Thanks again, Rafa
