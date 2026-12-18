@@ -117,3 +117,37 @@ Caminho sugerido: a Rafa pergunta à Jéssica Röpcke quem é o contato de marke
 | # | Marca | Nota | Instagram | Decisor | Por que | E-mail |
 |---|---|---|---|---|---|---|
 | 1 | The North Face Brasil | não analisada | oficial não confirmado | Raphael Molina, gerente de marketing (ago e out/2026) | Estratégia declarada de usar o trail para vender calçado o ano todo; patrocina WTR e La Mision. Pedido fora do uniforme (AR Sports): tênis e peças de outdoor | 35 |
+
+## 6. Quadros · segunda pesquisa (18/12)
+
+Pedido do Roberto: "quero mais marcas de bicicleta". Pesquisa só por busca (sites e Instagram bloqueados daqui): Instagram com status "busca"; cargos de 2017 a 2022 precisam de conferência no LinkedIn. Fontes completas no fim desta seção.
+
+**Dois atalhos:** a **Ferraro Bike Prime** (Itapema/SC, vizinha de Balneário Camboriú) distribui Felt, No Limited (rodas) e ENVE no Brasil. A **2 Peaks Bikes** (RJ/SP) é a importadora de Factor e Santa Cruz. E a **Kalitychi** (SP) distribui Cervélo, Yoeleo, Favero e Magene: pode ser o @yoeleobrasil.
+
+| # | Marca | Nota | Brasil | Gravel no tamanho da Rafa | Quem patrocina | Decisor | Instagram | Gancho |
+|---|---|---|---|---|---|---|---|---|
+| 1 | Felt | 4 | Ferraro Bike Prime, Itapema/SC | Breed 2026 em 47 e 51 | Triathlon e gravel no mundo (fonte fraca); nenhuma brasileira | Renan Ferraro, sócio; Bruna Ferraro, CMO (2024); contato@ferrarobikes.com.br | @felt.brasil | Distribuidora a poucos km da largada de Camboriú; marca de triathlon e gravel; mesma casa da No Limited |
+| 2 | Factor | 4 | 2 Peaks Bikes (RJ/SP) | Ostro Gravel a partir do 49 | 16 privateers de gravel em 2026, seis mulheres; nenhum brasileiro | Rob Gitelis, fundador; no Brasil, André Sanches da Rocha (2 Peaks; fonte sem data) | @2peaksbikes | O programa de gravel é feito de privateers, o perfil da Rafa |
+| 3 | Scott | 4 | IGP Sports | Addict Gravel em XS e Contessa Addict Gravel (feminina) à venda no Brasil | No Brasil só MTB (Scott/Vultro/Free Force) | Giancarlo Clini, sócio IGP (2026); Waldelys Werner, marketing (2026, Brasil ou global a confirmar) | @scott_bike_brasil | Vende gravel feminina aqui e não tem mulher no gravel |
+| 4 | TSW | 4 | Marca brasileira (Grupo JPP, MG) | TG01 de carbono, há tamanho 46 | Mulheres no MTB (Hercília Najara, Iara Caetano); ninguém no gravel UCI | Rodrigo Coelho Pinto, diretor (2024) | @tswbike | TG01 lançada no Shimano Fest 2026, sem atleta de gravel |
+| 5 | Cervélo | 3 | Kalitychi (SP); a lista global aponta outro distribuidor | Áspero em 48 e 51 | Embaixadores globais de gravel e triathlon, com mulheres; nenhum brasileiro | não encontrado | @cervelobr | Forte em gravel e triathlon; mesma distribuidora da Yoeleo |
+| 6 | Argon 18 | 3 | 3A Distribuidora (Goiânia) | Dark Matter em XS | Triatletas profissionais; nada atual no Brasil | não encontrado | @argon_br | Marca de triathlon com gravel na linha |
+| 7 | BMC | 3 | Saga Moove (Grupo Saga), desde 2022 | Kaius 47 | No Borders Gravel (mista; apoio até 2025); no Brasil, embaixador de estrada | Murilo Fischer, sócio (2022) | @ride_bmc_brasil | Sócio brasileiro catarinense; sem embaixador de gravel |
+| 8 | Oggi | 3 | Marca brasileira (Manaus) | Tribale, alumínio, anúncios em 50 e 52 | Squadra Oggi (Mercado Livre, 2026) | David Peterle, CEO (2026) | @oggi_bikes | Primeira gravel da marca, sem atleta de gravel; contra: alumínio |
+| 9 | Bianchi | 2 | SMS Import, venda pela Semexe | Arcadex XS | nenhum no gravel | sócios da SMS Import (2022) | @bianchi_brazil (não confirmado) | Cuidado: venda via Semexe (a Rafa não tem mais acordo) e a matriz em reestruturação (nov/2026) |
+| 10 | Santa Cruz | 2 | 2 Peaks Bikes | Stigmata S | não encontrado | André Sanches (2 Peaks) | @2peaksbikes | Vai no mesmo contato da Factor |
+| 11 | Merida | 2 | Bronet do Brasil | Scultura Endurance GR em XS | não encontrado | Ana Anah, coordenadora de marketing Bronet (sem data) | não verificado | Pouca presença no Brasil |
+| 12 | Colnago | 2 | Colnago Brasil (loja em SP; oficial não confirmado) | G4-X pequeno | não encontrado | não encontrado | @colnagobrasil | Só estrada no site brasileiro |
+| 13 | Wilier | 2 | sem distribuidor | Rave SLR XS | elite e comunidade nos EUA | Andrea Gastaldello, CEO (2026) | não verificado | CEO quer crescer no gravel e fora da Europa |
+| 14 | Lauf | 2 | venda direta | não encontrado | programa de embaixadores por inscrição (Reino Unido, 2023) | Benedikt Skúlason, CEO (2025) | não verificado | Única com inscrição aberta a amadores |
+| 15 | Ventum | 2 | sem distribuidor | não encontrado | bike oficial da USA Triathlon | Diaa Nour, fundador | não verificado | Triathlon e gravel |
+| 16 | Look | 1 | revenda Bike Point SC | não encontrado | não encontrado | não encontrado | não verificado | Perguntar à Bike Point quem importa |
+| 17 | Ridley | 1 | sem distribuidor | não encontrado | só elite; amador via revenda local | Jochim Aerts, CEO | não verificado | Sem revenda no Brasil |
+| 18 | Pinarello | 1 | não confirmado | Grevil 470 | só elite | não encontrado | não verificado | Pouco provável |
+| 19 | Absolute | 1 | Isapa | Allroad de alumínio | não encontrado | não encontrado | não verificado | Só para componentes |
+
+Swift Carbon é do grupo S2, o mesmo da Sense: entra na conversa com a Sense. Fora: Cube, Ribble, Tideace, Carbonda.
+
+**Primeiras cinco desta leva:** Felt, Factor (com Santa Cruz), Scott, TSW, Cervélo. Reservas: Argon 18 e BMC.
+
+**Fontes:** ferrarobikes.com.br (Felt, No Limited, ENVE); econodata (Bike Prime); sonhoseguro.com.br (Bruna Ferraro, 2024); factorbikes.com/news/factor-racing-gravel-privateers; endorfinabr.com (André Sanches); aliancabike.org.br/scottnobrasil; scott-sports.com/br (Contessa Addict Gravel); freeforce.com.br/equipe-scott (2026); tswbike.com (TG01); bikenamidia.com (TSW SRAM Racing Team); pedal.com.br (TSW 2024); cervelobr.com; cervelo.com/en/ambassadors; argon18.com.br; 3adistribuidora.com.br; mtbbrasilia.com.br (BMC/Saga, 2022); revistabicicleta.com (Saga Moove); bikeaospedacos.com.br (Oggi Tribale, 2025); mercadoeconsumo.com.br (Oggi, 2026); planetadabike.com (Bianchi/Semexe); bikemagazine.com.br (Bianchi, 11/2026); merida-bikes.com (distribuidores); colnagobrasil.com.br; bicycleretailer.com (Wilier, 2026); road.cc (Lauf); icelandmonitor.mbl.is (Lauf, 2025); endurancesportswire.com (Ventum); bikepointsc.com.br (Look); ridley-bikes.com; istoedinheiro.com.br (Sense/Swift).
