@@ -76,13 +76,21 @@ Primeiro a Rafa fala com a Jéssica Röpcke (@jessicarpk), que é amiga, por men
 
 **7c. Megamo · Instagram oficial a confirmar no app (procurar "Megamo", conta verificada)** [ ] *(nova, 18/12)*
 Pesquisa: marca espanhola de Girona, fundada em 1987, do grupo TNT Cycles. Gravel Silk (corrida) e West (aventura), ambos com tamanhos XS a XL, então servem na Rafa. Em fevereiro de 2026 lançou a **Megamo Gravel Racing**, um time só de mulheres no gravel, com quatro atletas de nacionalidades diferentes, sediado em Girona; team manager **Alba Lara**. Também patrocina o Buff Megamo (MTB maratona). Sem distribuidor encontrado no Brasil; entrou no Reino Unido em 2026. Fontes: brujulabike.com (05/02/2026), megamo.com, granfondo-cycling.com (West 2026), cyclingindustry.news (Reino Unido).
+*Versão 3 (18/12): o Roberto pediu entregas claras e o porquê para a Megamo.*
 > Hi Megamo team! I'm Rafa Catão, a gravel racer from Florianópolis, Brazil.
 >
-> I read about Megamo Gravel Racing and loved seeing a brand build a women's gravel team. I'd like to race a Megamo in 2027: the UCI Gravel World Series in Brazil in March (I was the best amateur woman there in 2026), the Gravel Worlds in Châtel in August if I qualify, and Ironman 70.3 Florianópolis in October on a gravel bike. Sekai Mitsubishi, GND Incorp. and AR Sports are already supporting me.
+> I read about Megamo Gravel Racing and loved seeing a brand build a women's gravel team. I'd like to race for Megamo as an athlete in 2027. My season: the UCI Gravel World Series in Brazil in March (I was the best amateur woman there in 2026), the Gravel Worlds in Châtel in August if I qualify, and Ironman 70.3 Florianópolis in October, riding the full 90 km on a gravel bike. Sekai Mitsubishi, GND Incorp. and AR Sports are already supporting me.
 >
-> It's going to be a year with a lot of media. Racing a full Ironman 70.3 on a gravel bike will get people talking here, and I'll document the whole season with professional photo and video, from training to race day.
+> Why I think it works for Megamo: you're investing in women's gravel, and I'd take that to Brazil, where Megamo isn't sold yet, with real race content in Portuguese and English. The gravel Ironman will get a lot of attention here, from exactly the road cyclists and triathletes who are thinking about their next bike.
 >
-> I know the team is based in Girona, but I'd love to talk about racing for Megamo as an athlete here in Brazil. Who's the best person to talk to? Thank you!
+> What I'd deliver:
+> • Year-round content on my profile and on Heroica's, the food brand I founded, with the bike in real training and racing
+> • 3 professional photo and video shoots, with 12 months of image rights for Megamo
+> • The gravel Ironman documented from start to finish: bike setup, training, race day
+> • The Megamo at every race, and at Heroica's community events in Santa Catarina
+> • A short report after March, August and October with what was published and how it performed
+>
+> Who's the best person to talk to? I can send my season plan right away. Thank you!
 
 ## Lote 2 · Componentes
 
