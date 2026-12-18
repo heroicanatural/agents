@@ -830,6 +830,57 @@ Um abraço,
 
 ---
 
+# PARTE 3B · Calçado e outdoor (português)
+
+## 35. The North Face Brasil
+
+*Escrito em 18/12 (pedido do Roberto). A marca não estava nas listas. Pesquisa de 18/12: o gerente de marketing citado em agosto e outubro de 2026 é **Raphael Molina** (antes, Simone Jorge em mar/2026 e Estela Conti em 2024). A estratégia declarada é usar o trail running para vender calçado e tirar a marca da imagem de frio; patrocina a Liga WTR desde 2024 e a La Mision Brasil desde 2026; atleta citado: Wellington Noronha (ultra). A operação no Brasil é de distribuidor licenciado, não da VF. Fontes: Trail Running Brasil (La Mision, 08/2026; Power of Nature, 03/2026), Angel Boss (WTR Campos do Jordão, 10/2026), Máquina do Esporte (trail e calçados), Go Outside e Bloomberg Línea (licença).*
+
+*Cuidado com a AR Sports: ela fornece a roupa de treino e prova. Por isso o pedido à The North Face é calçado de corrida e trail e peças de outdoor e viagem (jaqueta, mochila), fora do uniforme. Sem cópia, sem anexo. Valor em reais para marca nacional que não é suplemento ainda não definido: o e-mail pede produto e uma conversa.*
+
+**Para:** Raphael Molina, gerente de marketing da The North Face Brasil (confirmar no LinkedIn) · **Cópia:** nenhuma
+**Canal:** LinkedIn do Raphael ou contato do site thenorthface.com.br pedindo encaminhamento ao marketing; DM no Instagram oficial no mesmo dia (confirmar o @; não foi possível verificar daqui)
+**Anexo:** nenhum. O deck em português só vai se pedirem.
+**Assunto:** Do frio para a trilha, e da trilha para o Ironman
+
+Oi, Raphael, tudo bem?
+
+Li que vocês estão levando a The North Face do frio para a trilha, usando o trail para mostrar o calçado da marca o ano inteiro. Quero propor mais um terreno: o Ironman.
+
+Sou a Rafa Catão, atleta de gravel, triathlon e ultra de Florianópolis. Em 2024, eu e minha parceira fomos a primeira dupla feminina do mundo a completar a BikingMan 555. Em 2026 fui a melhor mulher amadora na seletiva do Mundial de gravel. E corro: em 2023 fui 3ª da minha categoria na Meia Maratona Internacional de Florianópolis e 5ª da categoria no Ironman 70.3.
+
+Em 2027 a temporada vai do barro à montanha e ao asfalto:
+
+- 7 de março: UCI Gravel World Series em Balneário Camboriú, a seletiva para o Mundial.
+- Fim de agosto: Mundial UCI de Gravel em Châtel, nos Alpes franceses, se a vaga vier.
+- 24 de outubro: Ironman 70.3 de Florianópolis, com os 90 km de bike numa gravel e os 21 km de corrida no fim.
+
+É uma temporada de quem vive ao ar livre de verdade: treino na serra e na praia, viagem para os Alpes, ultra de 555 km. E tem um público que a The North Face ainda fala pouco: a mulher que pedala, corre e compra o próximo tênis pensando na prova.
+
+Também sou fundadora da Heroica, uma granola natural daqui, e a gente organiza o Heroica Femme, um evento só para mulheres em Rancho Queimado, na serra catarinense, de 22 a 24 de janeiro. Se fizer sentido, é um palco natural para a marca, já no começo do ano.
+
+O que a The North Face recebe: o tênis e as peças de outdoor em uso real o ano todo no meu perfil e no da Heroica, do treino de corrida à viagem ao Mundial, uma captação profissional de foto e vídeo com uso de imagem por 12 meses, e um relato depois de março, agosto e outubro com o que foi publicado e como performou.
+
+O que peço: tênis de corrida e de trail para a temporada e peças de outdoor para treino e viagem, como jaqueta e mochila, e uma conversa sobre um aporte. A roupa de prova é de outro parceiro, então a marca entra onde ela é mais forte: no pé e fora da prova.
+
+Tenho um deck curto com a temporada inteira e mando quando for útil.
+
+Um abraço,
+Rafa
+Rafaela Catão · atleta de gravel e endurance · fundadora da Heroica
+@rafamcatao · heroicanatural.com
+
+**DM no Instagram oficial da The North Face Brasil (confirmar o @):**
+> Do frio para a trilha, e da trilha para o Ironman. 
+> Sou a Rafa Catão, de Floripa: melhor mulher amadora na seletiva do Mundial de gravel 2026 e da primeira dupla feminina do mundo a completar a BikingMan 555.
+> Em 2027 vou do Mundial de gravel nos Alpes ao Ironman 70.3 de Floripa, com 21 km de corrida no fim. Queria fazer isso de The North Face.
+> Mandei uma mensagem para o Raphael, do marketing. Me ajudam a fazer chegar nele?
+
+**Follow-up (se não houver resposta em 10 dias, no mesmo fio):**
+> Oi, Raphael, trazendo de volta para o topo da caixa. Fecho os parceiros de 2027 em janeiro, antes da seletiva de março. Se não fizer sentido agora, um não rápido também me ajuda. Obrigada, Rafa
+
+---
+
 # PARTE 4 · Respostas recebidas
 
 ## NoLimited (no-limited.cc) · 16/12

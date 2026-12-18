@@ -110,3 +110,9 @@ Não achei, em fonte pública de 2025 ou 2026, o nome de quem responde hoje pelo
 - **Alerta:** o perfil de LinkedIn do Pablo Lucatelli (nosso contato na Soul, e-mail 1) aparece nas buscas sobre o marketing da Specialized, com o título "From Newspaper Delivery to Specialized Marketing". Pode ser só um jogo de palavras, ou pode ser que ele tenha mudado de empresa. Abrir o LinkedIn dele antes de mandar o e-mail da Soul.
 
 Caminho sugerido: a Rafa pergunta à Jéssica Röpcke quem é o contato de marketing hoje (ela é embaixadora da marca e sabe); em paralelo, a Rafa ou o Roberto procuram "Specialized Brasil" no LinkedIn, aba Pessoas, filtrando por marketing. Confirmar Gonçalo, Giulia ou Marina ainda na empresa leva cinco minutos logado; a rede desta sessão não abre o LinkedIn nem o site da Specialized.
+
+## 5. Calçado e outdoor (novo, 18/12)
+
+| # | Marca | Nota | Instagram | Decisor | Por que | E-mail |
+|---|---|---|---|---|---|---|
+| 1 | The North Face Brasil | não analisada | oficial não confirmado | Raphael Molina, gerente de marketing (ago e out/2026) | Estratégia declarada de usar o trail para vender calçado o ano todo; patrocina WTR e La Mision. Pedido fora do uniforme (AR Sports): tênis e peças de outdoor | 35 |
