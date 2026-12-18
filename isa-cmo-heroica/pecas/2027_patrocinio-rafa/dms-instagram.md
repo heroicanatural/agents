@@ -63,6 +63,15 @@ Primeiro a Rafa fala com a Jéssica Röpcke (@jessicarpk), que é amiga, por men
 > Queria apresentar essa temporada para quem cuida de atletas na Specialized Brasil.
 > Podem me passar o contato?
 
+**7b. Avona · @avona_bicycles** [ ] *(busca: conferir no app; primeiro contato, 18/12, tom sem fórmulas)*
+> Hi Avona team! I'm Rafa Catão, a gravel racer from Florianópolis, Brazil.
+>
+> I've been reading about the Callis 32 and I'd love to race an Avona in 2027. My season: the UCI Gravel World Series in Brazil in March (I was the best amateur woman there in 2026), the Gravel Worlds in Châtel in August if I qualify, and Ironman 70.3 Florianópolis in October on a gravel bike. Sekai Mitsubishi, GND Incorp. and AR Sports are already supporting me.
+>
+> I'm 1.65 m and ride a size S, and I saw the 32" starts at M. Would the 700c Callis in S work, or is a smaller 32" on the way?
+>
+> Who's the best person to talk to about this? Thank you!
+
 ## Lote 2 · Componentes
 
 **8. Shimano Brasil · @shimanobrasil** [ ]
