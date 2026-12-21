@@ -51,6 +51,7 @@ Dentro de cada nicho, a ordem é a da chance de patrocínio (nota de 1 a 5, de `
 | 11 | L-TWOO | 2 | @ltwoo.sport (busca) | Liu Chunsheng, CEO | Só times Continentais | 24 |
 | 12 | Elitewheels | não analisada | @elitewheelsbrazil (busca) | Vitta Distribuidora | Distribuidor no Brasil; patrocina a catarinense Tamires Radatz | sem e-mail |
 | 13 | Aerotec (rodas) | 1 | sem Instagram encontrado | Stefano Vianelli | Marca de loja, sem programa | 29 |
+| 14 | Alugear (coroas) (nova, 21/12) | não analisada | @alugear_components (passado pelo Roberto) | não encontrado | Coroas 1x de alumínio CNC para gravel; concorre com a Garbaruk | DM 12c |
 
 ## 3. Suplementação
 
