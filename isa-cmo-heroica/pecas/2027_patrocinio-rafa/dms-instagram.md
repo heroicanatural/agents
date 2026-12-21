@@ -135,19 +135,12 @@ Pesquisa: marca espanhola de Girona, fundada em 1987, do grupo TNT Cycles. Grave
 
 **12c. Alugear · @alugear_components** [ ] *(perfil passado pelo Roberto, 21/12)*
 Pesquisa: marca de transmissão para estrada, gravel e ciclocross; coroas de alumínio 7075 usinadas em CNC, dente narrow-wide para 1x, padrão SRAM direct mount de 8 parafusos, linha Aero Golf Ball (44T, 50T). Origem e programa de atletas não encontrados. Fontes: gravelpassion.fr/marque/alugear, alltricks.co.uk. Atenção: concorre com a Garbaruk na coroa; se as duas toparem, fica uma.
-> Hi Alugear team! I'm Rafa Catão, a gravel racer from Florianópolis, Brazil.
+*Versão curta (21/12, pedido do Roberto).*
+> Hi Alugear team! I'm Rafa Catão, a gravel racer from Brazil, best amateur woman at the 2026 UCI Gravel World Series qualifier here.
 >
-> I'd like to race on an Alugear chainring in 2027. My season: the UCI Gravel World Series in Brazil in March (I was the best amateur woman there in 2026), the Gravel Worlds in Châtel in August if I qualify, and Ironman 70.3 Florianópolis in October, riding the full 90 km on my gravel bike with a 1x setup. Sekai Mitsubishi, GND Incorp. and AR Sports are already supporting me.
+> In 2027 I'll race the qualifier in March, the Gravel Worlds in France if I qualify, and Ironman 70.3 Florianópolis on a gravel bike, which will get a lot of attention. Sekai Mitsubishi, GND Incorp. and AR Sports are already with me.
 >
-> Why I think it works for you: a gravel Ironman will get a lot of attention here, and the people watching are road cyclists and triathletes who care about details like chainrings. I race in Brazil and in Europe, so your parts would be seen in both places.
->
-> What I'd deliver:
-> • Year-round content on my profile and on Heroica's, the food brand I founded, with the chainring in real training and racing
-> • Honest technical notes after each race, in Portuguese and English: chain retention on rough gravel, wear after a full season
-> • The gravel Ironman documented from start to finish, including the bike setup
-> • Professional photos of the bike and drivetrain from my race shoots
->
-> I'd love to race on your chainrings this season and talk about how we could work together. Who's the best person to talk to? Thank you!
+> I'd love to race on your chainrings, with the whole season documented in professional photo and video and technical notes after each race. Who's the best person to talk to?
 
 ## Lote 3 · Suplementação
 
