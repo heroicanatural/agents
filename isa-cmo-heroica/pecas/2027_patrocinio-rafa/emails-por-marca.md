@@ -927,3 +927,18 @@ Rafaela Catão · atleta de gravel e endurance · fundadora da Heroica
 > My season starts in March with the UCI Gravel World Series in Brazil, and Sekai Mitsubishi, GND Incorp. and AR Sports are already on board for 2027. I'm closing my equipment partners over the next few weeks. Happy to send my season plan if it helps.
 >
 > Thanks again, Rafa
+
+**Segunda resposta da NoLimited (21/12):** sem vaga de embaixadora agora "por capacidade da empresa", mas propõem manter contato e rever nos próximos meses.
+
+**Resposta da Rafa (21/12):**
+
+> Hi! No worries at all, and thank you for the kind words.
+>
+> Yes, that sounds good, let's stay in touch. My season starts on 7 March with the UCI Gravel World Series in Brazil, so I'll check back with you at the beginning of February, if that works for you.
+>
+> In the meantime, I'll keep sharing my training and races on @rafamcatao, and you're very welcome to follow along.
+>
+> Thanks again!
+> Rafa
+
+**Próximo passo:** retomar no começo de fevereiro de 2027. Antes disso, confirmar se a NoLimited é a No Limited distribuída no Brasil pela Ferraro Bike Prime (Itapema/SC), que também distribui a Felt: se for, a conversa pode andar pelo distribuidor, que está aqui do lado.
