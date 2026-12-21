@@ -4,7 +4,7 @@ Pedido do Roberto: "quero que escreva e-mails distintos para cada marca, com a p
 
 **Como estão escritos.** Na voz da Rafa, em primeira pessoa, porque patrocínio de atleta se decide pela pessoa. Em cópia: rfcatao@gmail.com. Português para marcas com operação no Brasil; inglês para as de fora. Cada e-mail abre com o que a marca já faz e mostra onde a Rafa encaixa nisso; a ordem segue o ranking de `analise-embaixadores.md`. Anexo padrão: o deck no idioma do e-mail (PT `DAHdFSaQjEQ`, EN `DAHdFf1L1lw`), exportado em PDF.
 
-**O pedido em cada e-mail.** Para marcas brasileiras: produto, ou produto e verba, com o valor em reais em branco. Para marcas de fora: equipamento mais € 2.000 para a viagem ao Mundial, como o Roberto definiu. Exceções marcadas: ICAN (o programa só dá produto) e marcas que pela pesquisa não dão dinheiro a indivíduos (Garbaruk, L-TWOO), onde o pedido é só produto para aumentar a chance de resposta. O Roberto pode trocar.
+**O pedido em cada e-mail.** Para marcas brasileiras: produto, ou produto e verba, com o valor em reais em branco. Para marcas de fora: equipamento mais € 2.000 para a viagem ao Mundial, como o Roberto definiu. Exceções: ICAN (o programa só dá produto). Garbaruk, L-TWOO e Alugear tinham pedido "só produto"; em 21/12 o Roberto mandou tirar: o primeiro contato pede produto e abre a conversa, sem fechar a porta para verba. O Roberto pode trocar.
 
 **Decisões do Roberto (08/12):**
 - A Rafa não correu de Cannondale e não tem mais acordo com a Semexe. Marcas de bicicleta liberadas.
@@ -619,7 +619,7 @@ I'm Rafa Catão, a gravel and endurance athlete from Florianópolis, Brazil.
 
 The eGR still has no woman testing it in UCI gravel races outside Asia. I'd like to offer a long-term, documented test across my 2027 season: the UCI qualifier in Camboriú on 7 March (2nd in my category in 2025), the Worlds in Châtel if I qualify, and Ironman 70.3 Florianópolis on a gravel bike. I'll publish honest notes after each race in Portuguese and English.
 
-My ask: an eGR groupset for the season. Deck attached.
+I'd love to race on an eGR groupset this season and talk about how we could work together. I have a short deck with the full season and can send it whenever it's useful.
 
 Best regards,
 [signature EN]
@@ -681,7 +681,7 @@ Best regards,
 
 ## 28. Garbaruk
 
-*Reescrito em 18/12 (pedido do Roberto), no formato novo: gancho na abertura, credencial nova, sem cópia, sem anexo (deck se pedirem). Pedido só de produto, porque a Garbaruk não tem programa de atletas e é marca pequena.*
+*Reescrito em 18/12 (pedido do Roberto), no formato novo: gancho na abertura, credencial nova, sem cópia, sem anexo (deck se pedirem). Pedido em aberto (21/12, Roberto): sem "product only", para não fechar a porta para verba antes da conversa.*
 
 **To:** Valerii and Yurii Garbaruk, founders (fonte secundária) · **Cc:** none
 **Channel:** formulário de contato em garbaruk.com; DM no @garbaruk_components no mesmo dia (texto abaixo)
@@ -696,7 +696,7 @@ I'm Rafa Catão from Brazil. In 2024, my partner and I were the first women's pa
 
 What I'd do with it: run a Garbaruk cassette and chainring all season and publish honest technical notes after each race, in Portuguese and English. Gear range on the climbs, shifting under load, wear after a full season. Riders who care about drivetrain details are exactly the people who read that kind of content.
 
-My ask is product only: a cassette and chainring set up for my gravel bike, and your advice on the right ratios for these three races.
+I'd love to race on a Garbaruk cassette and chainring set up for my gravel bike, with your advice on the right ratios for these three races, and to talk about how we could work together.
 
 I have a short deck with the full season and can send it whenever it's useful.
 

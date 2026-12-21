@@ -129,9 +129,9 @@ Pesquisa: marca espanhola de Girona, fundada em 1987, do grupo TNT Cycles. Grave
 >
 > I'd love to race on a Garbaruk cassette and chainring next season. In 2027 I'll race the UCI Gravel World Series in Brazil in March (I was the best amateur woman there in 2026), the Gravel Worlds in Châtel in August if I qualify, and Ironman 70.3 Florianópolis in October, on my gravel bike. In 2024 I also finished BikingMan 555 with a teammate, and we were the first women's pair to do it.
 >
-> I'd use your parts all year and write about how they hold up, in Portuguese and English. I'm only asking for product.
+> I'd use your parts all year and write about how they hold up, in Portuguese and English.
 >
-> Is there someone on your team I could talk to about this? Thank you!
+> I'd love to talk about how we could work together. Is there someone on your team I could talk to about this? Thank you!
 
 **12c. Alugear · @alugear_components** [ ] *(perfil passado pelo Roberto, 21/12)*
 Pesquisa: marca de transmissão para estrada, gravel e ciclocross; coroas de alumínio 7075 usinadas em CNC, dente narrow-wide para 1x, padrão SRAM direct mount de 8 parafusos, linha Aero Golf Ball (44T, 50T). Origem e programa de atletas não encontrados. Fontes: gravelpassion.fr/marque/alugear, alltricks.co.uk. Atenção: concorre com a Garbaruk na coroa; se as duas toparem, fica uma.
@@ -147,7 +147,7 @@ Pesquisa: marca de transmissão para estrada, gravel e ciclocross; coroas de alu
 > • The gravel Ironman documented from start to finish, including the bike setup
 > • Professional photos of the bike and drivetrain from my race shoots
 >
-> My ask is product only. Who's the best person to talk to? Thank you!
+> I'd love to race on your chainrings this season and talk about how we could work together. Who's the best person to talk to? Thank you!
 
 ## Lote 3 · Suplementação
 
