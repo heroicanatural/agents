@@ -1,5 +1,11 @@
 # Heroica Femme 2027 · apresentação de patrocínio
 
+> **22/12/2026: a Mitsubishi Grupo Sekai assinou o naming do evento.** Nome oficial:
+> **Heroica Femme Mitsubishi Grupo Sekai**. Regra do Roberto: toda comunicação do evento
+> leva o nome completo (inscrições, posts, apresentação, mensagens a parceiros, imprensa).
+> Categorias "naming" e "carro oficial" fechadas: encerrar as abordagens a Dimas, Unimed
+> e Jeep DVA para essas cotas. Valor do contrato: não informado aqui.
+
 **Pedido (Roberto, 29/10/2026):** adaptar o deck HTX 2026 para o Heroica Femme, edição única e
 exclusiva para mulheres, em Rancho Queimado/SC, de 22 a 24/01/2027, 100% produzida por mulheres
 (atrações, prestadoras de serviço, fornecedoras, marcas que falam com o universo feminino).

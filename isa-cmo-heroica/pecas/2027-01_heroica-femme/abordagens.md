@@ -4,6 +4,8 @@ Assinatura: Rafa (fundadora). Canal sugerido: WhatsApp para quem já é parceiro
 Deck: https://www.canva.com/design/DAHOu7M20VQ/ljsaBGL3kHW6a797hEaopw/edit
 
 Cotas: 1 Naming R$ 15.000 · 4 Parceiras R$ 8.500 (exclusividade por categoria).
+
+**Naming fechado em 22/12/2026: Heroica Femme Mitsubishi Grupo Sekai.** Mensagens 1 (Dimas) e 5 (Unimed) encerradas, não enviar. Carro oficial também fechado. Toda mensagem nova cita o nome completo do evento.
 Formato: 22 a 24/01/2027, Rancho Queimado/SC. 20 vagas na imersão de dois dias + sábado aberto para mais 50 mulheres.
 
 Dimas: contrato do HTX26 assinado e R$ 1.900 pagos (confirmado 30/10/2026). Caminho livre para a naming.
