@@ -5,6 +5,9 @@
 > leva o nome completo (inscrições, posts, apresentação, mensagens a parceiros, imprensa).
 > Categorias "naming" e "carro oficial" fechadas: encerrar as abordagens a Dimas, Unimed
 > e Jeep DVA para essas cotas. Valor do contrato: não informado aqui.
+>
+> **22/12/2026: a The 4am Culture também patrocina** (categoria outfit). Categoria fechada:
+> Colcci Fitness não deve ser abordada. Valor: não informado aqui.
 
 **Pedido (Roberto, 29/10/2026):** adaptar o deck HTX 2026 para o Heroica Femme, edição única e
 exclusiva para mulheres, em Rancho Queimado/SC, de 22 a 24/01/2027, 100% produzida por mulheres
