@@ -1,22 +1,23 @@
 # Heroica Femme 2027 · descrições de inscrição
 
-Pedido do Roberto (22/12/2026). Pendente: confirmar hospedagem no "tudo incluso" e o que é a experiência Sekai Mitsubishi.
+Pedido do Roberto (22/12/2026). Hospedagem inclusa na Imersão; experiência Sekai Mitsubishi = test drive e subida ao mirante do Boa Vista (Roberto, 22/12). Pendente: valor do Day Use.
 
 ## 1. Imersão Femme · R$ 899 · 22 a 24/01
 
-Três dias em Rancho Queimado com um grupo de 20 mulheres, de sexta a domingo, com tudo incluso.
+Três dias em Rancho Queimado com um grupo de 20 mulheres, de sexta a domingo, com hospedagem e tudo incluso.
 
-A programação tem trekking, oficina de aquarela, o nascer do sol no Morro do Boa Vista e uma experiência com a Sekai Mitsubishi. As refeições são experiências gastronômicas pensadas para o evento.
+A programação tem trekking, oficina de aquarela, o nascer do sol no Morro do Boa Vista e uma experiência com a Sekai Mitsubishi: test drive e subida até o mirante do Boa Vista. As refeições são experiências gastronômicas pensadas para o evento.
 
 Você leva para casa o look The 4am Culture e a camiseta oficial do Heroica Femme.
 
 Inclui:
-- Programação completa de 22 a 24 de janeiro
+- Hospedagem de 22 a 24 de janeiro
+- Programação completa dos três dias
 - Experiências gastronômicas
 - Trekking
 - Oficina de aquarela
 - Nascer do sol no Morro do Boa Vista
-- Experiência Sekai Mitsubishi
+- Experiência Sekai Mitsubishi: test drive e subida ao mirante do Boa Vista
 - Look The 4am Culture
 - Camiseta oficial do Heroica Femme
 
