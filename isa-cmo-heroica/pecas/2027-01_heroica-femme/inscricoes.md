@@ -33,3 +33,12 @@ Inclui:
 - Camiseta oficial do Heroica Femme
 - Ecobag
 - Programação do sábado
+
+## Shopify (22/12/2026)
+
+Criados como rascunho (DRAFT), fora do ar:
+- Imersão · handle `imersao-heroica-femme` · R$ 899 · SKU HF27-IMERSAO · estoque 20 (não vende além) · sem frete · admin: https://admin.shopify.com/store/heroica-oficial/products/10564889313466
+- Experiência · handle `experiencia-heroica-femme` · R$ 299 · SKU HF27-SABADO · estoque 50 · sem frete · admin: https://admin.shopify.com/store/heroica-oficial/products/10564889346234
+- Coleção manual "Eventos" (handle `eventos`, URL /collections/eventos) com os dois produtos, ainda não publicada na Loja Online · admin: https://admin.shopify.com/store/heroica-oficial/collections/496234201274
+
+Para publicar: ativar os dois produtos, publicar a coleção na Loja Online e criar o redirecionamento /eventos → /collections/eventos (Shopify não aceita página na raiz). Faltam fotos.
