@@ -1,6 +1,6 @@
 # Heroica Femme 2027 · descrições de inscrição
 
-Pedido do Roberto (22/12/2026). Hospedagem inclusa na Imersão; experiência Sekai Mitsubishi = test drive e subida ao mirante do Boa Vista (Roberto, 22/12). Pendente: valor do Day Use.
+Pedido do Roberto (22/12/2026). Hospedagem inclusa na Imersão; experiência Sekai Mitsubishi = test drive e subida ao mirante do Boa Vista (Roberto, 22/12). Day Use renomeado para Sábado Femme, R$ 299 (22/12).
 
 ## 1. Imersão Femme · R$ 899 · 22 a 24/01
 
@@ -21,7 +21,7 @@ Inclui:
 - Look The 4am Culture
 - Camiseta oficial do Heroica Femme
 
-## 2. Day Use · 23/01
+## 2. Sábado Femme · R$ 299 · 23/01
 
 O sábado do Heroica Femme, aberto para mais 50 mulheres. Um dia inteiro em Rancho Queimado com a experiência gastronômica completa e a oficina de aquarela.
 
