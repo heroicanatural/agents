@@ -60,13 +60,13 @@ Para controlar o Close Friends das inscritas, a mesma lista serve.
 
 ## Confirmação de inscrição
 
-A Shopify manda o e-mail de pedido automaticamente em toda compra, mesmo sem e-mail marketing. Vale incluir nele uma linha: "Você vai receber o guia com horários e endereço por DM no Instagram até 16/01." (em aberto: Roberto confirmar)
+Decisão do Roberto (23/12): a confirmação chega à inscrita pelo Netlify, não pelo e-mail da Shopify. O texto da confirmação deve dizer: "Você vai receber o guia com horários e endereço por DM no Instagram até 16/01." Em aberto: se o formulário do Netlify pede o @ do Instagram. Se pedir, ele resolve a lista de DM abaixo.
 
 ## O que falta decidir (Roberto)
 
 1. Data de abertura: 28/12 por DM e 29/12 para todos, ou outra.
 2. Datas de encerramento: Imersão 15/01 e Experiência 20/01 são sugestão.
-3. Se a confirmação e o guia vão por DM, pelo e-mail automático da Shopify ou pelos dois.
+3. Se o formulário do Netlify pede o @ do Instagram (para a lista de DM).
 4. Respostas das perguntas frequentes: nível do trekking, se precisa de experiência, onde é a hospedagem, se tem traslado, política de cancelamento.
 5. Quem conduz a aquarela e a gastronomia, para citar nos posts.
 6. Verba para impulsionar o carrossel de abertura e a última chamada (se houver).
