@@ -41,4 +41,6 @@ Criados como rascunho (DRAFT), fora do ar:
 - Experiência · handle `experiencia-heroica-femme` · R$ 299 · SKU HF27-SABADO · estoque 50 · sem frete · admin: https://admin.shopify.com/store/heroica-oficial/products/10564889346234
 - Coleção manual "Eventos" (handle `eventos`, URL /collections/eventos) com os dois produtos, ainda não publicada na Loja Online · admin: https://admin.shopify.com/store/heroica-oficial/collections/496234201274
 
-Para publicar: ativar os dois produtos, publicar a coleção na Loja Online e criar o redirecionamento /eventos → /collections/eventos (Shopify não aceita página na raiz). Faltam fotos.
+Imagens (23/12): capa + 4 fotos reais em cada produto, design Canva `DAHeeu49ge4` (capas nas páginas 1 e 2). Fotos usadas: paisagem MAHC6WCyYNo, largada MAHSNHeIols, pedal MAHC6ZLwVTY, chegada MAHZbTEOIr0. Descartadas: mesa ao ar livre e grupo de jaqueta (origem incerta) e corredora (banco de imagens).
+
+Para publicar: ativar os dois produtos, publicar a coleção na Loja Online e criar o redirecionamento /eventos → /collections/eventos (Shopify não aceita página na raiz).
