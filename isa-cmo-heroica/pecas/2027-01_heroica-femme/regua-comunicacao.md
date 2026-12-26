@@ -1,6 +1,6 @@
 # Heroica Femme Mitsubishi Grupo Sekai · régua de Instagram
 
-Versão 3 (23/12/2026). Fechada entre a Isa e a Leila a partir do briefing do App Influs. **Nada sai sem a aprovação do Roberto.**
+Versão 3 (23/12/2026). Fechada entre a Isa e a Leila a partir do briefing do App Influs. Artes e legendas finais em `pecas-instagram/` (26/12), com a categoria "experiência outdoor para mulheres" e o mote "Bora pra serra". **Nada sai sem a aprovação do Roberto.**
 
 ## Base
 
@@ -32,7 +32,7 @@ Fonte: Metricool, de 24/09 a 23/12/2026, levantados pela Leila.
 
 | # | Data | Formato | Objetivo | Gancho | Legenda | Imagem | Chamada | Aprova |
 |---|---|---|---|---|---|---|---|---|
-| 1 | qua 23/12 | Carrossel de 4 cards · Ads | Abrir as vendas | Inscrições abertas | Abrimos as inscrições do Heroica Femme Mitsubishi Grupo Sekai 🤎 Um fim de semana na serra para nutrir a sua jornada, com trilha, nascer do sol, aquarela e mesa farta. De 22 a 24 de janeiro, em Rancho Queimado. Escolha o seu jeito de viver: a Imersão, com os três dias e hospedagem, ou a Experiência, no sábado. Para mulheres a partir de 18 anos. Inscrições até 16/01 pelo link na bio. Fotos: HTX 2026. | Card 1: 01-serra com a assinatura Femme. Card 2: 02-pousada, "Imersão · 22 a 24/01 · R$ 899". Card 3: 03-caminho, "Experiência · sábado, 23/01 · R$ 299". Card 4: 04-mesa, "link na bio" | Link na bio | Roberto |
+| 1 | qua 23/12 | Carrossel de 4 cards · Ads | Abrir as vendas | Inscrições abertas | Abrimos as inscrições do Heroica Femme Mitsubishi Grupo Sekai 🤎 Uma experiência outdoor para mulheres: um fim de semana na serra para nutrir a sua jornada, com trilha, nascer do sol, aquarela e mesa farta. De 22 a 24 de janeiro, em Rancho Queimado. Escolha o seu jeito de viver: a Imersão, com os três dias e hospedagem, ou a Experiência, no sábado. Para mulheres a partir de 18 anos. Inscrições até 16/01 pelo link na bio. Fotos: HTX 2026. | Card 1: 01-serra com a assinatura Femme. Card 2: 02-pousada, "Imersão · 22 a 24/01 · R$ 899". Card 3: 03-caminho, "Experiência · sábado, 23/01 · R$ 299". Card 4: 04-mesa, "link na bio" | Link na bio | Roberto |
 | 0 | qua 23/12 (à mão), antes da peça 2 | Story | Abrir a sequência | Assinatura do evento | Sem texto além da data: HEROICA femme empilhado sobre Mitsubishi e Grupo Sekai, "22 a 24 de janeiro de 2027" e os cinco ícones do HTX (arte: stories-abertura/0-abertura.png). Versão empilhada escolhida pelo Roberto em 23/12 | Arte pronta | Nenhuma | Roberto (aprovado) |
 | 2 | qua 23/12 (à mão) | Stories (3) | Levar ao link | Inscrições abertas | Story 1: "Inscrições abertas para o Heroica Femme Mitsubishi Grupo Sekai. 22 a 24/01, Rancho Queimado." Story 2: "Imersão, R$ 899, ou Experiência, R$ 299." Story 3: "Vem com a gente? 🤎" | 01-serra, 02-pousada e card dos ingressos | Sticker de link | Roberto |
 | S1 | qua 23/12 (à mão) | Story fixado no destaque "Femme" | Lembrar no último dia | Contagem regressiva | Sticker de contagem regressiva "Inscrições do Heroica Femme fecham", terminando em 16/01 às 10h, mais o link | Arte em cartão bege | Ativar o lembrete | Roberto |
