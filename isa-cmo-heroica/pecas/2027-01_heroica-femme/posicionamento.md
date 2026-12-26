@@ -2,9 +2,15 @@
 
 Documento interno. Rascunho da Isa em 26/12/2026, para o Roberto aprovar. Mote escolhido pelo Roberto em 26/12: **Bora pra serra.**
 
+## Categoria
+
+**Festival outdoor para mulheres.** Proposta da Isa em 26/12, aguardando o Roberto.
+
+O evento tem dois passes, Imersão (fim de semana) e Experiência (sábado), e isso é estrutura de festival. Se a categoria fosse "imersão", quem compra a Experiência ficaria fora da própria categoria, e o nome do ingresso brigaria com o nome do evento. "Festival" também vende melhor para patrocinador e aguenta as próximas edições. O risco é prometer tamanho, por isso a palavra vem sempre acompanhada do que acontece e nunca de palco ou line-up.
+
 ## Em uma frase
 
-O Heroica Femme Mitsubishi Grupo Sekai é um fim de semana na serra catarinense, só para mulheres, com trilha, nascer do sol, oficina de aquarela e mesa farta, feito pela Heroica.
+O Heroica Femme Mitsubishi Grupo Sekai é um festival outdoor para mulheres: um fim de semana na serra catarinense, só para mulheres, com trilha, nascer do sol, oficina de aquarela e mesa farta, feito pela Heroica.
 
 ## O que é
 
@@ -32,17 +38,17 @@ A Heroica fala de coragem ("sua pitada de coragem") e de comida de verdade. O Fe
 
 ## Como falar
 
-- **Para quem compra:** "um fim de semana na serra, só para mulheres". Descrever o que acontece, sem rótulo.
+- **Para quem compra:** "festival outdoor para mulheres, na serra", sempre seguido do que acontece (trilha, nascer do sol, aquarela, mesa).
 - **Mote:** Bora pra serra.
-- **Para patrocinadores:** um fim de semana outdoor para mulheres, com marcas dentro da programação, no formato de eventos como o REI Outessa e o Sweatlife, da lululemon, em escala pequena e com hospedagem.
+- **Para patrocinadores:** festival outdoor para mulheres, com marcas dentro da programação, no formato de eventos como o REI Outessa e o Sweatlife, da lululemon, em escala pequena e com hospedagem.
 
 ## O que o evento não é (para a comunicação não escorregar)
 
 - Corrida ou prova: não usar "largada", "inscrição de atleta", "percurso" como desafio.
 - Retiro de yoga ou wellness: não prometer meditação nem práticas integrativas.
-- Festival de massa: não usar "festival" sozinho, palco ou line-up.
+- Festival de massa: "festival" sempre com o que acontece ao lado; nada de palco, line-up ou "maior festival".
 
 ## Pendente
 
-- Roberto aprovar este texto.
+- Roberto aprovar a categoria e este texto.
 - Confirmar se a programação tem talk ou roda de conversa; se tiver, entra em "Criação".
