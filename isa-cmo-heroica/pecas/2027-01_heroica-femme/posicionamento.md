@@ -6,7 +6,7 @@ Documento interno. Rascunho da Isa em 26/12/2026, para o Roberto aprovar. Mote e
 
 **Experiência outdoor para mulheres.** Decisão do Roberto em 26/12.
 
-Coloca o Femme na mesma família do Heroica Trail Experience e é fiel ao tamanho do evento. Para não repetir a palavra, o ingresso de sábado deixou de se chamar Experiência e passou a se chamar **Sábado Heroica Femme Mitsubishi Grupo Sekai**. "Festival" e "imersão" ficaram de fora: festival promete escala, e Imersão é o nome do ingresso de sexta a domingo.
+Coloca o Femme na mesma família do Heroica Trail Experience e é fiel ao tamanho do evento. O ingresso de sábado continua se chamando Experiência (Roberto, 26/12). Para não confundir categoria com ingresso, na comunicação o ingresso aparece sempre como "pacote Experiência" ou "Experiência, no sábado", e a categoria sempre com "outdoor para mulheres" ao lado. "Festival" e "imersão" ficaram de fora: festival promete escala, e Imersão é o nome do ingresso de sexta a domingo.
 
 ## Em uma frase
 
@@ -21,7 +21,7 @@ Para mulheres a partir de 18 anos que gostam de estar na natureza e querem um fi
 ## Duas formas de participar
 
 - **Imersão** (R$ 899): de sexta a domingo, com hospedagem e a programação completa. Grupo de 20 mulheres.
-- **Sábado** (R$ 299): o sábado inteiro, com a mesa completa e a oficina de aquarela. Mais 50 mulheres.
+- **Experiência** (R$ 299): o sábado inteiro, com a mesa completa e a oficina de aquarela. Mais 50 mulheres.
 
 Os números de vagas são internos. Na comunicação pública não falamos em quantidade de vagas.
 
@@ -51,5 +51,4 @@ A Heroica fala de coragem ("sua pitada de coragem") e de comida de verdade. O Fe
 ## Pendente
 
 - Roberto aprovar este texto.
-- Trocar o nome do ingresso de sábado na página do Netlify e na InfinitePay, e avisar quem já comprou.
 - Confirmar se a programação tem talk ou roda de conversa; se tiver, entra em "Criação".
