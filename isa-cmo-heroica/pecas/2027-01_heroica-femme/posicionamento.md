@@ -4,13 +4,13 @@ Documento interno. Rascunho da Isa em 26/12/2026, para o Roberto aprovar. Mote e
 
 ## Categoria
 
-**Festival outdoor para mulheres.** Proposta da Isa em 26/12, aguardando o Roberto.
+**Experiência outdoor para mulheres.** Decisão do Roberto em 26/12.
 
-O evento tem dois passes, Imersão (fim de semana) e Experiência (sábado), e isso é estrutura de festival. Se a categoria fosse "imersão", quem compra a Experiência ficaria fora da própria categoria, e o nome do ingresso brigaria com o nome do evento. "Festival" também vende melhor para patrocinador e aguenta as próximas edições. O risco é prometer tamanho, por isso a palavra vem sempre acompanhada do que acontece e nunca de palco ou line-up.
+Coloca o Femme na mesma família do Heroica Trail Experience e é fiel ao tamanho do evento. Para não repetir a palavra, o ingresso de sábado deixou de se chamar Experiência e passou a se chamar **Sábado Heroica Femme Mitsubishi Grupo Sekai**. "Festival" e "imersão" ficaram de fora: festival promete escala, e Imersão é o nome do ingresso de sexta a domingo.
 
 ## Em uma frase
 
-O Heroica Femme Mitsubishi Grupo Sekai é um festival outdoor para mulheres: um fim de semana na serra catarinense, só para mulheres, com trilha, nascer do sol, oficina de aquarela e mesa farta, feito pela Heroica.
+O Heroica Femme Mitsubishi Grupo Sekai é uma experiência outdoor para mulheres: um fim de semana na serra catarinense, só para mulheres, com trilha, nascer do sol, oficina de aquarela e mesa farta, feito pela Heroica.
 
 ## O que é
 
@@ -21,7 +21,7 @@ Para mulheres a partir de 18 anos que gostam de estar na natureza e querem um fi
 ## Duas formas de participar
 
 - **Imersão** (R$ 899): de sexta a domingo, com hospedagem e a programação completa. Grupo de 20 mulheres.
-- **Experiência** (R$ 299): o sábado inteiro, com a mesa completa e a oficina de aquarela. Mais 50 mulheres.
+- **Sábado** (R$ 299): o sábado inteiro, com a mesa completa e a oficina de aquarela. Mais 50 mulheres.
 
 Os números de vagas são internos. Na comunicação pública não falamos em quantidade de vagas.
 
@@ -38,17 +38,18 @@ A Heroica fala de coragem ("sua pitada de coragem") e de comida de verdade. O Fe
 
 ## Como falar
 
-- **Para quem compra:** "festival outdoor para mulheres, na serra", sempre seguido do que acontece (trilha, nascer do sol, aquarela, mesa).
+- **Para quem compra:** "experiência outdoor para mulheres, na serra", sempre seguido do que acontece (trilha, nascer do sol, aquarela, mesa).
 - **Mote:** Bora pra serra.
-- **Para patrocinadores:** festival outdoor para mulheres, com marcas dentro da programação, no formato de eventos como o REI Outessa e o Sweatlife, da lululemon, em escala pequena e com hospedagem.
+- **Para patrocinadores:** experiência outdoor para mulheres, com marcas dentro da programação, no formato de eventos como o REI Outessa e o Sweatlife, da lululemon, em escala pequena e com hospedagem.
 
 ## O que o evento não é (para a comunicação não escorregar)
 
 - Corrida ou prova: não usar "largada", "inscrição de atleta", "percurso" como desafio.
 - Retiro de yoga ou wellness: não prometer meditação nem práticas integrativas.
-- Festival de massa: "festival" sempre com o que acontece ao lado; nada de palco, line-up ou "maior festival".
+- Festival: não chamar de festival, nem usar palco ou line-up.
 
 ## Pendente
 
-- Roberto aprovar a categoria e este texto.
+- Roberto aprovar este texto.
+- Trocar o nome do ingresso de sábado na página do Netlify e na InfinitePay, e avisar quem já comprou.
 - Confirmar se a programação tem talk ou roda de conversa; se tiver, entra em "Criação".
