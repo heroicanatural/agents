@@ -20,7 +20,7 @@ Marcar a localização Rancho Queimado. Não marcar Mitsubishi nem GND até o co
 
 1. `stories-abertura/0-abertura.png` · sem sticker
 2. `stories-abertura/1-inscricoes-abertas.png` · sticker de link
-3. `stories-abertura/3-vem-com-a-gente.png` · sticker de link
+3. `stories-abertura/3-escolha-voce.png` · sticker de link
 4. `stories-abertura/4-contagem-regressiva.png` · sticker de contagem regressiva "Inscrições do Heroica Femme fecham", até 16/01 às 10h, mais o link
 5. Compartilhar o carrossel no story, com sticker de link
 
