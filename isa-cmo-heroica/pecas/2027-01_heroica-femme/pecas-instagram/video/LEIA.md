@@ -26,4 +26,4 @@ Rascunho da Isa em 28/12/2026, para o Roberto aprovar. Imagens da edição mista
 
 ## Legenda sugerida
 
-> Teve trilha, nascer do sol, risada no meio da subida e muita mulher chegando junto. Em janeiro, o Heroica Femme Mitsubishi Grupo Sekai leva tudo isso para um fim de semana só nosso, de 22 a 24/01 em Rancho Queimado. Inscrições até 16/01 pelo link na bio. Vamos juntas para a serra? 🤎 Imagens: HTX 2026.
+> Teve trilha, nascer do sol, risada no meio da subida e muita mulher chegando junto. Em janeiro, o Heroica Femme Mitsubishi Grupo Sekai leva tudo isso para uma experiência outdoor única, só para mulheres, de 22 a 24/01 em Rancho Queimado. Inscrições até 16/01 pelo link na bio. Vamos juntas para a serra? 🤎 Imagens: HTX 2026.

@@ -40,6 +40,7 @@ A Heroica fala de coragem ("sua pitada de coragem") e de comida de verdade. O Fe
 
 - **Para quem compra:** "experiência outdoor para mulheres, na serra", sempre seguido do que acontece (trilha, nascer do sol, aquarela, mesa).
 - **Mote:** Vamos juntas para a serra.
+- **Assinatura nas peças (Roberto, 28/12):** "Uma experiência outdoor única, só para mulheres". A categoria continua "experiência outdoor para mulheres"; a assinatura é a forma de dizer isso para o público.
 - **Para patrocinadores:** experiência outdoor para mulheres, com marcas dentro da programação, no formato de eventos como o REI Outessa e o Sweatlife, da lululemon, em escala pequena e com hospedagem.
 
 ## O que o evento não é (para a comunicação não escorregar)
