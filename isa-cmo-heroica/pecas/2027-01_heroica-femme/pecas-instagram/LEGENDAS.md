@@ -7,7 +7,7 @@ Ficam de fora por enquanto: o R3 (depende da gravação de 12/01), as peças 15 
 ## Feed
 
 ### Peça 1 · carrossel · inscrições abertas
-Arquivos: `feed/01-carrossel-inscricoes_1` a `_4`. Data na régua: 23/12. Se ainda não saiu, publicar no primeiro dia útil possível, antes da peça 3.
+Arquivos: `feed/01-carrossel-inscricoes_1` e `_4` (os cards `_2` e `_3`, com valores, não entram: decisão do Roberto em 28/12). Data na régua: 23/12. Se ainda não saiu, publicar no primeiro dia útil possível, antes da peça 3.
 
 > Abrimos as inscrições do Heroica Femme Mitsubishi Grupo Sekai 🤎 Uma experiência outdoor para mulheres: um fim de semana na serra para nutrir a sua jornada, com trilha, nascer do sol, aquarela e mesa farta. De 22 a 24 de janeiro, em Rancho Queimado. Escolha o seu jeito de viver: a Imersão, com os três dias e hospedagem, ou a Experiência, no sábado. A partir de 18 anos. Inscrições até 16/01 pelo link na bio. Vamos juntas para a serra? Fotos: HTX 2026.
 
