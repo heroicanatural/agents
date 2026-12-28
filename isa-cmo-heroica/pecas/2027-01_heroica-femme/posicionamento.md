@@ -16,7 +16,7 @@ O Heroica Femme Mitsubishi Grupo Sekai é uma experiência outdoor para mulheres
 
 Um encontro pequeno, de propósito, na Pousada Vila Vert, em Rancho Queimado, de 22 a 24 de janeiro de 2027. A ideia é passar o fim de semana ao ar livre com outras mulheres, comer bem e voltar para casa com vontade de repetir. Não tem cronômetro, percurso classificado nem pódio. Quem conhece o Heroica Trail Experience reconhece o lugar e o cuidado; a diferença é que aqui ninguém vai competir.
 
-Para mulheres a partir de 18 anos que gostam de estar na natureza e querem um fim de semana fora da rotina, sozinhas ou com amigas.
+Para mulheres a partir de 18 anos que gostam de estar na natureza e querem um fim de semana fora da rotina, sozinhas ou com amigas. (A idade mínima é regra de inscrição, fica no regulamento da página; não se frisa na comunicação: decisão do Roberto em 28/12.)
 
 ## Duas formas de participar
 

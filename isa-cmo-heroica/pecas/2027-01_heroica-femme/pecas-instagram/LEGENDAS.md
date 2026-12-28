@@ -9,7 +9,7 @@ Ficam de fora por enquanto: o R3 (depende da gravação de 12/01), as peças 15 
 ### Peça 1 · carrossel · inscrições abertas
 Arquivos: `feed/01-carrossel-inscricoes_1` e `_4` (os cards `_2` e `_3`, com valores, não entram: decisão do Roberto em 28/12). Data na régua: 23/12. Se ainda não saiu, publicar no primeiro dia útil possível, antes da peça 3.
 
-> Abrimos as inscrições do Heroica Femme Mitsubishi Grupo Sekai 🤎 Uma experiência outdoor para mulheres: um fim de semana na serra para nutrir a sua jornada, com trilha, nascer do sol, aquarela e mesa farta. De 22 a 24 de janeiro, em Rancho Queimado. Escolha o seu jeito de viver: a Imersão, com os três dias e hospedagem, ou a Experiência, no sábado. A partir de 18 anos. Inscrições até 16/01 pelo link na bio. Vamos juntas para a serra? Fotos: HTX 2026.
+> Abrimos as inscrições do Heroica Femme Mitsubishi Grupo Sekai 🤎 Uma experiência outdoor para mulheres: um fim de semana na serra para nutrir a sua jornada, com trilha, nascer do sol, aquarela e mesa farta. De 22 a 24 de janeiro, em Rancho Queimado. Escolha o seu jeito de viver: a Imersão, com os três dias e hospedagem, ou a Experiência, no sábado. Inscrições até 16/01 pelo link na bio. Vamos juntas para a serra? Fotos: HTX 2026.
 
 ### Peça 3 · carrossel · seg 28/12, 10h
 Arquivos: `feed/03-carrossel-ingressos_1` a `_5`.
@@ -29,14 +29,14 @@ Arquivo: `feed/08-feed-nascer-do-sol-test-drive`. Se a Mitsubishi mandar vídeo,
 ### Peça 11 · feed · qua 13/01, 10h
 Arquivo: `feed/11-feed-ate-16-01`.
 
-> As inscrições do Heroica Femme Mitsubishi Grupo Sekai vão até este sábado, 16/01, às 23h59. 🤎 De 22 a 24 de janeiro, em Rancho Queimado: Imersão com os três dias e hospedagem, ou Experiência no sábado, até as 17h. Para mulheres a partir de 18 anos. Link na bio. Manda pra amiga que ainda tá pensando. 🩷 Foto: HTX 2026.
+> As inscrições do Heroica Femme Mitsubishi Grupo Sekai vão até este sábado, 16/01, às 23h59. 🤎 De 22 a 24 de janeiro, em Rancho Queimado: Imersão com os três dias e hospedagem, ou Experiência no sábado, até as 17h. Link na bio. Manda pra amiga que ainda tá pensando. 🩷 Foto: HTX 2026.
 
 ## Reel
 
 ### R1 · qua 30/12, 10h
 Arquivo: `reel/R1-reel.mp4` (14 s, 1080x1920, sem áudio). As telas soltas estão em `reel/R1-tela1` a `tela5`. Pôr o áudio pela biblioteca comercial do Instagram, sem trend.
 
-> Na Imersão do Heroica Femme Mitsubishi Grupo Sekai, você dorme aqui. 🤎 Três dias na Pousada Vila Vert, em Rancho Queimado, com noite de pizza, nascer do sol no Morro do Boa Vista e test drive Mitsubishi até o mirante, para quem tem CNH válida. Prefere vir só no sábado? A Experiência vai até as 17h. De 22 a 24 de janeiro, para mulheres a partir de 18 anos. Inscrições até 16/01 pelo link na bio. Manda pra amiga que você quer ver lá. 🩷 Fotos: HTX 2026.
+> Na Imersão do Heroica Femme Mitsubishi Grupo Sekai, você dorme aqui. 🤎 Três dias na Pousada Vila Vert, em Rancho Queimado, com noite de pizza, nascer do sol no Morro do Boa Vista e test drive Mitsubishi até o mirante, para quem tem CNH válida. Prefere vir só no sábado? A Experiência vai até as 17h. De 22 a 24 de janeiro. Inscrições até 16/01 pelo link na bio. Manda pra amiga que você quer ver lá. 🩷 Fotos: HTX 2026.
 
 ## Stories (todos com sticker de link para https://sejaheroica.netlify.app/femme/, salvo indicação)
 
