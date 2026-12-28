@@ -12,7 +12,7 @@ Roteiro da Isa, aprovado o horário pelo Roberto. Às 17h05 a página respondeu 
 
 Carrossel da peça 1, 4 cards, nesta ordem: `pecas-instagram/feed/01-carrossel-inscricoes_1` a `_4`. Legenda:
 
-> Abrimos as inscrições do Heroica Femme Mitsubishi Grupo Sekai 🤎 Uma experiência outdoor para mulheres: um fim de semana na serra para nutrir a sua jornada, com trilha, nascer do sol, aquarela e mesa farta. De 22 a 24 de janeiro, em Rancho Queimado. Escolha o seu jeito de viver: a Imersão, com os três dias e hospedagem, ou a Experiência, no sábado. A partir de 18 anos. Inscrições até 16/01 pelo link na bio. Bora pra serra? Fotos: HTX 2026.
+> Abrimos as inscrições do Heroica Femme Mitsubishi Grupo Sekai 🤎 Uma experiência outdoor para mulheres: um fim de semana na serra para nutrir a sua jornada, com trilha, nascer do sol, aquarela e mesa farta. De 22 a 24 de janeiro, em Rancho Queimado. Escolha o seu jeito de viver: a Imersão, com os três dias e hospedagem, ou a Experiência, no sábado. A partir de 18 anos. Inscrições até 16/01 pelo link na bio. Vamos juntas para a serra? Fotos: HTX 2026.
 
 Marcar a localização Rancho Queimado. Não marcar Mitsubishi nem GND até o contrato por escrito.
 

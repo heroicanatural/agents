@@ -1,6 +1,6 @@
 # Peças de Instagram do Heroica Femme · artes e legendas
 
-Feito pela Isa em 26/12/2026, a partir da régua v3. Categoria: experiência outdoor para mulheres. Mote: Bora pra serra. **Nada sai sem a aprovação do Roberto.** Antes de todo post de venda, conferir se a situação continua "aberta" em https://sejaheroica.netlify.app/.netlify/functions/femme
+Feito pela Isa em 26/12/2026, a partir da régua v3. Categoria: experiência outdoor para mulheres. Mote: Vamos juntas para a serra. **Nada sai sem a aprovação do Roberto.** Antes de todo post de venda, conferir se a situação continua "aberta" em https://sejaheroica.netlify.app/.netlify/functions/femme
 
 Ficam de fora por enquanto: o R3 (depende da gravação de 12/01), as peças 15 a 17 (dependem de material do evento) e a resposta da enquete S2 (depende do resultado).
 
@@ -9,7 +9,7 @@ Ficam de fora por enquanto: o R3 (depende da gravação de 12/01), as peças 15 
 ### Peça 1 · carrossel · inscrições abertas
 Arquivos: `feed/01-carrossel-inscricoes_1` a `_4`. Data na régua: 23/12. Se ainda não saiu, publicar no primeiro dia útil possível, antes da peça 3.
 
-> Abrimos as inscrições do Heroica Femme Mitsubishi Grupo Sekai 🤎 Uma experiência outdoor para mulheres: um fim de semana na serra para nutrir a sua jornada, com trilha, nascer do sol, aquarela e mesa farta. De 22 a 24 de janeiro, em Rancho Queimado. Escolha o seu jeito de viver: a Imersão, com os três dias e hospedagem, ou a Experiência, no sábado. A partir de 18 anos. Inscrições até 16/01 pelo link na bio. Bora pra serra? Fotos: HTX 2026.
+> Abrimos as inscrições do Heroica Femme Mitsubishi Grupo Sekai 🤎 Uma experiência outdoor para mulheres: um fim de semana na serra para nutrir a sua jornada, com trilha, nascer do sol, aquarela e mesa farta. De 22 a 24 de janeiro, em Rancho Queimado. Escolha o seu jeito de viver: a Imersão, com os três dias e hospedagem, ou a Experiência, no sábado. A partir de 18 anos. Inscrições até 16/01 pelo link na bio. Vamos juntas para a serra? Fotos: HTX 2026.
 
 ### Peça 3 · carrossel · seg 28/12, 10h
 Arquivos: `feed/03-carrossel-ingressos_1` a `_5`.
@@ -19,7 +19,7 @@ Arquivos: `feed/03-carrossel-ingressos_1` a `_5`.
 ### Peça 7 · carrossel em collab com @the4amculture · ter 05/01, 10h
 Arquivos: `feed/07-carrossel-sabado_1` a `_4`. A arte não cita a GND, porque o contrato ainda não está confirmado. Se confirmar, a legenda passa a dizer "oficina de aquarela com a GND".
 
-> Como é o sábado do Heroica Femme Mitsubishi Grupo Sekai? 🤎 Tem welcome coffee antes do trekking da The 4am Culture, brunch, smoothies da Bhava, talk e oficina de aquarela. O trekking tem subida e terreno irregular. Percurso, distância, horários e tema do talk saem em breve. Esse dia está nos dois ingressos, e quem vem só no sábado fica até as 17h. Inscrições até 16/01 pelo link na bio. Bora pra serra. Fotos: HTX 2026.
+> Como é o sábado do Heroica Femme Mitsubishi Grupo Sekai? 🤎 Tem welcome coffee antes do trekking da The 4am Culture, brunch, smoothies da Bhava, talk e oficina de aquarela. O trekking tem subida e terreno irregular. Percurso, distância, horários e tema do talk saem em breve. Esse dia está nos dois ingressos, e quem vem só no sábado fica até as 17h. Inscrições até 16/01 pelo link na bio. Vamos juntas para a serra. Fotos: HTX 2026.
 
 ### Peça 8 · feed · qui 07/01, 10h
 Arquivo: `feed/08-feed-nascer-do-sol-test-drive`. Se a Mitsubishi mandar vídeo, vira reel.

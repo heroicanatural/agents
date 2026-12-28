@@ -1,6 +1,6 @@
 # Heroica Femme Mitsubishi Grupo Sekai · régua de Instagram
 
-Versão 3 (23/12/2026). Fechada entre a Isa e a Leila a partir do briefing do App Influs. Artes e legendas finais em `pecas-instagram/` (26/12), com a categoria "experiência outdoor para mulheres" e o mote "Bora pra serra". **Nada sai sem a aprovação do Roberto.**
+Versão 3 (23/12/2026). Fechada entre a Isa e a Leila a partir do briefing do App Influs. Artes e legendas finais em `pecas-instagram/` (26/12), com a categoria "experiência outdoor para mulheres" e o mote "Vamos juntas para a serra". **Nada sai sem a aprovação do Roberto.**
 
 ## Base
 

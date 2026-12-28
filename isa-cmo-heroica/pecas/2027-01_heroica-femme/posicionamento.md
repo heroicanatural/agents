@@ -1,6 +1,6 @@
 # Heroica Femme Mitsubishi Grupo Sekai · o que é o evento
 
-Documento interno. Rascunho da Isa em 26/12/2026, para o Roberto aprovar. Mote escolhido pelo Roberto em 26/12: **Bora pra serra.**
+Documento interno. Rascunho da Isa em 26/12/2026, para o Roberto aprovar. Mote escolhido pelo Roberto em 28/12: **Vamos juntas para a serra.** (substituiu "Bora pra serra", de 26/12)
 
 ## Categoria
 
@@ -39,7 +39,7 @@ A Heroica fala de coragem ("sua pitada de coragem") e de comida de verdade. O Fe
 ## Como falar
 
 - **Para quem compra:** "experiência outdoor para mulheres, na serra", sempre seguido do que acontece (trilha, nascer do sol, aquarela, mesa).
-- **Mote:** Bora pra serra.
+- **Mote:** Vamos juntas para a serra.
 - **Para patrocinadores:** experiência outdoor para mulheres, com marcas dentro da programação, no formato de eventos como o REI Outessa e o Sweatlife, da lululemon, em escala pequena e com hospedagem.
 
 ## O que o evento não é (para a comunicação não escorregar)
