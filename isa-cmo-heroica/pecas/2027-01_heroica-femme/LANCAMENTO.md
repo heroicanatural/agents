@@ -42,6 +42,6 @@ Link de todos os stickers: https://sejaheroica.netlify.app/femme/
 
 A peça 3 era para hoje às 10h e não saiu. Com o lançamento hoje, a semana fica assim:
 
-- ter 29/12: stories da peça 4 (como se inscrever)
-- qua 30/12, 10h: carrossel da peça 1, 2 cards (`pecas-instagram/feed/01-carrossel-inscricoes_1` e `_4`), com a legenda acima trocando a primeira frase por "As inscrições do Heroica Femme Mitsubishi Grupo Sekai estão abertas 🤎" e o crédito por "Fotos: HTX 2026". O reel R1 vertical vai nos stories do mesmo dia.
+- ter 29/12: stories da peça 4 (como se inscrever). Às 18h, carrossel da peça 1, 2 cards (`pecas-instagram/feed/01-carrossel-inscricoes_1` e `_4`), já agendado no Metricool com publicação automática e a legenda que começa "As inscrições do Heroica Femme Mitsubishi Grupo Sekai estão abertas 🤎" e termina em "Fotos: HTX 2026". Sem localização: o Metricool não encontrou Rancho Queimado; dá para marcar no próprio Metricool antes das 18h.
+- qua 30/12: o reel R1 vertical nos stories.
 - peça 3 (carrossel dos ingressos): sai na segunda, 04/01, às 10h. A semana de 04/01 passa a ter 3 peças do Femme (3, 7 e 8), o que depende da decisão de ritmo de janeiro (item 2 da régua). Se ficar em 2 por semana, a peça 8 vira story.
