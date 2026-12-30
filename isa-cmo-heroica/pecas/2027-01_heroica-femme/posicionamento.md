@@ -21,7 +21,7 @@ Para mulheres a partir de 18 anos que gostam de estar na natureza e querem um fi
 ## Duas formas de participar
 
 - **Imersão** (R$ 899): de sexta a domingo, com hospedagem e a programação completa. Grupo de 20 mulheres.
-- **Experiência** (R$ 299): o sábado inteiro, com a mesa completa e a oficina de aquarela. Mais 50 mulheres.
+- **Experiência** (R$ 299): o sábado inteiro, com a mesa completa e a oficina de aquarela. 20 vagas (Roberto, 29/12; o planejamento falava em 50).
 
 Os números de vagas são internos. Na comunicação pública não falamos em quantidade de vagas.
 

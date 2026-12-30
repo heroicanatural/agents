@@ -8,7 +8,7 @@ Versão 3 (23/12/2026). Fechada entre a Isa e a Leila a partir do briefing do Ap
 - **Link:** https://sejaheroica.netlify.app/femme/ na bio e nos stories.
 - **Prazo:** as vendas fecham no **sábado, 16/01, às 23h59** (conferido na página).
 - **Antes de todo post de venda:** conferir se a situação continua "aberta" em https://sejaheroica.netlify.app/.netlify/functions/femme
-- **Sem número de vagas restantes.** A urgência vem só da data.
+- **Vagas:** até 28/12 a regra era não falar em número de vagas. A página mostra "Restam N vagas" desde a abertura, e em 29/12 a Imersão chegou a 75% vendida (15 de 20 pagas; Experiência 10 de 20). Story S5 com o percentual da Imersão, pendente de ok do Roberto.
 - **Fotos liberadas:** 01-serra, 02-pousada, 03-caminho e 04-mesa, todas do HTX 2026. Toda peça que usar uma delas leva "Fotos: HTX 2026".
   - São pequenas (até 1280 px) e três delas são horizontais. Por isso entram como foto dentro do cartão bege sobre o fundo taupe, sem recorte.
   - Pedir os originais em alta ao fotógrafo do HTX.

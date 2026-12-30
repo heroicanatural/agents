@@ -56,7 +56,7 @@ Confirmados pelo Roberto em 29/10 (prevalecem sobre as planilhas):
 | Pessoas na edição 2026 | 120 (2025: 40, edição intimista) |
 | Prova | 80 largaram, 80 finalizaram (100%) |
 | Sessão do filme HTX26 na Anômada | ainda não aconteceu (removido do deck) |
-| Formato Femme | 20 vagas na imersão de 2 dias + sábado aberto para mais 50 |
+| Formato Femme | 20 vagas na imersão de 2 dias + 20 na Experiência de sábado (Roberto, 29/12; antes eram 50) |
 | Instagram julho/2026, perfil Heroica (12 mil seguidores) | 124 mil visualizações (+18% vs junho), 40% de não seguidores, +271 seguidores |
 | Instagram julho/2026, perfil do evento (503 seguidores) | 111 mil visualizações (+702%), 58% de não seguidores, +261 seguidores |
 
